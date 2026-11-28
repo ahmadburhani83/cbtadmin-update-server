@@ -1,17 +1,16 @@
 {
-  "version": "2.20.0",
-  "build": 2026112801,
+  "version": "2.21.0",
+  "build": 2026112802,
   "theme_build": 2026112406,
   "release_date": "2026-11-28",
-  "name": "CBT Admin Nusantara v2.20.0 (Cloud Edition)",
+  "name": "CBT Admin Nusantara v2.21.0 (Bulk Add Edition)",
   "changelog": [
+    "Fitur Baru: Tambah Massal (Bulk Add) Mata Pelajaran dan Kuis Ujian Sekaligus",
+    "Format Otomatis KELAS_MATA PELAJARAN dalam huruf kapital semua",
+    "Live Interactive Preview saat mengetik kelas dan daftar mata pelajaran",
     "Integrasi penuh GitHub Cloud: Pembaruan Sistem Otomatis 1-Klik",
     "Fitur Bank Soal Cloud: Tarik dan pasang paket kuis (.mbz) langsung ke Moodle",
-    "Navigasi menu anti auto-sembunyi dengan mode geser konten penuh (margin-left: 270px)",
-    "Pembersihan scrollbar pada sidebar navigasi kiri (tampilan lebih bersih dan luas)",
-    "Pembaruan form login ANBK: Tombol lihat/sembunyikan password (mata) berfungsi aktif",
-    "Penyatuan skrip pemeliharaan menjadi satu master script update_cbt.sh",
-    "Proteksi timer submit ujian terkunci di nilai 1000 (bebas dari penundaan submit siswa)"
+    "White-label UI: Pembersihan pengaturan repositori teknis pada panel pengguna"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
