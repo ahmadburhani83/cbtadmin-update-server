@@ -71,7 +71,7 @@ function extractAndVerifyRequest(req) {
 }
 
 module.exports = {
-  ADMIN_PASSWORD,
+  checkAdminPassword,
   signToken,
   verifyToken,
   extractAndVerifyRequest
