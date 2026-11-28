@@ -1,16 +1,15 @@
 {
-  "version": "2.25.1",
-  "build": 2026112902,
+  "version": "2.26.0",
+  "build": 2026112903,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.25.1 (OTA Verification Release)",
+  "name": "CBT Admin Nusantara v2.26.0 (Filter Kategori Mata Pelajaran)",
   "changelog": [
-    "Pembaruan v2.25.1: Verifikasi OTA 1-Click Update & Optimalisasi Tabel Bank Soal",
+    "Fitur Baru: Filter Kategori Kursus di halaman Mata Pelajaran (mata_pelajaran.php)",
+    "Penyaringan Fleksibel: Menampilkan mata pelajaran secara dinamis berdasarkan kategori yang dipilih atau Semua Kategori",
+    "Dukungan Kategori Bertingkat: Mendukung penyaringan kategori induk dan subkategori secara otomatis",
+    "Preservasi Filter: Filter kategori tetap aktif saat melakukan pencarian, pengaktifan massal, dan toggle visibilitas",
     "Tampilan Baru: Tabel Bank Soal Moodle XML & MBZ yang Ramping, Compact, dan Selaras dengan Portal Cloud",
-    "Fitur Baru: Dukungan Penuh Bank Soal Moodle XML (.xml) di Cloud Bank Soal",
-    "Fitur Baru: Unggah Mandiri Berkas XML (.xml) langsung dari komputer/laptop ke Course & Kuis",
-    "Perakitan Otomatis: Impor soal XML langsung membuat aktivitas Kuis baru atau disambungkan ke Kuis yang ada",
-    "Filter Format Soal: Filter khusus untuk membedakan Bank Soal XML dan Paket Cadangan MBZ",
     "Fitur Massal: Centang Massal untuk Mengaktifkan (Enable) & Menonaktifkan (Disable) Mata Pelajaran Sekaligus"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
