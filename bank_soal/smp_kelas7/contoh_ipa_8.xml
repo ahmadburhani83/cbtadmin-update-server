@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Bank Soal IPA Terpadu Kelas 8</text>
+    </category>
+    <info format="html">
+      <text>Bank Soal Resmi IPA Terpadu Kelas 8 SMP Asesmen Nusantara</text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>IPA-8-01 Sistem Pencernaan Manusia</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Enzim yang berfungsi mengubah amilum menjadi maltosa dan dihasilkan oleh kelenjar ludah di rongga mulut adalah ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Enzim ptialin (amilase ludah) berfungsi memecah karbohidrat amilum menjadi maltosa di dalam mulut.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ptialin</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Benar!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pepsin</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, pepsin dihasilkan di lambung.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Renin</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, renin mengendapkan kasein susu di lambung.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tripsin</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, tripsin dihasilkan oleh pankreas.</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>IPA-8-02 Gerak Lurus Beraturan</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sebuah mobil bergerak dengan kelajuan tetap <strong>72 km/jam</strong> selama <strong>10 menit</strong>. Berapakah jarak yang ditempuh mobil tersebut?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>v = 72 km/jam = 20 m/s.<br>t = 10 menit = 600 s.<br>s = v * t = 20 * 600 = 12.000 m = 12 km.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>12 km</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Tepat sekali!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>7,2 km</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah konversi waktu.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>72 km</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>120 km</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah.</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+
+  <question type="truefalse">
+    <name>
+      <text>IPA-8-03 Tekanan Zat Cair</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tekanan hidrostatis zat cair semakin besar seiring dengan semakin dalamnya posisi suatu benda di dalam zat cair.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Benar, Ph = rho * g * h, berbanding lurus dengan kedalaman (h).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+      <feedback format="html">
+        <text><![CDATA[<p>Benar!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, tekanan hidrostatis meningkat dengan kedalaman.</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

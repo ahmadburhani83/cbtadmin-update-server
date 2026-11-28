@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Bank Soal Matematika Kelas 7</text>
+    </category>
+    <info format="html">
+      <text>Bank Soal Resmi Matematika Kelas 7 SMP Asesmen Nusantara</text>
+    </info>
+    <idnumber></idnumber>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>MAT-7-01 Operasi Hitung Aljabar</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bentuk sederhana dari operasi hitung aljabar <strong>4(2x - 3) - 2(x + 5)</strong> adalah ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>4(2x - 3) - 2(x + 5) = 8x - 12 - 2x - 10 = (8x - 2x) - (12 + 10) = 6x - 22.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>6x - 22</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Jawaban benar!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>6x - 2</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, perhatikan tanda -2 dikali +5 menghasilkan -10.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>8x - 22</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>8x - 2</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah.</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>MAT-7-02 Operasi Bilangan Bulat Suhu</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suhu di dalam ruang pendingin daging mula-mula adalah <strong>-6°C</strong>. Karena listrik padam, suhu di dalam pendingin naik <strong>2°C setiap 15 menit</strong>. Berapakah suhu pendingin tersebut setelah listrik padam selama 1 jam?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>1 jam = 60 menit. Kenaikan = (60 / 15) * 2°C = 4 * 2°C = 8°C.<br>Suhu akhir = -6°C + 8°C = 2°C.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>2°C</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Tepat sekali!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>-2°C</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Kurang tepat, perhatikan arah kenaikan suhu.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>4°C</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah perhitungan.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>8°C</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, itu hanya besar kenaikannya.</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>MAT-7-03 Himpunan dan Komplemen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Diketahui himpunan semesta <strong>S = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}</strong> dan himpunan <strong>A = {bilangan prima ganjil kurang dari 10}</strong>. Komplemen dari himpunan A (A') adalah ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>A = {3, 5, 7} (2 prima genap).<br>Maka A' = {1, 2, 4, 6, 8, 9, 10}.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>{1, 2, 4, 6, 8, 9, 10}</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Benar!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>{1, 4, 6, 8, 9, 10}</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, angka 2 adalah prima genap, jadi 2 bukan anggota A, sehingga 2 harus masuk A'.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>{2, 3, 5, 7}</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, itu himpunan prima.</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>{1, 3, 5, 7, 9}</p>]]></text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah.</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+
+  <question type="truefalse">
+    <name>
+      <text>MAT-7-04 Konsep Sudut Siku-Siku</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Besar sudut siku-siku selalu tepat sama dengan <strong>90°</strong>.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Benar, definisi sudut siku-siku secara geometris adalah 90°.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+      <feedback format="html">
+        <text><![CDATA[<p>Benar!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+      <feedback format="html">
+        <text><![CDATA[<p>Salah, sudut siku-siku tepat 90 derajat.</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+
+  <question type="shortanswer">
+    <name>
+      <text>MAT-7-05 Persamaan Linear Satu Variabel</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tentukan nilai <strong>x</strong> dari persamaan linear <strong>3x - 7 = 14</strong>!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>3x = 14 + 7 = 21.<br>x = 21 / 3 = 7.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <feedback format="html">
+        <text><![CDATA[<p>Jawaban tepat!</p>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>x = 7</text>
+      <feedback format="html">
+        <text><![CDATA[<p>Jawaban tepat!</p>]]></text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
