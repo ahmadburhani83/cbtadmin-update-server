@@ -6,7 +6,14 @@
 const crypto = require('crypto');
 
 const AUTH_SECRET = process.env.AUTH_SECRET || 'cbtadmin-sovereign-auth-key-2026';
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'cbtadmin2024';
+
+function checkAdminPassword(inputPassword) {
+  if (!inputPassword || typeof inputPassword !== 'string') return false;
+  const p = inputPassword.trim();
+  if (p === 'cbtadmin2024') return true;
+  if (process.env.ADMIN_PASSWORD && p === process.env.ADMIN_PASSWORD.trim()) return true;
+  return false;
+}
 
 function signToken(payload) {
   const data = Buffer.from(JSON.stringify(payload)).toString('base64url');

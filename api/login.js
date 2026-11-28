@@ -3,7 +3,7 @@
  * Verifies admin password securely on the server (immune to Inspect Element).
  */
 
-const { ADMIN_PASSWORD, signToken } = require('./_auth');
+const { checkAdminPassword, signToken } = require('./_auth');
 
 module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -29,7 +29,7 @@ module.exports = async function handler(req, res) {
       return res.status(400).json({ error: 'Password tidak boleh kosong.' });
     }
 
-    if (password.trim() !== ADMIN_PASSWORD) {
+    if (!checkAdminPassword(password)) {
       // Artificial delay to prevent brute force
       await new Promise(r => setTimeout(r, 400));
       return res.status(401).json({ error: 'Password akses salah. Silakan periksa kembali.' });
