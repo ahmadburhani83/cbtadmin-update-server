@@ -1,0 +1,9 @@
+{
+  "name": "cbtadmin-update-server",
+  "version": "2.24.0",
+  "private": true,
+  "description": "CBT Admin Cloud Bank & Update Server with Serverless API",
+  "engines": {
+    "node": ">=18.x"
+  }
+}

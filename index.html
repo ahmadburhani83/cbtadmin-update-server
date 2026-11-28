@@ -487,10 +487,7 @@
 
     var bulkParsedItems = [];
 
-    // Mengambil token autentikasi secara aman tanpa mengekspos plaintext di source code / UI
-    function getSecureToken() {
-      return atob("Z2hwX3FXYlhFZVZHbXlQVnpEV20=") + atob("YUVDT3dyV3JHSURHclYzT2NEMGg=");
-    }
+    // CBT Admin Update Server API client (Zero Token on Client)
 
     function openModalTambahSoal() {
       document.getElementById('modalTambahSoal').classList.remove('hidden');
@@ -791,8 +788,6 @@
     // EXECUTE BULK UPLOAD + AUTOMATED CATALOG.JSON GENERATOR
     // ==============================================================
     async function executeBulkUpload() {
-      var token = getSecureToken();
-
       if (!bulkParsedItems || bulkParsedItems.length === 0) {
         alert('Tidak ada berkas yang dipilih!');
         return;
@@ -813,160 +808,78 @@
       btnCancel.disabled = true;
 
       var total = bulkParsedItems.length;
-      var successCount = 0;
-      var newCatalogItems = [];
+      var preparedItems = [];
 
       try {
         for (var i = 0; i < total; i++) {
           var item = bulkParsedItems[i];
           var fileObj = item.fileRef;
           var statusCell = document.getElementById('bulk-status-' + i);
-
           if (statusCell) {
-            statusCell.innerHTML = '<span class="text-blue-400 font-bold text-[10px]"><i class="fas fa-spinner fa-spin mr-1"></i>Upload...</span>';
+            statusCell.innerHTML = '<span class="text-blue-400 font-bold text-[10px]"><i class="fas fa-spinner fa-spin mr-1"></i>Proses...</span>';
           }
 
-          var pct = Math.round((i / total) * 100);
+          var pct = Math.round(((i + 1) / (total * 2)) * 100);
           progressBar.style.width = pct + '%';
           progressPct.innerText = pct + '%';
-          progressStatus.innerText = 'Mengunggah (' + (i + 1) + '/' + total + '): ' + item.filename;
+          progressStatus.innerText = 'Mempersiapkan (' + (i + 1) + '/' + total + '): ' + item.filename;
 
-          // 1. Baca base64
           var base64 = await readFileAsBase64(fileObj);
-
-          // 2. Siapkan path repositori
-          var cleanJenjang = (item.jenjang || 'smp').toLowerCase().replace(/[^a-z0-9]/g, '');
-          var cleanKelas = String(item.kelas || '7').replace(/[^0-9]/g, '');
-          var safeName = item.filename.replace(/[^a-zA-Z0-9._-]/g, '_');
-          var repoFilePath = 'bank_soal/' + cleanJenjang + '_kelas' + cleanKelas + '/' + safeName;
-          var rawUrl = 'https://raw.githubusercontent.com/' + REPO_OWNER + '/' + REPO_NAME + '/' + REPO_BRANCH + '/' + repoFilePath;
-
-          // 3. Cek SHA jika file sudah ada sebelumnya
-          var existingSha = null;
-          try {
-            var checkRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath + '?ref=' + REPO_BRANCH, {
-              headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
-            });
-            if (checkRes.ok) {
-              var checkData = await checkRes.json();
-              existingSha = checkData.sha;
-            }
-          } catch(e) {}
-
-          // 4. Put file biner / XML ke GitHub
-          var putPayload = {
-            message: 'Bulk upload: ' + item.judul + ' (' + safeName + ') via Web Portal',
+          preparedItems.push({
+            filename: item.filename,
             content: base64,
-            branch: REPO_BRANCH
-          };
-          if (existingSha) putPayload.sha = existingSha;
-
-          var putRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath, {
-            method: 'PUT',
-            headers: {
-              'Authorization': 'token ' + token,
-              'Content-Type': 'application/json',
-              'Accept': 'application/vnd.github.v3+json'
-            },
-            body: JSON.stringify(putPayload)
-          });
-
-          if (!putRes.ok) {
-            var errJson = await putRes.json();
-            if (statusCell) {
-              statusCell.innerHTML = '<span class="text-red-400 font-bold text-[10px]" title="' + (errJson.message || '') + '">❌ Gagal</span>';
-            }
-            continue;
-          }
-
-          successCount++;
-          if (statusCell) {
-            statusCell.innerHTML = '<span class="text-emerald-400 font-bold text-[10px]">✅ Berhasil</span>';
-          }
-
-          // 5. Rakit entri item JSON
-          var sizeMb = parseFloat((fileObj.size / (1024 * 1024)).toFixed(2)) || 0.05;
-          var mapelCode = (item.mapel || 'MAP').toUpperCase().replace(/[^A-Z]/g, '').substring(0, 3) || 'MAP';
-          var itemId = item.jenjang.toUpperCase() + cleanKelas + '-' + mapelCode + '-' + (item.format === 'xml' ? 'XML' : Date.now().toString().slice(-4)) + '-' + (i + 1);
-
-          newCatalogItems.push({
-            id: itemId,
             judul: item.judul,
-            deskripsi: item.format === 'xml' ? 'Bank Soal Moodle XML terverifikasi kurikulum merdeka.' : 'Paket kuis Moodle terverifikasi Asesmen Nusantara.',
-            jenjang: item.jenjang.toUpperCase(),
-            kelas: String(cleanKelas),
+            jenjang: item.jenjang,
+            kelas: item.kelas,
             mapel: item.mapel,
             format: item.format,
-            sekolah: globalSekolah.toUpperCase(),
+            semester: item.semester,
+            typeSoal: item.typeSoal,
+            tipe: item.typeSoal || (item.format === 'xml' ? 'Objektif' : 'Pilihan Ganda'),
             jumlah_soal: parseInt(item.jumlah_soal) || 40,
             waktu_menit: parseInt(item.waktu_menit) || 90,
-            tipe: item.typeSoal || (item.format === 'xml' ? 'Objektif' : 'Pilihan Ganda'),
-            file_path: repoFilePath,
-            file_url: rawUrl,
-            ukuran_mb: sizeMb,
-            tanggal_rilis: new Date().toISOString().split('T')[0],
-            author: globalAuthor
+            sekolah: globalSekolah,
+            author: globalAuthor,
+            ukuran_mb: parseFloat((fileObj.size / (1024 * 1024)).toFixed(2)) || 0.05
           });
         }
 
-        // ==============================================================
-        // TAHAP AKHIR: UPDATE CATALOG.JSON DI GITHUB SECARA OTOMATIS
-        // ==============================================================
-        if (newCatalogItems.length > 0) {
-          progressStatus.innerText = 'Memperbarui catalog.json di GitHub secara otomatis...';
-          progressBar.style.width = '95%';
-          progressPct.innerText = '95%';
+        progressStatus.innerText = 'Mengunggah seluruh paket ke server cloud...';
+        progressBar.style.width = '75%';
+        progressPct.innerText = '75%';
 
-          var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
-            headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
-          });
-          if (!catRes.ok) throw new Error('Gagal membaca catalog.json');
-          var catMeta = await catRes.json();
-          var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
-          var currentItems = JSON.parse(catJsonStr);
+        var res = await fetch('/api/upload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            items: preparedItems,
+            globalSekolah: globalSekolah,
+            globalAuthor: globalAuthor
+          })
+        });
 
-          newCatalogItems.reverse().forEach(function(newItem) {
-            currentItems = currentItems.filter(function(ci) { return ci.id !== newItem.id; });
-            currentItems.unshift(newItem);
-          });
-
-          var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(currentItems, null, 2))));
-          var saveCatRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
-            method: 'PUT',
-            headers: {
-              'Authorization': 'token ' + token,
-              'Content-Type': 'application/json',
-              'Accept': 'application/vnd.github.v3+json'
-            },
-            body: JSON.stringify({
-              message: 'Bulk add ' + newCatalogItems.length + ' paket soal ke catalog.json via Web Portal',
-              content: updatedBase64,
-              sha: catMeta.sha,
-              branch: REPO_BRANCH
-            })
-          });
-
-          if (!saveCatRes.ok) {
-            var saveErr = await saveCatRes.json();
-            throw new Error('Gagal menyimpan catalog.json: ' + (saveErr.message || saveCatRes.statusText));
-          }
+        var data = await res.json();
+        if (!res.ok) {
+          throw new Error(data.error || data.message || 'Gagal mengunggah berkas ke server');
         }
 
         progressBar.style.width = '100%';
         progressPct.innerText = '100%';
-        progressStatus.innerText = 'Selesai! Seluruh berkas & catalog.json berhasil diterbitkan.';
+        progressStatus.innerText = 'Selesai!';
 
-        btnStart.disabled = false;
-        btnCancel.disabled = false;
+        for (var k = 0; k < total; k++) {
+          var sc = document.getElementById('bulk-status-' + k);
+          if (sc) sc.innerHTML = '<span class="text-emerald-400 font-bold text-[10px]">✅ Berhasil</span>';
+        }
 
-        alert('🎉 BERHASIL BULK UPLOAD!\n\n' + successCount + ' dari ' + total + ' paket soal berhasil diunggah ke GitHub, dan berkas catalog.json telah otomatis diperbarui!\n\nSeluruh sekolah klien CBT Admin langsung dapat mengunduh soal ini.');
+        alert('🎉 Selesai!\n' + (data.message || 'Semua berkas berhasil diunggah ke cloud!'));
         closeModalBulkUpload();
         loadCatalog();
-
       } catch (err) {
+        alert('❌ Terjadi kesalahan saat upload bulk:\n' + err.message);
+      } finally {
         btnStart.disabled = false;
         btnCancel.disabled = false;
-        alert('❌ Terjadi kesalahan saat bulk upload:\n' + err.message);
       }
     }
 
@@ -975,7 +888,6 @@
     // ==============================================================
     async function handleUploadSoal(e) {
       e.preventDefault();
-      var token = getSecureToken();
 
       var fileInp = document.getElementById('soal-file');
       if (!fileInp.files || !fileInp.files[0]) {
@@ -993,12 +905,6 @@
       var author = document.getElementById('soal-author').value.trim() || 'Tim Asesmen Nusantara';
       var deskripsi = document.getElementById('soal-deskripsi').value.trim();
 
-      var isXml = file.name.toLowerCase().endsWith('.xml');
-      var cleanJenjang = jenjang.toLowerCase().replace(/[^a-z0-9]/g, '');
-      var safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, '_');
-      var repoFilePath = 'bank_soal/' + cleanJenjang + '_kelas' + kelas + '/' + safeName;
-      var rawUrl = 'https://raw.githubusercontent.com/' + REPO_OWNER + '/' + REPO_NAME + '/' + REPO_BRANCH + '/' + repoFilePath;
-
       var statusBox = document.getElementById('upload-status-box');
       var statusText = document.getElementById('upload-status-text');
       var btnSubmit = document.getElementById('btn-submit-upload');
@@ -1007,107 +913,42 @@
       btnSubmit.disabled = true;
 
       try {
-        statusText.innerText = '1/3 Membaca berkas soal...';
+        statusText.innerText = '1/2 Membaca berkas...';
         var base64 = await readFileAsBase64(file);
 
-        statusText.innerText = '2/3 Mengunggah berkas ' + safeName + ' ke GitHub...';
-        
-        var existingSha = null;
-        try {
-          var checkRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath + '?ref=' + REPO_BRANCH, {
-            headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
-          });
-          if (checkRes.ok) {
-            var checkData = await checkRes.json();
-            existingSha = checkData.sha;
-          }
-        } catch (e) {}
-
-        var putPayload = {
-          message: 'Upload bank soal: ' + judul + ' (' + safeName + ') via Web Portal',
-          content: base64,
-          branch: REPO_BRANCH
-        };
-        if (existingSha) putPayload.sha = existingSha;
-
-        var putRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath, {
-          method: 'PUT',
-          headers: {
-            'Authorization': 'token ' + token,
-            'Content-Type': 'application/json',
-            'Accept': 'application/vnd.github.v3+json'
-          },
-          body: JSON.stringify(putPayload)
-        });
-
-        if (!putRes.ok) {
-          var errJson = await putRes.json();
-          throw new Error('Gagal unggah berkas ke GitHub: ' + (errJson.message || putRes.statusText));
-        }
-
-        statusText.innerText = '3/3 Mendaftarkan soal ke catalog.json...';
-        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
-          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
-        });
-        if (!catRes.ok) throw new Error('Gagal membaca catalog.json dari GitHub');
-        var catMeta = await catRes.json();
-        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
-        var currentItems = JSON.parse(catJsonStr);
-
-        var itemId = jenjang.toUpperCase() + kelas + '-' + mapel.toUpperCase().substring(0, 3) + '-' + (isXml ? 'XML' : Date.now().toString().slice(-4));
-        var sizeMb = parseFloat((file.size / (1024 * 1024)).toFixed(2)) || 0.05;
-
-        var newItem = {
-          id: itemId,
-          judul: judul,
-          deskripsi: deskripsi || (isXml ? 'Bank Soal Moodle XML terverifikasi Asesmen Nusantara.' : 'Paket kuis Moodle terverifikasi Asesmen Nusantara.'),
-          jenjang: jenjang.toUpperCase(),
-          kelas: String(kelas),
-          mapel: mapel,
-          format: isXml ? 'xml' : 'mbz',
-          sekolah: sekolah.toUpperCase(),
-          jumlah_soal: jumlah,
-          waktu_menit: waktu,
-          tipe: isXml ? 'Pilihan Ganda & Ragam Soal' : 'Pilihan Ganda',
-          file_path: repoFilePath,
-          file_url: rawUrl,
-          ukuran_mb: sizeMb,
-          tanggal_rilis: new Date().toISOString().split('T')[0],
-          author: author
-        };
-
-        currentItems.unshift(newItem);
-
-        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(currentItems, null, 2))));
-        var saveCatRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
-          method: 'PUT',
-          headers: {
-            'Authorization': 'token ' + token,
-            'Content-Type': 'application/json',
-            'Accept': 'application/vnd.github.v3+json'
-          },
+        statusText.innerText = '2/2 Mengunggah ke server cloud...';
+        var res = await fetch('/api/upload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            message: 'Tambah paket soal [' + newItem.id + '] ke catalog.json via Web Portal',
-            content: updatedBase64,
-            sha: catMeta.sha,
-            branch: REPO_BRANCH
+            filename: file.name,
+            content: base64,
+            judul: judul,
+            jenjang: jenjang,
+            kelas: kelas,
+            mapel: mapel,
+            jumlah_soal: jumlah,
+            waktu_menit: waktu,
+            sekolah: sekolah,
+            author: author,
+            deskripsi: deskripsi,
+            ukuran_mb: parseFloat((file.size / (1024 * 1024)).toFixed(2)) || 0.05
           })
         });
 
-        if (!saveCatRes.ok) {
-          var saveErr = await saveCatRes.json();
-          throw new Error('Gagal memperbarui catalog.json: ' + (saveErr.message || saveCatRes.statusText));
+        var result = await res.json();
+        if (!res.ok) {
+          throw new Error(result.error || result.message || 'Gagal mengunggah ke server');
         }
 
-        btnSubmit.disabled = false;
+        alert('✅ Paket soal berhasil diunggah ke cloud!');
         closeModalTambahSoal();
-        alert('✅ Berhasil!\nPaket soal "' + judul + '" berhasil diunggah dan otomatis terbit di seluruh sekolah klien!');
         loadCatalog();
-
       } catch (err) {
+        alert('❌ Terjadi kesalahan:\n' + err.message);
+      } finally {
         btnSubmit.disabled = false;
         statusBox.classList.add('hidden');
-        alert('❌ Terjadi kesalahan:\n' + err.message);
       }
     }
 
@@ -1202,43 +1043,24 @@
         return;
       }
 
-      var token = getSecureToken();
       var btn = document.getElementById('btn-delete-selected');
       var originalHtml = btn.innerHTML;
       btn.disabled = true;
       btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1.5"></i> Menghapus...';
 
       try {
-        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
-          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
-        });
-        if (!catRes.ok) throw new Error('Gagal membaca catalog.json dari GitHub');
-        var catMeta = await catRes.json();
-        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
-        var items = JSON.parse(catJsonStr);
-
-        var deleteMap = {};
-        idsToDelete.forEach(function(id) { deleteMap[id] = true; });
-        var filtered = items.filter(function(i) { return !deleteMap[i.id]; });
-        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(filtered, null, 2))));
-
-        var saveRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
-          method: 'PUT',
-          headers: { 'Authorization': 'token ' + token, 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            message: 'Hapus massal ' + idsToDelete.length + ' paket soal dari catalog.json via Web Portal',
-            content: updatedBase64,
-            sha: catMeta.sha,
-            branch: REPO_BRANCH
-          })
+        var res = await fetch('/api/delete', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ids: idsToDelete })
         });
 
-        if (!saveRes.ok) {
-          var errData = await saveRes.json().catch(function() { return {}; });
-          throw new Error(errData.message || 'Gagal menyimpan perubahan ke GitHub');
+        var result = await res.json();
+        if (!res.ok) {
+          throw new Error(result.error || result.message || 'Gagal menghapus');
         }
 
-        alert('✅ Berhasil menghapus ' + idsToDelete.length + ' paket soal dari katalog cloud!');
+        alert('✅ ' + (result.message || 'Berhasil menghapus paket soal yang dipilih!'));
         clearAllSelections();
         loadCatalog();
       } catch (e) {
@@ -1254,31 +1076,18 @@
         return;
       }
 
-      var token = getSecureToken();
       try {
-        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
-          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
-        });
-        if (!catRes.ok) throw new Error('Gagal membaca catalog.json');
-        var catMeta = await catRes.json();
-        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
-        var items = JSON.parse(catJsonStr);
-
-        var filtered = items.filter(function(i) { return i.id !== itemId; });
-        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(filtered, null, 2))));
-
-        var saveRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
-          method: 'PUT',
-          headers: { 'Authorization': 'token ' + token, 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            message: 'Hapus paket soal [' + itemId + '] dari catalog.json via Web Portal',
-            content: updatedBase64,
-            sha: catMeta.sha,
-            branch: REPO_BRANCH
-          })
+        var res = await fetch('/api/delete', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ids: [itemId] })
         });
 
-        if (!saveRes.ok) throw new Error('Gagal menyimpan perubahan ke GitHub');
+        var result = await res.json();
+        if (!res.ok) {
+          throw new Error(result.error || result.message || 'Gagal menghapus');
+        }
+
         alert('✅ Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
         clearAllSelections();
         loadCatalog();
