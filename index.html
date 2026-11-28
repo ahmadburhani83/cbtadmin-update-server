@@ -16,6 +16,59 @@
 </head>
 <body class="text-slate-100 min-h-screen flex flex-col justify-between">
 
+  <!-- ============================================================== -->
+  <!-- SECURE LOGIN SCREEN (IMMUNE TO INSPECT ELEMENT) -->
+  <!-- ============================================================== -->
+  <div id="login-screen" class="fixed inset-0 z-50 bg-slate-950 flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-slate-900 border border-slate-800 rounded-3xl p-8 shadow-2xl relative overflow-hidden">
+      <!-- Glow ambient backdrop -->
+      <div class="absolute -top-12 -left-12 w-40 h-40 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-12 -right-12 w-40 h-40 bg-emerald-600/15 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="text-center mb-8 relative">
+        <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-blue-600 to-emerald-500 flex items-center justify-center shadow-lg shadow-blue-500/20 text-white text-2xl font-bold">
+          <i class="fas fa-shield-halved"></i>
+        </div>
+        <h2 class="text-2xl font-extrabold text-white tracking-tight">CBT Admin Cloud Portal</h2>
+        <p class="text-xs text-slate-400 mt-2">Autentikasi Diperlukan untuk Mengakses Dashboard & Pengelolaan Bank Soal</p>
+      </div>
+
+      <form id="login-form" onsubmit="handleLoginSubmit(event)" class="space-y-5 relative">
+        <div id="login-error" class="hidden p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs flex items-center space-x-2">
+          <i class="fas fa-exclamation-circle text-sm flex-shrink-0"></i>
+          <span id="login-error-text">Password salah.</span>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Password Akses Admin</label>
+          <div class="relative">
+            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-500">
+              <i class="fas fa-key text-xs"></i>
+            </span>
+            <input type="password" id="login-password-input" required placeholder="Masukkan password akses..." class="w-full bg-slate-950 border border-slate-700/80 rounded-xl pl-10 pr-10 py-3 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition">
+            <button type="button" onclick="togglePasswordVisibility()" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-500 hover:text-slate-300 transition">
+              <i class="fas fa-eye" id="toggle-pwd-icon"></i>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" id="btn-login-submit" class="w-full py-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-blue-600/30 flex items-center justify-center space-x-2 cursor-pointer">
+          <span id="btn-login-text">Masuk ke Dashboard</span>
+          <i class="fas fa-arrow-right text-xs"></i>
+        </button>
+
+        <div class="text-center pt-2">
+          <span class="text-[11px] text-slate-500 flex items-center justify-center space-x-1.5">
+            <i class="fas fa-lock text-[10px] text-emerald-400"></i>
+            <span>Verifikasi Serverless Terenkripsi HMAC-SHA256</span>
+          </span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="app-content" class="hidden flex flex-col min-h-screen">
+
   <!-- Top Navigation -->
   <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
@@ -37,9 +90,13 @@
           <i class="fas fa-plus-circle"></i>
           <span>Upload 1 Soal</span>
         </button>
-        <a href="https://github.com/ahmadburhani83/cbtadmin-update-server" target="_blank" rel="noreferrer" class="text-slate-400 hover:text-white text-sm font-medium flex items-center space-x-1.5 transition ml-2">
+        <a href="https://github.com/ahmadburhani83/cbtadmin-update-server" target="_blank" rel="noreferrer" class="text-slate-400 hover:text-white text-sm font-medium flex items-center space-x-1.5 transition ml-2" title="Repositori GitHub">
           <i class="fab fa-github text-base"></i>
         </a>
+        <button onclick="handleLogout()" class="px-3 py-1.5 bg-slate-800 hover:bg-red-500/20 text-slate-300 hover:text-red-300 border border-slate-700 hover:border-red-500/30 rounded-lg text-xs font-bold transition flex items-center space-x-1.5 ml-2 cursor-pointer" title="Keluar dari Dashboard">
+          <i class="fas fa-sign-out-alt"></i>
+          <span>Keluar</span>
+        </button>
       </div>
     </div>
   </header>
@@ -489,6 +546,115 @@
 
     // CBT Admin Update Server API client (Zero Token on Client)
 
+    function getStoredAuthToken() {
+      return sessionStorage.getItem('cbt_admin_session_token') || localStorage.getItem('cbt_admin_session_token') || '';
+    }
+
+    function setStoredAuthToken(token) {
+      if (token) {
+        sessionStorage.setItem('cbt_admin_session_token', token);
+        localStorage.setItem('cbt_admin_session_token', token);
+      } else {
+        sessionStorage.removeItem('cbt_admin_session_token');
+        localStorage.removeItem('cbt_admin_session_token');
+      }
+    }
+
+    async function checkAuthSession() {
+      var token = getStoredAuthToken();
+      if (!token) {
+        showLoginScreen();
+        return false;
+      }
+
+      try {
+        var res = await fetch('/api/verify', {
+          headers: { 'Authorization': 'Bearer ' + token }
+        });
+        if (res.ok) {
+          showDashboard();
+          return true;
+        } else {
+          showLoginScreen();
+          return false;
+        }
+      } catch (err) {
+        showLoginScreen();
+        return false;
+      }
+    }
+
+    function showLoginScreen() {
+      document.getElementById('login-screen').classList.remove('hidden');
+      document.getElementById('app-content').classList.add('hidden');
+    }
+
+    function showDashboard() {
+      document.getElementById('login-screen').classList.add('hidden');
+      document.getElementById('app-content').classList.remove('hidden');
+      loadCatalog();
+    }
+
+    function togglePasswordVisibility() {
+      var inp = document.getElementById('login-password-input');
+      var icon = document.getElementById('toggle-pwd-icon');
+      if (inp.type === 'password') {
+        inp.type = 'text';
+        icon.className = 'fas fa-eye-slash';
+      } else {
+        inp.type = 'password';
+        icon.className = 'fas fa-eye';
+      }
+    }
+
+    async function handleLoginSubmit(e) {
+      e.preventDefault();
+      var pwdInput = document.getElementById('login-password-input');
+      var errBox = document.getElementById('login-error');
+      var errText = document.getElementById('login-error-text');
+      var btn = document.getElementById('btn-login-submit');
+      var btnText = document.getElementById('btn-login-text');
+
+      var password = pwdInput.value.trim();
+      if (!password) return;
+
+      errBox.classList.add('hidden');
+      btn.disabled = true;
+      btnText.innerText = 'Memverifikasi...';
+
+      try {
+        var res = await fetch('/api/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
+          body: JSON.stringify({ password: password })
+        });
+        var data = await res.json();
+
+        if (!res.ok) {
+          throw new Error(data.error || 'Password akses salah!');
+        }
+
+        setStoredAuthToken(data.token);
+        pwdInput.value = '';
+        showDashboard();
+      } catch (err) {
+        errBox.classList.remove('hidden');
+        errText.innerText = err.message;
+        pwdInput.focus();
+      } finally {
+        btn.disabled = false;
+        btnText.innerText = 'Masuk ke Dashboard';
+      }
+    }
+
+    function handleLogout() {
+      if (confirm('Apakah Anda yakin ingin keluar dari dashboard admin?')) {
+        setStoredAuthToken(null);
+        showLoginScreen();
+      }
+    }
+
+
     function openModalTambahSoal() {
       document.getElementById('modalTambahSoal').classList.remove('hidden');
     }
@@ -850,7 +1016,7 @@
 
         var res = await fetch('/api/upload', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
           body: JSON.stringify({
             items: preparedItems,
             globalSekolah: globalSekolah,
@@ -919,7 +1085,7 @@
         statusText.innerText = '2/2 Mengunggah ke server cloud...';
         var res = await fetch('/api/upload', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
           body: JSON.stringify({
             filename: file.name,
             content: base64,
@@ -1051,7 +1217,7 @@
       try {
         var res = await fetch('/api/delete', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
           body: JSON.stringify({ ids: idsToDelete })
         });
 
@@ -1079,7 +1245,7 @@
       try {
         var res = await fetch('/api/delete', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
           body: JSON.stringify({ ids: [itemId] })
         });
 
@@ -1240,8 +1406,9 @@
     }
 
     document.addEventListener('DOMContentLoaded', function() {
-      loadCatalog();
+      checkAuthSession();
     });
   </script>
+  </div>
 </body>
 </html>

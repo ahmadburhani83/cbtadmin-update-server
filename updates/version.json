@@ -1,16 +1,16 @@
 {
-  "version": "2.24.0",
-  "build": 2026112805,
+  "version": "2.25.0",
+  "build": 2026112901,
   "theme_build": 2026112406,
-  "release_date": "2026-11-28",
-  "name": "CBT Admin Nusantara v2.24.0 (Moodle XML & Cloud Bank Soal Edition)",
+  "release_date": "2026-11-29",
+  "name": "CBT Admin Nusantara v2.25.0 (Compact Table & Cloud Portal Security)",
   "changelog": [
+    "Tampilan Baru: Tabel Bank Soal Moodle XML & MBZ yang Ramping, Compact, dan Selaras dengan Portal Cloud",
     "Fitur Baru: Dukungan Penuh Bank Soal Moodle XML (.xml) di Cloud Bank Soal",
     "Fitur Baru: Unggah Mandiri Berkas XML (.xml) langsung dari komputer/laptop ke Course & Kuis",
     "Perakitan Otomatis: Impor soal XML langsung membuat aktivitas Kuis baru atau disambungkan ke Kuis yang ada",
     "Filter Format Soal: Filter khusus untuk membedakan Bank Soal XML dan Paket Cadangan MBZ",
-    "Fitur Massal: Centang Massal untuk Mengaktifkan (Enable) & Menonaktifkan (Disable) Mata Pelajaran Sekaligus",
-    "Kotak Proses Loading Real-Time untuk Tambah Massal (Bulk)"
+    "Fitur Massal: Centang Massal untuk Mengaktifkan (Enable) & Menonaktifkan (Disable) Mata Pelajaran Sekaligus"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"

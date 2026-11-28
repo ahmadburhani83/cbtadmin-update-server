@@ -4,6 +4,8 @@
  * and atomically updates bank_soal/catalog.json without exposing GitHub Token to client browser.
  */
 
+const { extractAndVerifyRequest } = require('./_auth');
+
 const REPO_OWNER = process.env.REPO_OWNER || 'ahmadburhani83';
 const REPO_NAME = process.env.REPO_NAME || 'cbtadmin-update-server';
 const REPO_BRANCH = process.env.REPO_BRANCH || 'main';
@@ -21,7 +23,7 @@ module.exports = async function handler(req, res) {
   // CORS Headers
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
 
   if (req.method === 'OPTIONS') {
     return res.status(200).end();
@@ -29,6 +31,12 @@ module.exports = async function handler(req, res) {
 
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method Not Allowed. Use POST.' });
+  }
+
+  // Security Gate: Verify Authentication
+  const session = extractAndVerifyRequest(req);
+  if (!session) {
+    return res.status(401).json({ error: 'Akses ditolak. Sesi login tidak valid atau telah kedaluwarsa.' });
   }
 
   try {
