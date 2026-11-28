@@ -19,9 +19,13 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    const { password } = req.body || {};
+    let body = req.body;
+    if (typeof body === 'string') {
+      try { body = JSON.parse(body); } catch (e) { body = {}; }
+    }
+    const password = body && body.password ? String(body.password).trim() : '';
 
-    if (!password || typeof password !== 'string') {
+    if (!password) {
       return res.status(400).json({ error: 'Password tidak boleh kosong.' });
     }
 

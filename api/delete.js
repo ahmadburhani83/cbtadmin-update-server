@@ -41,7 +41,11 @@ module.exports = async function handler(req, res) {
 
   try {
     const token = getGitHubToken();
-    const body = req.body || {};
+    let body = req.body;
+    if (typeof body === 'string') {
+      try { body = JSON.parse(body); } catch (e) { body = {}; }
+    }
+    body = body || {};
     const ids = Array.isArray(body.ids) ? body.ids : (body.id ? [body.id] : []);
 
     if (ids.length === 0) {
