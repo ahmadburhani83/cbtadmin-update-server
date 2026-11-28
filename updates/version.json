@@ -1,15 +1,15 @@
 {
-  "version": "2.21.0",
-  "build": 2026112802,
+  "version": "2.22.0",
+  "build": 2026112803,
   "theme_build": 2026112406,
   "release_date": "2026-11-28",
-  "name": "CBT Admin Nusantara v2.21.0 (Bulk Add Edition)",
+  "name": "CBT Admin Nusantara v2.22.0 (Real-Time Bulk Progress Edition)",
   "changelog": [
-    "Fitur Baru: Tambah Massal (Bulk Add) Mata Pelajaran dan Kuis Ujian Sekaligus",
+    "Fitur Baru: Kotak Proses Loading Real-Time untuk Tambah Massal (Bulk)",
+    "Kotak proses terkunci anti-close dan anti-refresh saat pembuatan berjalan",
+    "Live Progress Bar 0-100% dan console log pembuatan per mata pelajaran & kuis",
     "Format Otomatis KELAS_MATA PELAJARAN dalam huruf kapital semua",
     "Live Interactive Preview saat mengetik kelas dan daftar mata pelajaran",
-    "Integrasi penuh GitHub Cloud: Pembaruan Sistem Otomatis 1-Klik",
-    "Fitur Bank Soal Cloud: Tarik dan pasang paket kuis (.mbz) langsung ke Moodle",
     "White-label UI: Pembersihan pengaturan repositori teknis pada panel pengguna"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
