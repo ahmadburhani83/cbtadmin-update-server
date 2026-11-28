@@ -28,14 +28,17 @@
           <p class="text-xs text-slate-400">Cloud Update & Bank Soal Server</p>
         </div>
       </div>
-      <div class="flex items-center space-x-3">
-        <button onclick="openModalTambahSoal()" class="inline-flex items-center space-x-2 px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-emerald-600/30">
-          <i class="fas fa-plus-circle"></i>
-          <span>Tambah Paket Soal</span>
+      <div class="flex items-center space-x-2.5">
+        <button onclick="openModalBulkUpload()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-blue-600/30">
+          <i class="fas fa-folder-open"></i>
+          <span>Bulk Upload Folder / File</span>
         </button>
-        <a href="https://github.com/ahmadburhani83/cbtadmin-update-server" target="_blank" rel="noreferrer" class="text-slate-400 hover:text-white text-sm font-medium flex items-center space-x-1.5 transition">
+        <button onclick="openModalTambahSoal()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-emerald-600/30">
+          <i class="fas fa-plus-circle"></i>
+          <span>Upload 1 Soal</span>
+        </button>
+        <a href="https://github.com/ahmadburhani83/cbtadmin-update-server" target="_blank" rel="noreferrer" class="text-slate-400 hover:text-white text-sm font-medium flex items-center space-x-1.5 transition ml-2">
           <i class="fab fa-github text-base"></i>
-          <span class="hidden sm:inline">GitHub</span>
         </a>
       </div>
     </div>
@@ -54,10 +57,16 @@
       <p class="mt-3 text-slate-400 text-sm sm:text-base leading-relaxed">
         Menyediakan repositori resmi paket kuis Moodle (<b>.mbz</b>), Bank Soal XML (<b>.xml</b>), serta berkas pembaruan otomatis (OTA) untuk seluruh sekolah klien CBT Admin Nusantara.
       </p>
-      <div class="mt-5 flex items-center justify-center space-x-3">
-        <button onclick="openModalTambahSoal()" class="px-5 py-2.5 bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-emerald-500/20 flex items-center space-x-2">
+      
+      <!-- Primary Action Buttons -->
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <button onclick="openModalBulkUpload()" class="px-5 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-blue-500/25 flex items-center space-x-2">
+          <i class="fas fa-folder-plus text-base"></i>
+          <span>📁 Bulk Upload 1 Folder / Banyak File Sekaligus</span>
+        </button>
+        <button onclick="openModalTambahSoal()" class="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-emerald-500/25 flex items-center space-x-2">
           <i class="fas fa-upload"></i>
-          <span>Tambah & Unggah Soal Baru (.xml / .mbz)</span>
+          <span>Upload 1 Soal Manual</span>
         </button>
         <button onclick="openModalToken()" class="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold rounded-xl text-sm border border-slate-700 transition flex items-center space-x-1.5">
           <i class="fas fa-key text-amber-400"></i>
@@ -157,9 +166,13 @@
 
         <!-- Action & Filter Controls -->
         <div class="flex flex-wrap items-center gap-2">
-          <button onclick="openModalTambahSoal()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5">
+          <button onclick="openModalBulkUpload()" class="bg-blue-600 hover:bg-blue-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5 shadow-sm">
+            <i class="fas fa-folder-open"></i>
+            <span>Bulk Upload</span>
+          </button>
+          <button onclick="openModalTambahSoal()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5 shadow-sm">
             <i class="fas fa-plus"></i>
-            <span>Tambah Soal</span>
+            <span>Upload 1 Soal</span>
           </button>
           <select id="filter-format" onchange="renderItems();" class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-blue-500">
             <option value="">Semua Format</option>
@@ -188,7 +201,128 @@
 
   </main>
 
-  <!-- Modal Tambah Paket Soal Baru -->
+  <!-- ============================================================== -->
+  <!-- MODAL BULK UPLOAD FOLDER / BANYAK FILE SEKALIGUS (FITUR BARU) -->
+  <!-- ============================================================== -->
+  <div id="modalBulkUpload" class="fixed inset-0 bg-slate-950/85 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-4xl p-6 shadow-2xl relative my-8 max-h-[90vh] flex flex-col">
+      
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-4 flex-shrink-0">
+        <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center font-bold text-base">
+            <i class="fas fa-folder-plus"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-base text-white">Bulk Upload: 1 Folder atau Banyak Berkas Sekaligus</h3>
+            <p class="text-xs text-slate-400">Pilih berkas/folder $\rightarrow$ Sistem otomatis membaca nama berkas & menghasilkan <code>catalog.json</code></p>
+          </div>
+        </div>
+        <button onclick="closeModalBulkUpload()" class="text-slate-400 hover:text-white text-xl p-1">&times;</button>
+      </div>
+
+      <!-- File / Folder Picker Area -->
+      <div class="flex-shrink-0 space-y-4 mb-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          
+          <!-- Tombol Pilih Folder -->
+          <div class="border-2 border-dashed border-blue-500/40 hover:border-blue-400 rounded-xl p-4 text-center cursor-pointer relative bg-blue-500/5 transition">
+            <input type="file" id="bulk-folder-input" webkitdirectory directory multiple onchange="handleBulkFilesSelected(this.files)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+            <i class="fas fa-folder-open text-2xl text-blue-400 mb-1"></i>
+            <div class="text-xs font-bold text-slate-200">📂 Unggah 1 Folder Penuh</div>
+            <p class="text-[11px] text-slate-400 mt-0.5">Pilih folder yang berisi berkas .xml / .mbz</p>
+          </div>
+
+          <!-- Tombol Pilih Banyak File -->
+          <div class="border-2 border-dashed border-emerald-500/40 hover:border-emerald-400 rounded-xl p-4 text-center cursor-pointer relative bg-emerald-500/5 transition">
+            <input type="file" id="bulk-files-input" accept=".xml,.mbz" multiple onchange="handleBulkFilesSelected(this.files)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+            <i class="fas fa-file-code text-2xl text-emerald-400 mb-1"></i>
+            <div class="text-xs font-bold text-slate-200">📑 Pilih Banyak Berkas (.xml / .mbz)</div>
+            <p class="text-[11px] text-slate-400 mt-0.5">Tekan Ctrl / Shift untuk memilih banyak file sekaligus</p>
+          </div>
+
+        </div>
+
+        <!-- Global Settings Bar -->
+        <div class="bg-slate-800/80 border border-slate-700/80 rounded-xl p-3 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+          <div>
+            <label class="block font-bold text-slate-400 uppercase mb-1 text-[10px]">Target Sekolah (Publik / Khusus)</label>
+            <input type="text" id="bulk-global-sekolah" value="ALL" placeholder="ALL" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-blue-500">
+          </div>
+          <div>
+            <label class="block font-bold text-slate-400 uppercase mb-1 text-[10px]">Penyusun / Author</label>
+            <input type="text" id="bulk-global-author" value="Tim Asesmen Nusantara" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-blue-500">
+          </div>
+          <div>
+            <label class="block font-bold text-slate-400 uppercase mb-1 text-[10px]">GitHub PAT Token *</label>
+            <input type="password" id="bulk-token-input" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-blue-500">
+          </div>
+        </div>
+      </div>
+
+      <!-- Table Header & Counter -->
+      <div class="flex items-center justify-between pb-2 text-xs flex-shrink-0">
+        <div class="font-bold text-slate-300">
+          Daftar Berkas Terdeteksi: <span id="bulk-count-badge" class="px-2 py-0.5 bg-blue-500/20 text-blue-400 rounded-full font-extrabold">0 Berkas</span>
+        </div>
+        <div class="text-slate-400 text-[11px]">
+          Anda dapat memeriksa dan mengedit data sebelum diunggah ke cloud.
+        </div>
+      </div>
+
+      <!-- Interactive Parsed Table Area (Scrollable) -->
+      <div class="flex-grow overflow-y-auto border border-slate-800 rounded-xl bg-slate-950/50 mb-4 min-h-[180px]">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-800/90 sticky top-0 border-b border-slate-700 text-slate-400 font-bold uppercase text-[10px] tracking-wider">
+            <tr>
+              <th class="p-2.5 w-10 text-center">#</th>
+              <th class="p-2.5 w-16 text-center">Format</th>
+              <th class="p-2.5 min-w-[180px]">Judul Paket Ujian</th>
+              <th class="p-2.5 w-24">Jenjang</th>
+              <th class="p-2.5 w-20">Kelas</th>
+              <th class="p-2.5 min-w-[130px]">Mata Pelajaran</th>
+              <th class="p-2.5 w-20 text-center">Soal</th>
+              <th class="p-2.5 w-24 text-center">Status</th>
+              <th class="p-2.5 w-10 text-center"><i class="fas fa-trash-alt"></i></th>
+            </tr>
+          </thead>
+          <tbody id="bulk-table-body" class="divide-y divide-slate-800/60 text-slate-200">
+            <tr>
+              <td colspan="9" class="p-8 text-center text-slate-500">
+                <i class="fas fa-folder-open text-3xl mb-2 text-slate-600 block"></i>
+                Belum ada berkas yang dipilih. Silakan klik tombol "Unggah 1 Folder" atau "Pilih Banyak Berkas" di atas.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Live Progress Bar -->
+      <div id="bulk-progress-container" class="hidden flex-shrink-0 mb-4 p-3.5 bg-blue-500/10 border border-blue-500/20 rounded-xl">
+        <div class="flex justify-between items-center text-xs font-bold text-blue-400 mb-1.5">
+          <span id="bulk-progress-status">Mengunggah berkas...</span>
+          <span id="bulk-progress-pct">0%</span>
+        </div>
+        <div class="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
+          <div id="bulk-progress-bar" class="bg-gradient-to-r from-blue-500 to-indigo-500 h-2.5 rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="flex items-center justify-between pt-3 border-t border-slate-800 flex-shrink-0">
+        <button type="button" onclick="closeModalBulkUpload()" id="btn-cancel-bulk" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl text-xs font-semibold transition">
+          Batal
+        </button>
+        <button type="button" id="btn-start-bulk" onclick="executeBulkUpload()" disabled class="px-5 py-2.5 bg-blue-600 hover:bg-blue-500 disabled:opacity-50 disabled:cursor-not-allowed text-white rounded-xl text-xs font-bold transition flex items-center space-x-2 shadow-lg shadow-blue-600/30">
+          <i class="fas fa-cloud-upload-alt text-sm"></i>
+          <span id="btn-start-bulk-text">Unggah & Buat JSON Otomatis (0 Berkas)</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Modal Tambah 1 Paket Soal Manual -->
   <div id="modalTambahSoal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
     <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-xl p-6 shadow-2xl relative my-8">
       <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-5">
@@ -196,7 +330,7 @@
           <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-bold text-sm">
             <i class="fas fa-upload"></i>
           </div>
-          <h3 class="font-bold text-base text-white">Terbitkan Paket Soal ke Cloud</h3>
+          <h3 class="font-bold text-base text-white">Unggah 1 Paket Soal Manual</h3>
         </div>
         <button onclick="closeModalTambahSoal()" class="text-slate-400 hover:text-white text-lg">&times;</button>
       </div>
@@ -355,6 +489,8 @@
     var REPO_NAME = 'cbtadmin-update-server';
     var REPO_BRANCH = 'main';
 
+    var bulkParsedItems = [];
+
     function getSavedToken() {
       return localStorage.getItem('cbt_github_pat') || '';
     }
@@ -378,6 +514,10 @@
       if (inpToken && token) {
         inpToken.value = token;
       }
+      var bulkToken = document.getElementById('bulk-token-input');
+      if (bulkToken && token) {
+        bulkToken.value = token;
+      }
     }
 
     function toggleTokenVisibility() {
@@ -400,6 +540,16 @@
     function closeModalTambahSoal() {
       document.getElementById('modalTambahSoal').classList.add('hidden');
       document.getElementById('upload-status-box').classList.add('hidden');
+    }
+
+    function openModalBulkUpload() {
+      document.getElementById('modalBulkUpload').classList.remove('hidden');
+      updateTokenButtonStatus();
+    }
+
+    function closeModalBulkUpload() {
+      document.getElementById('modalBulkUpload').classList.add('hidden');
+      document.getElementById('bulk-progress-container').classList.add('hidden');
     }
 
     function openModalToken() {
@@ -436,6 +586,649 @@
           titleInp.value = file.name.replace(/\.[^/.]+$/, '').replace(/_/g, ' ');
         }
       }
+    }
+
+    // ==============================================================
+    // INTELLIGENT FILENAME PARSER ENGINE
+    // ==============================================================
+    function parseFilenameInfo(filename) {
+      var nameNoExt = filename.replace(/\.(xml|mbz)$/i, '');
+      var isXml = filename.toLowerCase().endsWith('.xml');
+      var tokens = nameNoExt.split(/[_\-\s]+/);
+
+      // 1. Deteksi Jenjang
+      var jenjang = null;
+      for (var i = 0; i < tokens.length; i++) {
+        var tu = tokens[i].toUpperCase();
+        if (tu === 'SD' || tu === 'MI') { jenjang = 'SD'; break; }
+        if (tu === 'SMP' || tu === 'MTS') { jenjang = 'SMP'; break; }
+        if (tu === 'SMA' || tu === 'MA') { jenjang = 'SMA'; break; }
+        if (tu === 'SMK') { jenjang = 'SMK'; break; }
+      }
+
+      // 2. Deteksi Tingkat Kelas
+      var kelas = null;
+      var matchKls = nameNoExt.match(/(?:kelas|kls)[_\-\s]?([0-9]{1,2})/i);
+      if (matchKls) {
+        kelas = parseInt(matchKls[1]);
+      } else {
+        // Cek token angka murni 1 s.d. 12
+        for (var j = 0; j < tokens.length; j++) {
+          if (/^(?:[1-9]|1[0-2])$/.test(tokens[j])) {
+            kelas = parseInt(tokens[j]);
+            break;
+          }
+        }
+      }
+      if (!kelas || kelas < 1 || kelas > 12) kelas = 7;
+
+      // Infer jenjang jika belum ketemu
+      if (!jenjang) {
+        if (kelas <= 6) jenjang = 'SD';
+        else if (kelas <= 9) jenjang = 'SMP';
+        else jenjang = 'SMA';
+      }
+
+      // 3. Deteksi Mata Pelajaran
+      var lowerName = nameNoExt.toLowerCase();
+      var mapel = 'Mata Pelajaran';
+
+      if (/\binformatika\b/i.test(lowerName) || /\btik\b/i.test(lowerName) || /\bkomputer\b/i.test(lowerName)) {
+        mapel = 'Informatika';
+      } else if (/\bmatematika\b/i.test(lowerName) || /\bmat\b/i.test(lowerName) || /\bmtk\b/i.test(lowerName)) {
+        mapel = 'Matematika';
+      } else if (/\bipa\b/i.test(lowerName) || /\bsains\b/i.test(lowerName)) {
+        mapel = 'IPA';
+      } else if (/\bips\b/i.test(lowerName) || /\bsosial\b/i.test(lowerName)) {
+        mapel = 'IPS';
+      } else if (/\bindonesia\b/i.test(lowerName) || /\bbindo\b/i.test(lowerName)) {
+        mapel = 'Bahasa Indonesia';
+      } else if (/\binggris\b/i.test(lowerName) || /\bbing\b/i.test(lowerName)) {
+        mapel = 'Bahasa Inggris';
+      } else if (/\bpjok\b/i.test(lowerName) || /\bpenjas\b/i.test(lowerName) || /\bolahraga\b/i.test(lowerName)) {
+        mapel = 'PJOK';
+      } else if (/\bppkn\b/i.test(lowerName) || /\bpkn\b/i.test(lowerName) || /\bpancasila\b/i.test(lowerName)) {
+        mapel = 'PPKn';
+      } else if (/\bpai\b/i.test(lowerName) || /\bagama\b/i.test(lowerName)) {
+        mapel = 'Pendidikan Agama';
+      } else if (/\bseni\b/i.test(lowerName) || /\bbudaya\b/i.test(lowerName)) {
+        mapel = 'Seni Budaya';
+      } else if (/\bfisika\b/i.test(lowerName)) {
+        mapel = 'Fisika';
+      } else if (/\bkimia\b/i.test(lowerName)) {
+        mapel = 'Kimia';
+      } else if (/\bbiologi\b/i.test(lowerName)) {
+        mapel = 'Biologi';
+      } else if (/\bekonomi\b/i.test(lowerName)) {
+        mapel = 'Ekonomi';
+      } else if (/\bgeografi\b/i.test(lowerName)) {
+        mapel = 'Geografi';
+      } else if (/\bsosiologi\b/i.test(lowerName)) {
+        mapel = 'Sosiologi';
+      } else if (/\bsejarah\b/i.test(lowerName)) {
+        mapel = 'Sejarah';
+      } else {
+        // Fallback: hapus kata stopwords
+        var stopwords = {'SD':1,'MI':1,'SMP':1,'MTS':1,'SMA':1,'MA':1,'SMK':1,'KELAS':1,'KLS':1,'PAS':1,'PAT':1,'PTS':1,'SAS':1,'SAT':1,'US':1,'UJIAN':1,'SEMESTER':1,'FINAL':1,'SOAL':1,'CONTOH':1,'PAKET':1,'2024':1,'2025':1,'2026':1};
+        stopwords[String(kelas)] = 1;
+        var filteredTokens = tokens.filter(function(t) { return !stopwords[t.toUpperCase()]; });
+        if (filteredTokens.length > 0) {
+          mapel = filteredTokens.join(' ').replace(/\b\w/g, function(l){ return l.toUpperCase(); });
+        }
+      }
+
+      var judul = 'Penilaian Akhir Semester - ' + mapel + ' Kelas ' + kelas;
+
+      return {
+        filename: filename,
+        format: isXml ? 'xml' : 'mbz',
+        jenjang: jenjang,
+        kelas: kelas,
+        mapel: mapel,
+        judul: judul,
+        jumlah_soal: 40,
+        waktu_menit: 90
+      };
+    }
+
+    // ==============================================================
+    // BULK UPLOAD HANDLER (FOLDER / MULTI-FILE)
+    // ==============================================================
+    async function handleBulkFilesSelected(fileList) {
+      if (!fileList || fileList.length === 0) return;
+
+      var validFiles = [];
+      for (var i = 0; i < fileList.length; i++) {
+        var f = fileList[i];
+        var ln = f.name.toLowerCase();
+        if (ln.endsWith('.xml') || ln.endsWith('.mbz')) {
+          validFiles.push(f);
+        }
+      }
+
+      if (validFiles.length === 0) {
+        alert('Tidak ditemukan berkas berekstensi .xml atau .mbz di dalam folder/pilihan Anda.');
+        return;
+      }
+
+      bulkParsedItems = [];
+      var tbody = document.getElementById('bulk-table-body');
+      tbody.innerHTML = '<tr><td colspan="9" class="p-4 text-center text-blue-400 font-semibold"><i class="fas fa-spinner fa-spin mr-2"></i>Menganalisis ' + validFiles.length + ' berkas...</td></tr>';
+
+      for (var idx = 0; idx < validFiles.length; idx++) {
+        var fileObj = validFiles[idx];
+        var parsed = parseFilenameInfo(fileObj.name);
+        parsed.fileRef = fileObj;
+        parsed.idx = idx;
+
+        // Auto-count questions if XML
+        if (parsed.format === 'xml') {
+          try {
+            var textSlice = await readFileSlice(fileObj, 50000);
+            var qMatches = textSlice.match(/<question\b[^>]*\btype="(?!(category))/gi);
+            if (qMatches && qMatches.length > 0) {
+              parsed.jumlah_soal = qMatches.length;
+            }
+          } catch(e) {}
+        }
+
+        bulkParsedItems.push(parsed);
+      }
+
+      renderBulkTable();
+    }
+
+    function readFileSlice(file, bytes) {
+      return new Promise(function(resolve, reject) {
+        var reader = new FileReader();
+        var blob = file.slice(0, bytes || 50000);
+        reader.onload = function() { resolve(reader.result); };
+        reader.onerror = reject;
+        reader.readAsText(blob);
+      });
+    }
+
+    function renderBulkTable() {
+      var tbody = document.getElementById('bulk-table-body');
+      var badge = document.getElementById('bulk-count-badge');
+      var btnStart = document.getElementById('btn-start-bulk');
+      var btnText = document.getElementById('btn-start-bulk-text');
+
+      badge.innerText = bulkParsedItems.length + ' Berkas';
+      btnText.innerText = 'Unggah & Buat JSON Otomatis (' + bulkParsedItems.length + ' Berkas)';
+      btnStart.disabled = (bulkParsedItems.length === 0);
+
+      if (bulkParsedItems.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="9" class="p-8 text-center text-slate-500">Semua berkas telah dihapus. Silakan pilih kembali berkas/folder.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = '';
+      bulkParsedItems.forEach(function(item, i) {
+        var tr = document.createElement('tr');
+        tr.id = 'bulk-row-' + i;
+        tr.className = 'hover:bg-slate-900/60 transition';
+
+        var formatBadge = item.format === 'xml'
+          ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">XML</span>'
+          : '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20">MBZ</span>';
+
+        var html = '<td class="p-2 text-center text-slate-500 text-[11px] font-bold">' + (i + 1) + '</td>';
+        html += '<td class="p-2 text-center">' + formatBadge + '</td>';
+        
+        // Judul Input
+        html += '<td class="p-2">';
+        html += '<input type="text" value="' + escapeHtml(item.judul) + '" onchange="updateBulkItem(' + i + ', \'judul\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-100 text-xs focus:outline-none focus:border-blue-500">';
+        html += '<div class="text-[10px] text-slate-500 truncate max-w-[200px]" title="' + escapeHtml(item.filename) + '">' + escapeHtml(item.filename) + '</div>';
+        html += '</td>';
+
+        // Jenjang Select
+        html += '<td class="p-2">';
+        html += '<select onchange="updateBulkItem(' + i + ', \'jenjang\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs focus:outline-none">';
+        ['SD', 'SMP', 'SMA', 'SMK'].forEach(function(j) {
+          html += '<option value="' + j + '" ' + (item.jenjang === j ? 'selected' : '') + '>' + j + '</option>';
+        });
+        html += '</select></td>';
+
+        // Kelas Select
+        html += '<td class="p-2">';
+        html += '<select onchange="updateBulkItem(' + i + ', \'kelas\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs focus:outline-none">';
+        for (var k = 1; k <= 12; k++) {
+          html += '<option value="' + k + '" ' + (parseInt(item.kelas) === k ? 'selected' : '') + '>' + k + '</option>';
+        }
+        html += '</select></td>';
+
+        // Mapel Input
+        html += '<td class="p-2">';
+        html += '<input type="text" value="' + escapeHtml(item.mapel) + '" onchange="updateBulkItem(' + i + ', \'mapel\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-100 text-xs focus:outline-none focus:border-blue-500">';
+        html += '</td>';
+
+        // Jumlah Soal
+        html += '<td class="p-2 text-center">';
+        html += '<input type="number" value="' + item.jumlah_soal + '" onchange="updateBulkItem(' + i + ', \'jumlah_soal\', this.value)" class="w-14 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs text-center focus:outline-none">';
+        html += '</td>';
+
+        // Status
+        html += '<td class="p-2 text-center" id="bulk-status-' + i + '">';
+        html += '<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-400">Siap</span>';
+        html += '</td>';
+
+        // Delete Row
+        html += '<td class="p-2 text-center">';
+        html += '<button onclick="removeBulkItem(' + i + ')" class="text-slate-500 hover:text-red-400 p-1"><i class="fas fa-times"></i></button>';
+        html += '</td>';
+
+        tr.innerHTML = html;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function updateBulkItem(idx, field, val) {
+      if (bulkParsedItems[idx]) {
+        bulkParsedItems[idx][field] = val;
+      }
+    }
+
+    function removeBulkItem(idx) {
+      bulkParsedItems.splice(idx, 1);
+      renderBulkTable();
+    }
+
+    function escapeHtml(str) {
+      return (str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    // ==============================================================
+    // EXECUTE BULK UPLOAD + AUTOMATED CATALOG.JSON GENERATOR
+    // ==============================================================
+    async function executeBulkUpload() {
+      var token = document.getElementById('bulk-token-input').value.trim();
+      if (!token) {
+        alert('Silakan masukkan GitHub Personal Access Token (PAT) Anda terlebih dahulu!');
+        document.getElementById('bulk-token-input').focus();
+        return;
+      }
+      setSavedToken(token);
+
+      if (!bulkParsedItems || bulkParsedItems.length === 0) {
+        alert('Tidak ada berkas yang dipilih!');
+        return;
+      }
+
+      var globalSekolah = document.getElementById('bulk-global-sekolah').value.trim() || 'ALL';
+      var globalAuthor = document.getElementById('bulk-global-author').value.trim() || 'Tim Asesmen Nusantara';
+
+      var progressBox = document.getElementById('bulk-progress-container');
+      var progressBar = document.getElementById('bulk-progress-bar');
+      var progressStatus = document.getElementById('bulk-progress-status');
+      var progressPct = document.getElementById('bulk-progress-pct');
+      var btnStart = document.getElementById('btn-start-bulk');
+      var btnCancel = document.getElementById('btn-cancel-bulk');
+
+      progressBox.classList.remove('hidden');
+      btnStart.disabled = true;
+      btnCancel.disabled = true;
+
+      var total = bulkParsedItems.length;
+      var successCount = 0;
+      var newCatalogItems = [];
+
+      try {
+        for (var i = 0; i < total; i++) {
+          var item = bulkParsedItems[i];
+          var fileObj = item.fileRef;
+          var statusCell = document.getElementById('bulk-status-' + i);
+
+          if (statusCell) {
+            statusCell.innerHTML = '<span class="text-blue-400 font-bold text-[10px]"><i class="fas fa-spinner fa-spin mr-1"></i>Upload...</span>';
+          }
+
+          var pct = Math.round((i / total) * 100);
+          progressBar.style.width = pct + '%';
+          progressPct.innerText = pct + '%';
+          progressStatus.innerText = 'Mengunggah (' + (i + 1) + '/' + total + '): ' + item.filename;
+
+          // 1. Baca base64
+          var base64 = await readFileAsBase64(fileObj);
+
+          // 2. Siapkan path repositori
+          var cleanJenjang = (item.jenjang || 'smp').toLowerCase().replace(/[^a-z0-9]/g, '');
+          var cleanKelas = String(item.kelas || '7').replace(/[^0-9]/g, '');
+          var safeName = item.filename.replace(/[^a-zA-Z0-9._-]/g, '_');
+          var repoFilePath = 'bank_soal/' + cleanJenjang + '_kelas' + cleanKelas + '/' + safeName;
+          var rawUrl = 'https://raw.githubusercontent.com/' + REPO_OWNER + '/' + REPO_NAME + '/' + REPO_BRANCH + '/' + repoFilePath;
+
+          // 3. Cek SHA jika file sudah ada sebelumnya
+          var existingSha = null;
+          try {
+            var checkRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath + '?ref=' + REPO_BRANCH, {
+              headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
+            });
+            if (checkRes.ok) {
+              var checkData = await checkRes.json();
+              existingSha = checkData.sha;
+            }
+          } catch(e) {}
+
+          // 4. Put file biner / XML ke GitHub
+          var putPayload = {
+            message: 'Bulk upload: ' + item.judul + ' (' + safeName + ') via Web Portal',
+            content: base64,
+            branch: REPO_BRANCH
+          };
+          if (existingSha) putPayload.sha = existingSha;
+
+          var putRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath, {
+            method: 'PUT',
+            headers: {
+              'Authorization': 'token ' + token,
+              'Content-Type': 'application/json',
+              'Accept': 'application/vnd.github.v3+json'
+            },
+            body: JSON.stringify(putPayload)
+          });
+
+          if (!putRes.ok) {
+            var errJson = await putRes.json();
+            if (statusCell) {
+              statusCell.innerHTML = '<span class="text-red-400 font-bold text-[10px]" title="' + (errJson.message || '') + '">❌ Gagal</span>';
+            }
+            continue; // Lanjutkan ke file berikutnya
+          }
+
+          successCount++;
+          if (statusCell) {
+            statusCell.innerHTML = '<span class="text-emerald-400 font-bold text-[10px]">✅ Berhasil</span>';
+          }
+
+          // 5. Rakit entri item JSON
+          var sizeMb = parseFloat((fileObj.size / (1024 * 1024)).toFixed(2)) || 0.05;
+          var mapelCode = (item.mapel || 'MAP').toUpperCase().replace(/[^A-Z]/g, '').substring(0, 3) || 'MAP';
+          var itemId = item.jenjang.toUpperCase() + cleanKelas + '-' + mapelCode + '-' + (item.format === 'xml' ? 'XML' : Date.now().toString().slice(-4)) + '-' + (i + 1);
+
+          newCatalogItems.push({
+            id: itemId,
+            judul: item.judul,
+            deskripsi: item.format === 'xml' ? 'Bank Soal Moodle XML terverifikasi kurikulum merdeka.' : 'Paket kuis Moodle terverifikasi Asesmen Nusantara.',
+            jenjang: item.jenjang.toUpperCase(),
+            kelas: String(cleanKelas),
+            mapel: item.mapel,
+            format: item.format,
+            sekolah: globalSekolah.toUpperCase(),
+            jumlah_soal: parseInt(item.jumlah_soal) || 40,
+            waktu_menit: parseInt(item.waktu_menit) || 90,
+            tipe: item.format === 'xml' ? 'Pilihan Ganda & Ragam Soal' : 'Pilihan Ganda',
+            file_path: repoFilePath,
+            file_url: rawUrl,
+            ukuran_mb: sizeMb,
+            tanggal_rilis: new Date().toISOString().split('T')[0],
+            author: globalAuthor
+          });
+        }
+
+        // ==============================================================
+        // TAHAP AKHIR: UPDATE CATALOG.JSON DI GITHUB SECARA OTOMATIS
+        // ==============================================================
+        if (newCatalogItems.length > 0) {
+          progressStatus.innerText = 'Memperbarui catalog.json di GitHub secara otomatis...';
+          progressBar.style.width = '95%';
+          progressPct.innerText = '95%';
+
+          // Baca catalog.json terkini dari GitHub
+          var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
+            headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
+          });
+          if (!catRes.ok) throw new Error('Gagal membaca catalog.json');
+          var catMeta = await catRes.json();
+          var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
+          var currentItems = JSON.parse(catJsonStr);
+
+          // Masukkan item baru di depan katalog
+          newCatalogItems.reverse().forEach(function(newItem) {
+            // Hindari duplikasi jika id sama
+            currentItems = currentItems.filter(function(ci) { return ci.id !== newItem.id; });
+            currentItems.unshift(newItem);
+          });
+
+          // Commit perubahan catalog.json ke GitHub
+          var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(currentItems, null, 2))));
+          var saveCatRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
+            method: 'PUT',
+            headers: {
+              'Authorization': 'token ' + token,
+              'Content-Type': 'application/json',
+              'Accept': 'application/vnd.github.v3+json'
+            },
+            body: JSON.stringify({
+              message: 'Bulk add ' + newCatalogItems.length + ' paket soal ke catalog.json via Web Portal',
+              content: updatedBase64,
+              sha: catMeta.sha,
+              branch: REPO_BRANCH
+            })
+          });
+
+          if (!saveCatRes.ok) {
+            var saveErr = await saveCatRes.json();
+            throw new Error('Gagal menyimpan catalog.json: ' + (saveErr.message || saveCatRes.statusText));
+          }
+        }
+
+        progressBar.style.width = '100%';
+        progressPct.innerText = '100%';
+        progressStatus.innerText = 'Selesai! Seluruh berkas & catalog.json berhasil diterbitkan.';
+
+        btnStart.disabled = false;
+        btnCancel.disabled = false;
+
+        alert('🎉 BERHASIL BULK UPLOAD!\n\n' + successCount + ' dari ' + total + ' paket soal berhasil diunggah ke GitHub, dan berkas catalog.json telah otomatis diperbarui!\n\nSeluruh sekolah klien CBT Admin langsung dapat mengunduh soal ini.');
+        closeModalBulkUpload();
+        loadCatalog();
+
+      } catch (err) {
+        btnStart.disabled = false;
+        btnCancel.disabled = false;
+        alert('❌ Terjadi kesalahan saat bulk upload:\n' + err.message);
+      }
+    }
+
+    // ==============================================================
+    // SINGLE UPLOAD LOGIC
+    // ==============================================================
+    async function handleUploadSoal(e) {
+      e.preventDefault();
+      var token = document.getElementById('soal-token').value.trim();
+      if (!token) {
+        alert('Silakan masukkan GitHub Personal Access Token (PAT) terlebih dahulu!');
+        return;
+      }
+      setSavedToken(token);
+
+      var fileInp = document.getElementById('soal-file');
+      if (!fileInp.files || !fileInp.files[0]) {
+        alert('Silakan pilih berkas .xml atau .mbz!');
+        return;
+      }
+      var file = fileInp.files[0];
+      var judul = document.getElementById('soal-judul').value.trim();
+      var jenjang = document.getElementById('soal-jenjang').value;
+      var kelas = document.getElementById('soal-kelas').value;
+      var mapel = document.getElementById('soal-mapel').value.trim();
+      var jumlah = parseInt(document.getElementById('soal-jumlah').value) || 40;
+      var waktu = parseInt(document.getElementById('soal-waktu').value) || 90;
+      var sekolah = document.getElementById('soal-sekolah').value.trim() || 'ALL';
+      var author = document.getElementById('soal-author').value.trim() || 'Tim Asesmen Nusantara';
+      var deskripsi = document.getElementById('soal-deskripsi').value.trim();
+
+      var isXml = file.name.toLowerCase().endsWith('.xml');
+      var cleanJenjang = jenjang.toLowerCase().replace(/[^a-z0-9]/g, '');
+      var safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, '_');
+      var repoFilePath = 'bank_soal/' + cleanJenjang + '_kelas' + kelas + '/' + safeName;
+      var rawUrl = 'https://raw.githubusercontent.com/' + REPO_OWNER + '/' + REPO_NAME + '/' + REPO_BRANCH + '/' + repoFilePath;
+
+      var statusBox = document.getElementById('upload-status-box');
+      var statusText = document.getElementById('upload-status-text');
+      var btnSubmit = document.getElementById('btn-submit-upload');
+
+      statusBox.classList.remove('hidden');
+      btnSubmit.disabled = true;
+
+      try {
+        statusText.innerText = '1/3 Membaca berkas soal...';
+        var base64 = await readFileAsBase64(file);
+
+        statusText.innerText = '2/3 Mengunggah berkas ' + safeName + ' ke GitHub...';
+        
+        var existingSha = null;
+        try {
+          var checkRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath + '?ref=' + REPO_BRANCH, {
+            headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
+          });
+          if (checkRes.ok) {
+            var checkData = await checkRes.json();
+            existingSha = checkData.sha;
+          }
+        } catch (e) {}
+
+        var putPayload = {
+          message: 'Upload bank soal: ' + judul + ' (' + safeName + ') via Web Portal',
+          content: base64,
+          branch: REPO_BRANCH
+        };
+        if (existingSha) putPayload.sha = existingSha;
+
+        var putRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath, {
+          method: 'PUT',
+          headers: {
+            'Authorization': 'token ' + token,
+            'Content-Type': 'application/json',
+            'Accept': 'application/vnd.github.v3+json'
+          },
+          body: JSON.stringify(putPayload)
+        });
+
+        if (!putRes.ok) {
+          var errJson = await putRes.json();
+          throw new Error('Gagal unggah berkas ke GitHub: ' + (errJson.message || putRes.statusText));
+        }
+
+        statusText.innerText = '3/3 Mendaftarkan soal ke catalog.json...';
+        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
+          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
+        });
+        if (!catRes.ok) throw new Error('Gagal membaca catalog.json dari GitHub');
+        var catMeta = await catRes.json();
+        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
+        var currentItems = JSON.parse(catJsonStr);
+
+        var itemId = jenjang.toUpperCase() + kelas + '-' + mapel.toUpperCase().substring(0, 3) + '-' + (isXml ? 'XML' : Date.now().toString().slice(-4));
+        var sizeMb = parseFloat((file.size / (1024 * 1024)).toFixed(2)) || 0.05;
+
+        var newItem = {
+          id: itemId,
+          judul: judul,
+          deskripsi: deskripsi || (isXml ? 'Bank Soal Moodle XML terverifikasi Asesmen Nusantara.' : 'Paket kuis Moodle terverifikasi Asesmen Nusantara.'),
+          jenjang: jenjang.toUpperCase(),
+          kelas: String(kelas),
+          mapel: mapel,
+          format: isXml ? 'xml' : 'mbz',
+          sekolah: sekolah.toUpperCase(),
+          jumlah_soal: jumlah,
+          waktu_menit: waktu,
+          tipe: isXml ? 'Pilihan Ganda & Ragam Soal' : 'Pilihan Ganda',
+          file_path: repoFilePath,
+          file_url: rawUrl,
+          ukuran_mb: sizeMb,
+          tanggal_rilis: new Date().toISOString().split('T')[0],
+          author: author
+        };
+
+        currentItems.unshift(newItem);
+
+        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(currentItems, null, 2))));
+        var saveCatRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
+          method: 'PUT',
+          headers: {
+            'Authorization': 'token ' + token,
+            'Content-Type': 'application/json',
+            'Accept': 'application/vnd.github.v3+json'
+          },
+          body: JSON.stringify({
+            message: 'Tambah paket soal [' + newItem.id + '] ke catalog.json via Web Portal',
+            content: updatedBase64,
+            sha: catMeta.sha,
+            branch: REPO_BRANCH
+          })
+        });
+
+        if (!saveCatRes.ok) {
+          var saveErr = await saveCatRes.json();
+          throw new Error('Gagal memperbarui catalog.json: ' + (saveErr.message || saveCatRes.statusText));
+        }
+
+        btnSubmit.disabled = false;
+        closeModalTambahSoal();
+        alert('✅ Berhasil!\nPaket soal "' + judul + '" berhasil diunggah dan otomatis terbit di seluruh sekolah klien!');
+        loadCatalog();
+
+      } catch (err) {
+        btnSubmit.disabled = false;
+        statusBox.classList.add('hidden');
+        alert('❌ Terjadi kesalahan:\n' + err.message);
+      }
+    }
+
+    async function deleteCatalogItem(itemId) {
+      var token = getSavedToken();
+      if (!token) {
+        alert('Silakan simpan Token GitHub terlebih dahulu melalui tombol "Atur Token GitHub" di atas!');
+        openModalToken();
+        return;
+      }
+      if (!confirm('Apakah Anda yakin ingin menghapus paket soal [' + itemId + '] dari katalog cloud?')) {
+        return;
+      }
+
+      try {
+        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
+          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
+        });
+        if (!catRes.ok) throw new Error('Gagal membaca catalog.json');
+        var catMeta = await catRes.json();
+        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
+        var items = JSON.parse(catJsonStr);
+
+        var filtered = items.filter(function(i) { return i.id !== itemId; });
+        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(filtered, null, 2))));
+
+        var saveRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
+          method: 'PUT',
+          headers: { 'Authorization': 'token ' + token, 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: 'Hapus paket soal [' + itemId + '] dari catalog.json via Web Portal',
+            content: updatedBase64,
+            sha: catMeta.sha,
+            branch: REPO_BRANCH
+          })
+        });
+
+        if (!saveRes.ok) throw new Error('Gagal menyimpan perubahan ke GitHub');
+        alert('Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
+        loadCatalog();
+      } catch (e) {
+        alert('Gagal menghapus: ' + e.message);
+      }
+    }
+
+    function readFileAsBase64(file) {
+      return new Promise(function(resolve, reject) {
+        var reader = new FileReader();
+        reader.onload = function() {
+          var base64 = reader.result.split(',')[1];
+          resolve(base64);
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
     }
 
     // Load Version Info
@@ -542,215 +1335,6 @@
 
         card.innerHTML = html;
         container.appendChild(card);
-      });
-    }
-
-    // UPLOAD LOGIC KE GITHUB VIA REST API
-    async function handleUploadSoal(e) {
-      e.preventDefault();
-      var token = document.getElementById('soal-token').value.trim();
-      if (!token) {
-        alert('Silakan masukkan GitHub Personal Access Token (PAT) terlebih dahulu!');
-        return;
-      }
-      setSavedToken(token);
-
-      var fileInp = document.getElementById('soal-file');
-      if (!fileInp.files || !fileInp.files[0]) {
-        alert('Silakan pilih berkas .xml atau .mbz!');
-        return;
-      }
-      var file = fileInp.files[0];
-      var judul = document.getElementById('soal-judul').value.trim();
-      var jenjang = document.getElementById('soal-jenjang').value;
-      var kelas = document.getElementById('soal-kelas').value;
-      var mapel = document.getElementById('soal-mapel').value.trim();
-      var jumlah = parseInt(document.getElementById('soal-jumlah').value) || 40;
-      var waktu = parseInt(document.getElementById('soal-waktu').value) || 90;
-      var sekolah = document.getElementById('soal-sekolah').value.trim() || 'ALL';
-      var author = document.getElementById('soal-author').value.trim() || 'Tim Asesmen Nusantara';
-      var deskripsi = document.getElementById('soal-deskripsi').value.trim();
-
-      var isXml = file.name.toLowerCase().endsWith('.xml');
-      var cleanJenjang = jenjang.toLowerCase().replace(/[^a-z0-9]/g, '');
-      var safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, '_');
-      var repoFilePath = 'bank_soal/' + cleanJenjang + '_kelas' + kelas + '/' + safeName;
-      var rawUrl = 'https://raw.githubusercontent.com/' + REPO_OWNER + '/' + REPO_NAME + '/' + REPO_BRANCH + '/' + repoFilePath;
-
-      var statusBox = document.getElementById('upload-status-box');
-      var statusText = document.getElementById('upload-status-text');
-      var btnSubmit = document.getElementById('btn-submit-upload');
-
-      statusBox.classList.remove('hidden');
-      btnSubmit.disabled = true;
-
-      try {
-        statusText.innerText = '1/3 Membaca berkas soal...';
-        var base64 = await readFileAsBase64(file);
-
-        statusText.innerText = '2/3 Mengunggah berkas ' + safeName + ' ke GitHub...';
-        
-        // Cek SHA file jika sudah ada
-        var existingSha = null;
-        try {
-          var checkRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath + '?ref=' + REPO_BRANCH, {
-            headers: {
-              'Authorization': 'token ' + token,
-              'Accept': 'application/vnd.github.v3+json'
-            }
-          });
-          if (checkRes.ok) {
-            var checkData = await checkRes.json();
-            existingSha = checkData.sha;
-          }
-        } catch (e) {}
-
-        // Put file ke GitHub
-        var putPayload = {
-          message: 'Upload bank soal: ' + judul + ' (' + safeName + ') via Web Portal',
-          content: base64,
-          branch: REPO_BRANCH
-        };
-        if (existingSha) putPayload.sha = existingSha;
-
-        var putRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath, {
-          method: 'PUT',
-          headers: {
-            'Authorization': 'token ' + token,
-            'Content-Type': 'application/json',
-            'Accept': 'application/vnd.github.v3+json'
-          },
-          body: JSON.stringify(putPayload)
-        });
-
-        if (!putRes.ok) {
-          var errJson = await putRes.json();
-          throw new Error('Gagal unggah berkas ke GitHub: ' + (errJson.message || putRes.statusText));
-        }
-
-        statusText.innerText = '3/3 Mendaftarkan soal ke catalog.json...';
-        // Fetch current catalog.json
-        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
-          headers: {
-            'Authorization': 'token ' + token,
-            'Accept': 'application/vnd.github.v3+json'
-          }
-        });
-        if (!catRes.ok) throw new Error('Gagal membaca catalog.json dari GitHub');
-        var catMeta = await catRes.json();
-        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
-        var currentItems = JSON.parse(catJsonStr);
-
-        var itemId = jenjang.toUpperCase() + kelas + '-' + mapel.toUpperCase().substring(0, 3) + '-' + (isXml ? 'XML' : Date.now().toString().slice(-4));
-        var sizeMb = parseFloat((file.size / (1024 * 1024)).toFixed(2)) || 0.05;
-
-        var newItem = {
-          id: itemId,
-          judul: judul,
-          deskripsi: deskripsi || (isXml ? 'Bank Soal Moodle XML terverifikasi Asesmen Nusantara.' : 'Paket kuis Moodle terverifikasi Asesmen Nusantara.'),
-          jenjang: jenjang.toUpperCase(),
-          kelas: String(kelas),
-          mapel: mapel,
-          format: isXml ? 'xml' : 'mbz',
-          sekolah: sekolah.toUpperCase(),
-          jumlah_soal: jumlah,
-          waktu_menit: waktu,
-          tipe: isXml ? 'Pilihan Ganda & Ragam Soal' : 'Pilihan Ganda',
-          file_path: repoFilePath,
-          file_url: rawUrl,
-          ukuran_mb: sizeMb,
-          tanggal_rilis: new Date().toISOString().split('T')[0],
-          author: author
-        };
-
-        // Unshift ke katalog
-        currentItems.unshift(newItem);
-
-        // Save catalog.json
-        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(currentItems, null, 2))));
-        var saveCatRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
-          method: 'PUT',
-          headers: {
-            'Authorization': 'token ' + token,
-            'Content-Type': 'application/json',
-            'Accept': 'application/vnd.github.v3+json'
-          },
-          body: JSON.stringify({
-            message: 'Tambah paket soal [' + newItem.id + '] ke catalog.json via Web Portal',
-            content: updatedBase64,
-            sha: catMeta.sha,
-            branch: REPO_BRANCH
-          })
-        });
-
-        if (!saveCatRes.ok) {
-          var saveErr = await saveCatRes.json();
-          throw new Error('Gagal memperbarui catalog.json: ' + (saveErr.message || saveCatRes.statusText));
-        }
-
-        btnSubmit.disabled = false;
-        closeModalTambahSoal();
-        alert('✅ Berhasil!\nPaket soal "' + judul + '" berhasil diunggah dan otomatis terbit di seluruh sekolah klien!');
-        loadCatalog();
-
-      } catch (err) {
-        btnSubmit.disabled = false;
-        statusBox.classList.add('hidden');
-        alert('❌ Terjadi kesalahan:\n' + err.message);
-      }
-    }
-
-    async function deleteCatalogItem(itemId) {
-      var token = getSavedToken();
-      if (!token) {
-        alert('Silakan simpan Token GitHub terlebih dahulu melalui tombol "Atur Token GitHub" di atas!');
-        openModalToken();
-        return;
-      }
-      if (!confirm('Apakah Anda yakin ingin menghapus paket soal [' + itemId + '] dari katalog cloud?')) {
-        return;
-      }
-
-      try {
-        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
-          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
-        });
-        if (!catRes.ok) throw new Error('Gagal membaca catalog.json');
-        var catMeta = await catRes.json();
-        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
-        var items = JSON.parse(catJsonStr);
-
-        var filtered = items.filter(function(i) { return i.id !== itemId; });
-        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(filtered, null, 2))));
-
-        var saveRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
-          method: 'PUT',
-          headers: { 'Authorization': 'token ' + token, 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            message: 'Hapus paket soal [' + itemId + '] dari catalog.json via Web Portal',
-            content: updatedBase64,
-            sha: catMeta.sha,
-            branch: REPO_BRANCH
-          })
-        });
-
-        if (!saveRes.ok) throw new Error('Gagal menyimpan perubahan ke GitHub');
-        alert('Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
-        loadCatalog();
-      } catch (e) {
-        alert('Gagal menghapus: ' + e.message);
-      }
-    }
-
-    function readFileAsBase64(file) {
-      return new Promise(function(resolve, reject) {
-        var reader = new FileReader();
-        reader.onload = function() {
-          var base64 = reader.result.split(',')[1];
-          resolve(base64);
-        };
-        reader.onerror = reject;
-        reader.readAsDataURL(file);
       });
     }
 
