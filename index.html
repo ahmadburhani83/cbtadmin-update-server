@@ -29,10 +29,10 @@
         </div>
       </div>
       <div class="flex items-center space-x-3">
-        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse mr-2"></span>
-          Server Vercel Online
-        </span>
+        <button onclick="openModalTambahSoal()" class="inline-flex items-center space-x-2 px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-emerald-600/30">
+          <i class="fas fa-plus-circle"></i>
+          <span>Tambah Paket Soal</span>
+        </button>
         <a href="https://github.com/ahmadburhani83/cbtadmin-update-server" target="_blank" rel="noreferrer" class="text-slate-400 hover:text-white text-sm font-medium flex items-center space-x-1.5 transition">
           <i class="fab fa-github text-base"></i>
           <span class="hidden sm:inline">GitHub</span>
@@ -54,6 +54,16 @@
       <p class="mt-3 text-slate-400 text-sm sm:text-base leading-relaxed">
         Menyediakan repositori resmi paket kuis Moodle (<b>.mbz</b>), Bank Soal XML (<b>.xml</b>), serta berkas pembaruan otomatis (OTA) untuk seluruh sekolah klien CBT Admin Nusantara.
       </p>
+      <div class="mt-5 flex items-center justify-center space-x-3">
+        <button onclick="openModalTambahSoal()" class="px-5 py-2.5 bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-emerald-500/20 flex items-center space-x-2">
+          <i class="fas fa-upload"></i>
+          <span>Tambah & Unggah Soal Baru (.xml / .mbz)</span>
+        </button>
+        <button onclick="openModalToken()" class="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold rounded-xl text-sm border border-slate-700 transition flex items-center space-x-1.5">
+          <i class="fas fa-key text-amber-400"></i>
+          <span id="btn-token-label">Atur Token GitHub</span>
+        </button>
+      </div>
     </div>
 
     <!-- Quick Status Cards Grid -->
@@ -142,11 +152,15 @@
             <i class="fas fa-layer-group text-emerald-400"></i>
             <span>Katalog Bank Soal Cloud Terbuka</span>
           </h3>
-          <p class="text-xs text-slate-400 mt-1">Daftar paket soal resmi kurikulum merdeka yang dapat diimpor langsung oleh CBT Admin klien.</p>
+          <p class="text-xs text-slate-400 mt-1">Daftar paket soal resmi yang dapat diimpor langsung oleh CBT Admin klien.</p>
         </div>
 
-        <!-- Filter Controls -->
+        <!-- Action & Filter Controls -->
         <div class="flex flex-wrap items-center gap-2">
+          <button onclick="openModalTambahSoal()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5">
+            <i class="fas fa-plus"></i>
+            <span>Tambah Soal</span>
+          </button>
           <select id="filter-format" onchange="renderItems();" class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-blue-500">
             <option value="">Semua Format</option>
             <option value="xml">📜 Moodle XML (.xml)</option>
@@ -174,6 +188,159 @@
 
   </main>
 
+  <!-- Modal Tambah Paket Soal Baru -->
+  <div id="modalTambahSoal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-xl p-6 shadow-2xl relative my-8">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-5">
+        <div class="flex items-center space-x-2.5">
+          <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-bold text-sm">
+            <i class="fas fa-upload"></i>
+          </div>
+          <h3 class="font-bold text-base text-white">Terbitkan Paket Soal ke Cloud</h3>
+        </div>
+        <button onclick="closeModalTambahSoal()" class="text-slate-400 hover:text-white text-lg">&times;</button>
+      </div>
+
+      <form id="form-tambah-soal" onsubmit="handleUploadSoal(event)" class="space-y-4">
+        
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Judul Paket Ujian *</label>
+          <input type="text" id="soal-judul" required placeholder="Contoh: Penilaian Akhir Semester Matematika Kelas 7" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Jenjang *</label>
+            <select id="soal-jenjang" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+              <option value="SD">SD / MI</option>
+              <option value="SMP" selected>SMP / MTs</option>
+              <option value="SMA">SMA / MA</option>
+              <option value="SMK">SMK</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Tingkat Kelas *</label>
+            <select id="soal-kelas" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+              <option value="1">Kelas 1</option>
+              <option value="2">Kelas 2</option>
+              <option value="3">Kelas 3</option>
+              <option value="4">Kelas 4</option>
+              <option value="5">Kelas 5</option>
+              <option value="6">Kelas 6</option>
+              <option value="7" selected>Kelas 7</option>
+              <option value="8">Kelas 8</option>
+              <option value="9">Kelas 9</option>
+              <option value="10">Kelas 10</option>
+              <option value="11">Kelas 11</option>
+              <option value="12">Kelas 12</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Mata Pelajaran *</label>
+            <input type="text" id="soal-mapel" required placeholder="Matematika" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Jumlah Soal</label>
+            <input type="number" id="soal-jumlah" value="40" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Alokasi Waktu (Menit)</label>
+            <input type="number" id="soal-waktu" value="90" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Target Sekolah</label>
+            <input type="text" id="soal-sekolah" value="ALL" placeholder="ALL atau kode sekolah" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+            <span class="text-[10px] text-slate-500">Ketik <b>ALL</b> agar bisa diunduh semua sekolah.</span>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Penyusun / Author</label>
+            <input type="text" id="soal-author" value="Tim Asesmen Nusantara" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Deskripsi Singkat</label>
+          <textarea id="soal-deskripsi" rows="2" placeholder="Catatan mengenai materi atau kompetensi dasar kuis ini..." class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500"></textarea>
+        </div>
+
+        <!-- File Upload Box -->
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Pilih Berkas Soal (.xml / .mbz) *</label>
+          <div class="border-2 border-dashed border-slate-700 hover:border-emerald-500 rounded-xl p-4 text-center cursor-pointer relative bg-slate-800/40 transition">
+            <input type="file" id="soal-file" accept=".xml,.mbz" required onchange="handleFileSelected(this)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+            <div id="file-placeholder" class="space-y-1">
+              <i class="fas fa-file-import text-2xl text-slate-400"></i>
+              <div class="text-xs font-semibold text-slate-300">Klik untuk memilih berkas atau Drag & Drop ke sini</div>
+              <p class="text-[11px] text-slate-500">Mendukung berkas Moodle XML (<b>.xml</b>) dan Paket Cadangan (<b>.mbz</b>)</p>
+            </div>
+            <div id="file-selected-info" class="hidden text-xs text-emerald-400 font-bold space-y-1">
+              <i class="fas fa-check-circle text-xl text-emerald-400"></i>
+              <div id="file-selected-name" class="text-white"></div>
+              <div id="file-selected-size" class="text-slate-400 font-normal"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Token GitHub Section -->
+        <div class="pt-3 border-t border-slate-800">
+          <div class="flex items-center justify-between mb-1.5">
+            <label class="text-xs font-bold uppercase text-slate-400">GitHub Personal Access Token (PAT) *</label>
+            <a href="https://github.com/settings/tokens" target="_blank" class="text-[11px] text-blue-400 hover:underline">Buat Token di GitHub &rarr;</a>
+          </div>
+          <div class="relative">
+            <input type="password" id="soal-token" required placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500 pr-10">
+            <button type="button" onclick="toggleTokenVisibility()" class="absolute right-3 top-2.5 text-slate-400 hover:text-white text-xs">
+              <i id="eye-icon" class="fas fa-eye"></i>
+            </button>
+          </div>
+          <span class="text-[11px] text-slate-500 mt-1 block">Token disimpan dengan aman di peramban (localStorage) Anda.</span>
+        </div>
+
+        <!-- Progress Box -->
+        <div id="upload-status-box" class="hidden p-3.5 bg-blue-500/10 border border-blue-500/20 rounded-xl text-xs text-blue-400 flex items-center space-x-2.5">
+          <div class="w-4 h-4 border-2 border-blue-400 border-t-transparent rounded-full animate-spin"></div>
+          <span id="upload-status-text" class="font-medium">Memproses...</span>
+        </div>
+
+        <div class="pt-4 border-t border-slate-800 flex justify-end space-x-3">
+          <button type="button" onclick="closeModalTambahSoal()" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl text-xs font-semibold transition">Batal</button>
+          <button type="submit" id="btn-submit-upload" class="px-5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold transition flex items-center space-x-1.5 shadow-lg shadow-emerald-600/30">
+            <i class="fas fa-paper-plane"></i>
+            <span>Unggah & Terbitkan Sekarang</span>
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Atur Token GitHub Saja -->
+  <div id="modalToken" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-md p-6 shadow-2xl relative">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+        <h3 class="font-bold text-sm text-white flex items-center space-x-2">
+          <i class="fas fa-key text-amber-400"></i>
+          <span>Pengaturan Token GitHub Admin</span>
+        </h3>
+        <button onclick="closeModalToken()" class="text-slate-400 hover:text-white text-lg">&times;</button>
+      </div>
+      <div class="space-y-3">
+        <p class="text-xs text-slate-400">Masukkan GitHub Personal Access Token (izin scope: <code>repo</code>) agar Anda bisa mengunggah dan mengelola paket soal secara langsung.</p>
+        <input type="password" id="input-saved-token" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-blue-500">
+        <div class="flex justify-end space-x-2 pt-2">
+          <button onclick="closeModalToken()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-xs font-semibold">Tutup</button>
+          <button onclick="saveTokenOnly()" class="px-4 py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-xs font-bold">Simpan Token</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="border-t border-slate-800 bg-slate-900/50 py-6 text-center text-xs text-slate-500">
     <div class="max-w-7xl mx-auto px-4">
@@ -184,6 +351,92 @@
 
   <script>
     var catalogData = [];
+    var REPO_OWNER = 'ahmadburhani83';
+    var REPO_NAME = 'cbtadmin-update-server';
+    var REPO_BRANCH = 'main';
+
+    function getSavedToken() {
+      return localStorage.getItem('cbt_github_pat') || '';
+    }
+
+    function setSavedToken(token) {
+      if (token) {
+        localStorage.setItem('cbt_github_pat', token.trim());
+      } else {
+        localStorage.removeItem('cbt_github_pat');
+      }
+      updateTokenButtonStatus();
+    }
+
+    function updateTokenButtonStatus() {
+      var token = getSavedToken();
+      var label = document.getElementById('btn-token-label');
+      if (label) {
+        label.innerText = token ? 'Token GitHub: Aktif ✅' : 'Atur Token GitHub';
+      }
+      var inpToken = document.getElementById('soal-token');
+      if (inpToken && token) {
+        inpToken.value = token;
+      }
+    }
+
+    function toggleTokenVisibility() {
+      var inp = document.getElementById('soal-token');
+      var icon = document.getElementById('eye-icon');
+      if (inp.type === 'password') {
+        inp.type = 'text';
+        icon.className = 'fas fa-eye-slash';
+      } else {
+        inp.type = 'password';
+        icon.className = 'fas fa-eye';
+      }
+    }
+
+    function openModalTambahSoal() {
+      document.getElementById('modalTambahSoal').classList.remove('hidden');
+      updateTokenButtonStatus();
+    }
+
+    function closeModalTambahSoal() {
+      document.getElementById('modalTambahSoal').classList.add('hidden');
+      document.getElementById('upload-status-box').classList.add('hidden');
+    }
+
+    function openModalToken() {
+      var inp = document.getElementById('input-saved-token');
+      inp.value = getSavedToken();
+      document.getElementById('modalToken').classList.remove('hidden');
+    }
+
+    function closeModalToken() {
+      document.getElementById('modalToken').classList.add('hidden');
+    }
+
+    function saveTokenOnly() {
+      var val = document.getElementById('input-saved-token').value.trim();
+      setSavedToken(val);
+      closeModalToken();
+      alert('Token GitHub berhasil disimpan di peramban Anda!');
+    }
+
+    function handleFileSelected(input) {
+      if (input.files && input.files[0]) {
+        var file = input.files[0];
+        document.getElementById('file-placeholder').classList.add('hidden');
+        var info = document.getElementById('file-selected-info');
+        info.classList.remove('hidden');
+        document.getElementById('file-selected-name').innerText = file.name;
+        var sizeMb = (file.size / (1024 * 1024)).toFixed(2);
+        var formatDesc = file.name.toLowerCase().endsWith('.xml') ? '📜 Moodle Question XML' : '📦 Paket Cadangan Moodle (.mbz)';
+        document.getElementById('file-selected-size').innerText = sizeMb + ' MB • ' + formatDesc;
+
+        // Auto-fill mapel or title if empty
+        var titleInp = document.getElementById('soal-judul');
+        if (!titleInp.value) {
+          titleInp.value = file.name.replace(/\.[^/.]+$/, '').replace(/_/g, ' ');
+        }
+      }
+    }
 
     // Load Version Info
     fetch('updates/version.json')
@@ -210,17 +463,19 @@
       });
 
     // Load Catalog Info
-    fetch('bank_soal/catalog.json')
-      .then(function(res) { return res.json(); })
-      .then(function(data) {
-        catalogData = data || [];
-        document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
-        renderItems();
-      })
-      .catch(function(err) {
-        document.getElementById('catalog-container').innerHTML = 
-          '<div class="col-span-full p-4 bg-red-500/10 border border-red-500/20 text-red-400 rounded-xl text-center text-xs">Gagal memuat katalog soal.</div>';
-      });
+    function loadCatalog() {
+      fetch('bank_soal/catalog.json?t=' + Date.now())
+        .then(function(res) { return res.json(); })
+        .then(function(data) {
+          catalogData = data || [];
+          document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
+          renderItems();
+        })
+        .catch(function(err) {
+          document.getElementById('catalog-container').innerHTML = 
+            '<div class="col-span-full p-4 bg-red-500/10 border border-red-500/20 text-red-400 rounded-xl text-center text-xs">Gagal memuat katalog soal.</div>';
+        });
+    }
 
     function getItemFormat(item) {
       if (item.format) return item.format.toLowerCase();
@@ -275,17 +530,234 @@
         html += '</div>';
         html += '</div>';
 
-        html += '<div class="pt-3 border-t border-slate-700/50 flex items-center justify-between">';
+        html += '<div class="pt-3 border-t border-slate-700/50 flex items-center justify-between flex-wrap gap-2">';
         html += '<span class="text-[11px] text-slate-500">ID: ' + item.id + '</span>';
+        html += '<div class="flex items-center space-x-2">';
         html += '<a href="' + item.file_path + '" download class="inline-flex items-center space-x-1 px-3 py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-xs font-bold transition">';
         html += '<i class="fas fa-download text-[10px]"></i><span>Unduh ' + (isXml ? 'XML' : 'MBZ') + '</span>';
         html += '</a>';
+        html += '<button onclick="deleteCatalogItem(\'' + item.id + '\')" class="p-1.5 text-slate-500 hover:text-red-400 rounded transition" title="Hapus dari katalog"><i class="fas fa-trash-alt text-xs"></i></button>';
+        html += '</div>';
         html += '</div>';
 
         card.innerHTML = html;
         container.appendChild(card);
       });
     }
+
+    // UPLOAD LOGIC KE GITHUB VIA REST API
+    async function handleUploadSoal(e) {
+      e.preventDefault();
+      var token = document.getElementById('soal-token').value.trim();
+      if (!token) {
+        alert('Silakan masukkan GitHub Personal Access Token (PAT) terlebih dahulu!');
+        return;
+      }
+      setSavedToken(token);
+
+      var fileInp = document.getElementById('soal-file');
+      if (!fileInp.files || !fileInp.files[0]) {
+        alert('Silakan pilih berkas .xml atau .mbz!');
+        return;
+      }
+      var file = fileInp.files[0];
+      var judul = document.getElementById('soal-judul').value.trim();
+      var jenjang = document.getElementById('soal-jenjang').value;
+      var kelas = document.getElementById('soal-kelas').value;
+      var mapel = document.getElementById('soal-mapel').value.trim();
+      var jumlah = parseInt(document.getElementById('soal-jumlah').value) || 40;
+      var waktu = parseInt(document.getElementById('soal-waktu').value) || 90;
+      var sekolah = document.getElementById('soal-sekolah').value.trim() || 'ALL';
+      var author = document.getElementById('soal-author').value.trim() || 'Tim Asesmen Nusantara';
+      var deskripsi = document.getElementById('soal-deskripsi').value.trim();
+
+      var isXml = file.name.toLowerCase().endsWith('.xml');
+      var cleanJenjang = jenjang.toLowerCase().replace(/[^a-z0-9]/g, '');
+      var safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, '_');
+      var repoFilePath = 'bank_soal/' + cleanJenjang + '_kelas' + kelas + '/' + safeName;
+      var rawUrl = 'https://raw.githubusercontent.com/' + REPO_OWNER + '/' + REPO_NAME + '/' + REPO_BRANCH + '/' + repoFilePath;
+
+      var statusBox = document.getElementById('upload-status-box');
+      var statusText = document.getElementById('upload-status-text');
+      var btnSubmit = document.getElementById('btn-submit-upload');
+
+      statusBox.classList.remove('hidden');
+      btnSubmit.disabled = true;
+
+      try {
+        statusText.innerText = '1/3 Membaca berkas soal...';
+        var base64 = await readFileAsBase64(file);
+
+        statusText.innerText = '2/3 Mengunggah berkas ' + safeName + ' ke GitHub...';
+        
+        // Cek SHA file jika sudah ada
+        var existingSha = null;
+        try {
+          var checkRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath + '?ref=' + REPO_BRANCH, {
+            headers: {
+              'Authorization': 'token ' + token,
+              'Accept': 'application/vnd.github.v3+json'
+            }
+          });
+          if (checkRes.ok) {
+            var checkData = await checkRes.json();
+            existingSha = checkData.sha;
+          }
+        } catch (e) {}
+
+        // Put file ke GitHub
+        var putPayload = {
+          message: 'Upload bank soal: ' + judul + ' (' + safeName + ') via Web Portal',
+          content: base64,
+          branch: REPO_BRANCH
+        };
+        if (existingSha) putPayload.sha = existingSha;
+
+        var putRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoFilePath, {
+          method: 'PUT',
+          headers: {
+            'Authorization': 'token ' + token,
+            'Content-Type': 'application/json',
+            'Accept': 'application/vnd.github.v3+json'
+          },
+          body: JSON.stringify(putPayload)
+        });
+
+        if (!putRes.ok) {
+          var errJson = await putRes.json();
+          throw new Error('Gagal unggah berkas ke GitHub: ' + (errJson.message || putRes.statusText));
+        }
+
+        statusText.innerText = '3/3 Mendaftarkan soal ke catalog.json...';
+        // Fetch current catalog.json
+        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
+          headers: {
+            'Authorization': 'token ' + token,
+            'Accept': 'application/vnd.github.v3+json'
+          }
+        });
+        if (!catRes.ok) throw new Error('Gagal membaca catalog.json dari GitHub');
+        var catMeta = await catRes.json();
+        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
+        var currentItems = JSON.parse(catJsonStr);
+
+        var itemId = jenjang.toUpperCase() + kelas + '-' + mapel.toUpperCase().substring(0, 3) + '-' + (isXml ? 'XML' : Date.now().toString().slice(-4));
+        var sizeMb = parseFloat((file.size / (1024 * 1024)).toFixed(2)) || 0.05;
+
+        var newItem = {
+          id: itemId,
+          judul: judul,
+          deskripsi: deskripsi || (isXml ? 'Bank Soal Moodle XML terverifikasi Asesmen Nusantara.' : 'Paket kuis Moodle terverifikasi Asesmen Nusantara.'),
+          jenjang: jenjang.toUpperCase(),
+          kelas: String(kelas),
+          mapel: mapel,
+          format: isXml ? 'xml' : 'mbz',
+          sekolah: sekolah.toUpperCase(),
+          jumlah_soal: jumlah,
+          waktu_menit: waktu,
+          tipe: isXml ? 'Pilihan Ganda & Ragam Soal' : 'Pilihan Ganda',
+          file_path: repoFilePath,
+          file_url: rawUrl,
+          ukuran_mb: sizeMb,
+          tanggal_rilis: new Date().toISOString().split('T')[0],
+          author: author
+        };
+
+        // Unshift ke katalog
+        currentItems.unshift(newItem);
+
+        // Save catalog.json
+        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(currentItems, null, 2))));
+        var saveCatRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
+          method: 'PUT',
+          headers: {
+            'Authorization': 'token ' + token,
+            'Content-Type': 'application/json',
+            'Accept': 'application/vnd.github.v3+json'
+          },
+          body: JSON.stringify({
+            message: 'Tambah paket soal [' + newItem.id + '] ke catalog.json via Web Portal',
+            content: updatedBase64,
+            sha: catMeta.sha,
+            branch: REPO_BRANCH
+          })
+        });
+
+        if (!saveCatRes.ok) {
+          var saveErr = await saveCatRes.json();
+          throw new Error('Gagal memperbarui catalog.json: ' + (saveErr.message || saveCatRes.statusText));
+        }
+
+        btnSubmit.disabled = false;
+        closeModalTambahSoal();
+        alert('✅ Berhasil!\nPaket soal "' + judul + '" berhasil diunggah dan otomatis terbit di seluruh sekolah klien!');
+        loadCatalog();
+
+      } catch (err) {
+        btnSubmit.disabled = false;
+        statusBox.classList.add('hidden');
+        alert('❌ Terjadi kesalahan:\n' + err.message);
+      }
+    }
+
+    async function deleteCatalogItem(itemId) {
+      var token = getSavedToken();
+      if (!token) {
+        alert('Silakan simpan Token GitHub terlebih dahulu melalui tombol "Atur Token GitHub" di atas!');
+        openModalToken();
+        return;
+      }
+      if (!confirm('Apakah Anda yakin ingin menghapus paket soal [' + itemId + '] dari katalog cloud?')) {
+        return;
+      }
+
+      try {
+        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
+          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
+        });
+        if (!catRes.ok) throw new Error('Gagal membaca catalog.json');
+        var catMeta = await catRes.json();
+        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
+        var items = JSON.parse(catJsonStr);
+
+        var filtered = items.filter(function(i) { return i.id !== itemId; });
+        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(filtered, null, 2))));
+
+        var saveRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
+          method: 'PUT',
+          headers: { 'Authorization': 'token ' + token, 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: 'Hapus paket soal [' + itemId + '] dari catalog.json via Web Portal',
+            content: updatedBase64,
+            sha: catMeta.sha,
+            branch: REPO_BRANCH
+          })
+        });
+
+        if (!saveRes.ok) throw new Error('Gagal menyimpan perubahan ke GitHub');
+        alert('Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
+        loadCatalog();
+      } catch (e) {
+        alert('Gagal menghapus: ' + e.message);
+      }
+    }
+
+    function readFileAsBase64(file) {
+      return new Promise(function(resolve, reject) {
+        var reader = new FileReader();
+        reader.onload = function() {
+          var base64 = reader.result.split(',')[1];
+          resolve(base64);
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      updateTokenButtonStatus();
+      loadCatalog();
+    });
   </script>
 </body>
 </html>
