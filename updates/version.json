@@ -1,10 +1,11 @@
 {
-  "version": "2.25.0",
-  "build": 2026112901,
+  "version": "2.25.1",
+  "build": 2026112902,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.25.0 (Compact Table & Cloud Portal Security)",
+  "name": "CBT Admin Nusantara v2.25.1 (OTA Verification Release)",
   "changelog": [
+    "Pembaruan v2.25.1: Verifikasi OTA 1-Click Update & Optimalisasi Tabel Bank Soal",
     "Tampilan Baru: Tabel Bank Soal Moodle XML & MBZ yang Ramping, Compact, dan Selaras dengan Portal Cloud",
     "Fitur Baru: Dukungan Penuh Bank Soal Moodle XML (.xml) di Cloud Bank Soal",
     "Fitur Baru: Unggah Mandiri Berkas XML (.xml) langsung dari komputer/laptop ke Course & Kuis",
