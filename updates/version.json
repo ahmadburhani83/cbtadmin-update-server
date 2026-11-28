@@ -1,16 +1,16 @@
 {
-  "version": "2.26.0",
-  "build": 2026112903,
+  "version": "2.26.1",
+  "build": 2026112904,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.26.0 (Filter Kategori Mata Pelajaran)",
+  "name": "CBT Admin Nusantara v2.26.1 (Fitur Pindah Kategori Mata Pelajaran)",
   "changelog": [
-    "Fitur Baru: Filter Kategori Kursus di halaman Mata Pelajaran (mata_pelajaran.php)",
-    "Penyaringan Fleksibel: Menampilkan mata pelajaran secara dinamis berdasarkan kategori yang dipilih atau Semua Kategori",
-    "Dukungan Kategori Bertingkat: Mendukung penyaringan kategori induk dan subkategori secara otomatis",
-    "Preservasi Filter: Filter kategori tetap aktif saat melakukan pencarian, pengaktifan massal, dan toggle visibilitas",
-    "Tampilan Baru: Tabel Bank Soal Moodle XML & MBZ yang Ramping, Compact, dan Selaras dengan Portal Cloud",
-    "Fitur Massal: Centang Massal untuk Mengaktifkan (Enable) & Menonaktifkan (Disable) Mata Pelajaran Sekaligus"
+    "Fitur Baru: Pindah Kategori Massal & Satuan di halaman Mata Pelajaran (mata_pelajaran.php)",
+    "Pindah Massal Instan: Centang beberapa mapel lalu pilih kategori tujuan dan klik Pindahkan",
+    "Modal Pindah Satuan: Tombol pintas ikon folder (📁) pada setiap baris untuk memindahkan kategori satu mapel secara cepat",
+    "Integrasi Moodle Core: Menggunakan API core move_courses() untuk pembaruan hierarki dan cache kursus secara sempurna",
+    "Filter Kategori Interaktif: Penyaringan dinamis daftar mapel berdasarkan kategori dan pencarian",
+    "Preservasi Filter: Pilihan kategori tetap terjaga saat memindahkan mata pelajaran maupun mengubah visibilitas"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
