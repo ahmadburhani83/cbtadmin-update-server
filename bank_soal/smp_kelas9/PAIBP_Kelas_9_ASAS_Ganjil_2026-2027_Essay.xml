@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/PAI-BP/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027/Essay</text>
+    </category>
+  </question>
+  <question type="essay">
+    <name><text>No 1 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Jelaskan perbedaan mendasar antara Kiamat Sugra dan Kiamat Kubra baik dari segi objek</p><p>yang terkena dampaknya, sifat kejadiannya, maupun hikmah teologis di balik kedua peristiwa</p><p>tersebut bagi pembentukan karakter manusia!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Kiamat Sugra: Bersifat parsial/Lokal (seperti kematian individu, gempa bumi, kecelakaan). Dampaknya menyadarkan manusia akan kerapuhan hidup di dunia secara personal.<br/>Kiamat Kubra: Bersifat universal dan total (kehancuran seluruh alam semesta). Dampaknya menyadarkan manusia akan akhir dari seluruh sejarah peradaban dan pertanggungjawaban mutlak di hadapan Allah.<br/>Hikmah: Mendorong manusia agar selalu siap siaga, tidak sombong, dan senantiasa berorientasi pada kehidupan kekal di akhirat.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 2 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Di era digital, fenomena flexing (pamer harta dan kemewahan) di media sosial sering kali</p><p>memicu sifat ria, sombong, dan hilangnya kepekaan sosial terhadap fakir miskin. Analisislah</p><p>fenomena ini dikaitkan dengan konsep keimanan kepada Hari Akhir (khususnya kesadaran</p><p>tentang Yaumul Hisab)!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Fenomena flexing sering kali didorong oleh ria, ujub, dan kecintaan berlebihan pada dunia (hubbud dunya). Orang yang beriman kepada Hari Akhir dan menyadari adanya Yaumul Hisab akan memahami bahwa setiap harta yang dipamerkan untuk kesombongan akan menjadi beban hisab yang sangat berat di hadapan Allah, serta mengabaikan hak-hak orang fakir yang memicu kesenjangan sosial.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 3 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Berbeda dengan penyebaran agama di beberapa belahan dunia lain yang terkadang</p><p>melibatkan penaklukan wilayah, alur penyebaran Islam di Nusantara dikenal berlangsung</p><p>secara damai dan kultural. Jelaskan 3 (tiga) cara/strategi dakwah yang dilakukan oleh para</p><p>mubalig dalam proses penyebaran Islam di Nusantara, dan jelaskan mengapa strategi tersebut</p><p>sangat mudah diterima oleh masyarakat lokal!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Tiga cara/strategi dakwah penyebaran Islam di Nusantara:<br/>Perdagangan: Para pedagang muslim dari Arab, Persia, dan Gujarat berdagang sambil berdakwah. Sikap mereka yang jujur, santun, dan dapat dipercaya membuat penduduk lokal bersimpati dan tertarik memeluk Islam.<br/>Perkawinan: Pedagang muslim yang menetap menikah dengan perempuan lokal, termasuk putri bangsawan/raja. Sebelum menikah, pihak perempuan diislamkan terlebih dahulu. Hal ini membentuk keluarga muslim dan perlahan meluas menjadi komunitas muslim yang kuat.<br/>Pendidikan: Para ulama dan wali (seperti Wali Songo) mendirikan pondok pesantren. Di sana masyarakat diajarkan agama Islam tanpa membedakan kasta.<br/>Kesenian dan Budaya: Dakwah dilakukan melalui media seni yang sudah disukai masyarakat, seperti wayang, gamelan, dan tembang (suluk). Ulama menyisipkan ajaran tauhid dan akhlak Islam ke dalam kesenian tersebut tanpa menghapus budaya aslinya secara ekstrem. Alasan mudah diterima: Karena pendekatan yang digunakan bersifat damai, simpatik, menghargai budaya setempat (akulturasi), dan Islam tidak mengenal sistem kasta, sehingga memberikan rasa keadilan sosial bagi seluruh lapisan masyarakat.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 4 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Munculnya kerajaan-kerajaan Islam (Kesultanan) seperti Samudera Pasai di Sumatra, Demak</p><p>di Jawa, dan Gowa-Tallo di Sulawesi memberikan dampak penyebaran Islam yang sangat</p><p>masif. Analisislah bagaimana peran kerajaan-kerajaan Islam tersebut dalam memperkuat</p><p>eksistensi Islam di Nusantara, khususnya pada aspek sosial, pendidikan, dan budaya!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Peran strategis kerajaan-kerajaan Islam di Nusantara:<br/>Aspek Sosial: Kerajaan Islam menghapus sistem kasta yang sebelumnya berlaku, sehingga menciptakan kesetaraan kedudukan manusia di mata hukum dan agama. Penguasa juga menjadi figur teladan yang diikuti oleh rakyatnya.<br/>Aspek Pendidikan: Keraton (istana kerajaan) sering kali menjadi pusat ilmu pengetahuan. Raja-raja memfasilitasi dan melindungi para ulama untuk mendirikan pesantren, dayah, atau surau. Raja juga sering mengundang ulama dari luar Nusantara untuk mengajarkan ilmu agama.<br/>Aspek Budaya: Kerajaan Islam memfasilitasi terjadinya akulturasi budaya. Hukum Islam mulai diserap ke dalam adat istiadat keraton dan masyarakat. Berbagai karya sastra Islam, seni arsitektur (seperti bentuk atap tumpang pada masjid), dan kalender Hijriah/Jawa berkembang pesat di bawah patronase kerajaan.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 5 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Kehadiran Islam di Nusantara terbukti mampu berakulturasi dengan tradisi lokal dan</p><p>membawa pesan rahmatan lil &#x27;alamin (kasih sayang bagi semesta alam), sehingga</p><p>mendamaikan berbagai kelompok masyarakat pada masa itu. Berdasarkan sejarah tersebut,</p><p>hikmah apa yang dapat kalian ambil (refleksikan) untuk diterapkan dalam menjaga kerukunan</p><p>hidup di Indonesia yang memiliki keragaman suku, agama, dan budaya saat ini? Berikan</p><p>contoh tindakan konkret yang bisa kalian lakukan sebagai seorang pelajar!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Hikmah yang dapat diambil: Masuknya Islam secara damai mengajarkan kita bahwa pendekatan kebaikan, toleransi, musyawarah, dan penghormatan terhadap budaya orang lain adalah cara terbaik untuk menyatukan perbedaan, bukan dengan kekerasan atau pemaksaan. Nilai rahmatan lil &#x27;alamin harus senantiasa hidup. Penerapan untuk menjaga kerukunan saat ini: Sebagai bangsa yang majemuk, kita harus mengedepankan sikap toleransi, saling menghargai perbedaan agama dan budaya, serta tidak memaksakan keyakinan kepada orang lain. Contoh tindakan konkret sebagai pelajar:<br/>Berteman dengan siapa saja di sekolah tanpa membedakan agama, suku, atau ras.<br/>Menghargai teman yang sedang melaksanakan ibadah agamanya (tidak mengganggu atau membuat gaduh).<br/>Menggunakan bahasa yang santun dan menghindari bullying atau ujaran kebencian berbau SARA di dunia nyata maupun di media sosial.<br/>Menjaga dan melestarikan budaya lokal nusantara (seperti batik, seni tari daerah) sebagai bagian dari identitas bangsa.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>
