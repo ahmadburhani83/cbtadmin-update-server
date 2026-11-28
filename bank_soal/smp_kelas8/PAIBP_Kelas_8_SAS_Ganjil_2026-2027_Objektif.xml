@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/PAI-BP/PAIBP_Kelas_8_SAS_Ganjil_2026-2027/Objektif</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Islam mengajarkan umatnya untuk hidup berdampingan dengan masyarakat yang memiliki</p><p>perbedaan agama, suku, bahasa, dan budaya. Toleransi berarti menghargai perbedaan dan</p><p>memberikan kebebasan kepada orang lain untuk menjalankan keyakinannya. Namun, toleransi</p><p>tidak berarti mencampuradukkan ajaran atau keyakinan agama. Berdasarkan bacaan tersebut,</p><p>pengertian toleransi yang tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengikuti semua kegiatan keagamaan agama lain</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Menghargai perbedaan tanpa mencampuradukkan keyakinan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menganggap semua ajaran agama sama</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menghindari orang yang memiliki agama berbeda</p><p>Nama Surat</p><p>Kandungan</p><p>Mengajarkan umat Islam untuk teguh dalam akidah dan ibadah,</p><p>1</p><p>QS Al-Kafirun</p><p>menghormati orang yang berbeda agama, tidak mencampuradukkan</p><p>ajaran agama, serta menerapkan toleransi dalam kehidupan sosial.</p><p>mengajarkan bahwa seluruh manusia memiliki asal-usul yang sama.</p><p>Allah Swt. menciptakan manusia berbangsa-bangsa dan bersuku-</p><p>suku agar saling mengenal, menghargai, dan bekerja sama.</p><p>2</p><p>QS Al-Hujurat ayat 13</p><p>Perbedaan</p><p>bukan</p><p>alasan</p><p>untuk</p><p>saling</p><p>merendahkan</p><p>atau</p><p>menyombongkan diri. Kemuliaan seseorang di sisi Allah ditentukan</p><p>oleh ketakwaannya</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 2</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan table berikut :</p><p>Sikap yang sesuai dengan kandungan kedua ayat tersebut adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Berteman hanya dengan orang yang memiliki agama dan suku yang sama</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Menghormati perbedaan agama, suku serta tetap berpegang pada keyakinan masing-masing</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengikuti seluruh kegiatan keagamaan orang lain sebagai bentuk toleransi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menghindari masyarakat dari suku tertentu karena memiliki budaya yang berbeda</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Allah Swt. menurunkan wahyu kepada para rasul sebagai petunjuk bagi manusia. Sebagian wahyu</p><p>tersebut dibukukan menjadi kitab, sedangkan sebagian lainnya berupa lembaran-lembaran wahyu</p><p>yang disebut suhuf. Perbedaan yang tepat antara kitab dan suhuf adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kitab hanya diberikan kepada Nabi Muhammad saw, sedangkan suhuf diberikan kepada nabi</p><p>sebelumnya</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Kitab merupakan kumpulan wahyu Allah yang lebih lengkap, sedangkan suhuf berupa lembaran-</p><p>lembaran wahyu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kitab dan suhuf sama-sama merupakan hasil pemikiran para nabi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Suhuf merupakan kitab yang telah mengalami perubahan yang sangat banyak</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan table berikut</p><p>Kitab</p><p>Nabi/Rasul</p><p>1</p><p>Taurat</p><p>Nabi Isa a.s.</p><p>2</p><p>Zabur</p><p>Nabi Dawud a.s.</p><p>3</p><p>Injil</p><p>Nabi Musa a.s.</p><p>4</p><p>Al-Qur’an</p><p>Nabi Muhammad saw.</p><p>Berdasarkan tabel tersebut, pasangan yang benar adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1, 2, 3, dan 4</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1 dan 2 saja</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2 dan 3 saja</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>2 dan 4 saja</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Di sekolah terdapat kegiatan 15 menit membaca Al-Qur&#x27;an sebelum pembelajaran. Namun, beberapa</p><p>siswa sering berbicara dan bermain ketika kegiatan berlangsung. Jika kamu berada dalam situasi</p><p>tersebut, tindakan yang paling tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ikut berbicara agar tidak dianggap berbeda</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Meninggalkan kelas ketika kegiatan berlangsung</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tetap membaca Al-Qur&#x27;an dan mengajak teman secara santun</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memarahi semua teman yang tidak membaca Al-Qur&#x27;an</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah bacaan berikut untuk menjawab soal nomor 6 sampai 8</p><p>Menjadi Muslim yang Beriman, Amanah, dan Jujur</p><p>Siti memiliki teman yang berbeda agama. Dalam kehidupan sehari-hari, mereka saling</p><p>menghormati. Ketika Siti membaca Al-Qur’an dan menjalankan ibadahnya, temannya menghormati</p><p>dan tidak mengganggunya. Sebaliknya, Siti juga menghormati temannya ketika sedang menjalankan</p><p>ibadah sesuai dengan agamanya. Sikap tersebut menunjukkan bahwa Siti menghormati pemeluk</p><p>agama lain tanpa meninggalkan keyakinan dan ajaran agamanya sendiri.</p><p>Selain menghormati perbedaan, seorang muslim siti juga memiliki sifat amanah dan jujur.</p><p>Amanah berarti dapat dipercaya dalam menjalankan tanggung jawab yang diberikan. Sementara itu,</p><p>jujur berarti berkata dan bertindak sesuai dengan keadaan yang sebenarnya, tidak menambah atau</p><p>mengurangi fakta. Kedua sifat tersebut selalu siti diterapkan dalam kehidupan sehari-hari, baik ketika</p><p>diawasi maupun ketika tidak ada yang mengawasi. Karena siti selalu berusaha mencontoh Rasulullah</p><p>saw. merupakan teladan dalam menerapkan sifat amanah dan jujur. Sebelum diangkat menjadi rasul,</p><p>beliau sudah dikenal oleh masyarakat Mekah dengan gelar Al-Amin, yang berarti orang yang dapat</p><p>dipercaya. Gelar tersebut menunjukkan bahwa Rasulullah saw. memiliki sifat amanah dan selalu</p><p>menjaga kepercayaan yang diberikan kepadanya.</p><p>Dengan beriman kepada kitab-kitab Allah, bagaimanakah sikap Siti seharusnya....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Semua agama dianggap sama dalam seluruh ajarannya dan harus adil</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Siti tidak perlu menjalankan ajaran agamanya sendiri</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Siti menghormati pemeluk agama lain tanpa meninggalkan keyakinannya sendiri</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Siti harus mengikuti semua bentuk ibadah temannya dan menghormati pemimpinnya</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah bacaan berikut untuk menjawab soal nomor 6 sampai 8</p><p>Menjadi Muslim yang Beriman, Amanah, dan Jujur</p><p>Siti memiliki teman yang berbeda agama. Dalam kehidupan sehari-hari, mereka saling</p><p>menghormati. Ketika Siti membaca Al-Qur’an dan menjalankan ibadahnya, temannya menghormati</p><p>dan tidak mengganggunya. Sebaliknya, Siti juga menghormati temannya ketika sedang menjalankan</p><p>ibadah sesuai dengan agamanya. Sikap tersebut menunjukkan bahwa Siti menghormati pemeluk</p><p>agama lain tanpa meninggalkan keyakinan dan ajaran agamanya sendiri.</p><p>Selain menghormati perbedaan, seorang muslim siti juga memiliki sifat amanah dan jujur.</p><p>Amanah berarti dapat dipercaya dalam menjalankan tanggung jawab yang diberikan. Sementara itu,</p><p>jujur berarti berkata dan bertindak sesuai dengan keadaan yang sebenarnya, tidak menambah atau</p><p>mengurangi fakta. Kedua sifat tersebut selalu siti diterapkan dalam kehidupan sehari-hari, baik ketika</p><p>diawasi maupun ketika tidak ada yang mengawasi. Karena siti selalu berusaha mencontoh Rasulullah</p><p>saw. merupakan teladan dalam menerapkan sifat amanah dan jujur. Sebelum diangkat menjadi rasul,</p><p>beliau sudah dikenal oleh masyarakat Mekah dengan gelar Al-Amin, yang berarti orang yang dapat</p><p>dipercaya. Gelar tersebut menunjukkan bahwa Rasulullah saw. memiliki sifat amanah dan selalu</p><p>menjaga kepercayaan yang diberikan kepadanya.</p><p>Berdasarkan bacaan diatas , pasangan yang tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Amanah berarti berkata sesuai kenyataan, sedangkan jujur berarti melaksanakan tugas</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Amanah berarti dapat dipercaya dalam menjalankan tanggung jawab, sedangkan jujur berarti</p><p>berkata dan bertindak sesuai kenyataan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Amanah berarti mendapatkan keuntungan, sedangkan jujur berarti menghindari tanggung jawab</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Amanah dan jujur hanya diperlukan ketika seseorang sedang diawasi</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah bacaan berikut untuk menjawab soal nomor 6 sampai 8</p><p>Menjadi Muslim yang Beriman, Amanah, dan Jujur</p><p>Siti memiliki teman yang berbeda agama. Dalam kehidupan sehari-hari, mereka saling</p><p>menghormati. Ketika Siti membaca Al-Qur’an dan menjalankan ibadahnya, temannya menghormati</p><p>dan tidak mengganggunya. Sebaliknya, Siti juga menghormati temannya ketika sedang menjalankan</p><p>ibadah sesuai dengan agamanya. Sikap tersebut menunjukkan bahwa Siti menghormati pemeluk</p><p>agama lain tanpa meninggalkan keyakinan dan ajaran agamanya sendiri.</p><p>Selain menghormati perbedaan, seorang muslim siti juga memiliki sifat amanah dan jujur.</p><p>Amanah berarti dapat dipercaya dalam menjalankan tanggung jawab yang diberikan. Sementara itu,</p><p>jujur berarti berkata dan bertindak sesuai dengan keadaan yang sebenarnya, tidak menambah atau</p><p>mengurangi fakta. Kedua sifat tersebut selalu siti diterapkan dalam kehidupan sehari-hari, baik ketika</p><p>diawasi maupun ketika tidak ada yang mengawasi. Karena siti selalu berusaha mencontoh Rasulullah</p><p>saw. merupakan teladan dalam menerapkan sifat amanah dan jujur. Sebelum diangkat menjadi rasul,</p><p>beliau sudah dikenal oleh masyarakat Mekah dengan gelar Al-Amin, yang berarti orang yang dapat</p><p>dipercaya. Gelar tersebut menunjukkan bahwa Rasulullah saw. memiliki sifat amanah dan selalu</p><p>menjaga kepercayaan yang diberikan kepadanya.</p><p>Berdasarkan bacaan di atas. Rasulullah memiliki sifat ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Berani dan kuat</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Amanah &amp; dapat dipercaya</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pandai berdagang</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tegas dalam berperang</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 9</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Guru memberikan uang kepada Ahmad untuk membeli perlengkapan kegiatan kelas. Setelah</p><p>membeli barang yang diperlukan, ternyata terdapat uang kembalian. Tindakan Ahmad yang</p><p>menunjukkan perilaku amanah adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menyimpan uang kembalian karena tidak ada yang mengetahuinya</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menggunakan uang tersebut untuk membeli makanan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mengembalikan uang kembalian kepada guru dan menyampaikan jumlahnya</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memberikan uang tersebut kepada teman tanpa memberitahu guru</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sekolah melaksanakan Project Lost &amp; Found, yaitu kegiatan mengelola barang yang ditemukan di</p><p>lingkungan sekolah agar dapat dikembalikan kepada pemiliknya. Suatu hari, Fajar menemukan</p><p>sebuah dompet di halaman sekolah. Di dalamnya terdapat uang dan kartu identitas. Langkah</p><p>pertama yang paling tepat dilakukan Fajar adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengambil uangnya kemudian membuang dompet</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Membawa pulang dompet tersebut</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memberikan dompet tersebut kepada teman terdekat</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Menyerahkan barang kepada petugas dan mencatat informasi penemuannya</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ketika seorang Muslim meninggal dunia, umat Islam di sekitarnya memiliki kewajiban untuk</p><p>mengurus jenazahnya. Kewajiban tersebut meliputi memandikan, mengafani, menyalatkan, dan</p><p>menguburkan jenazah. Hukum melaksanakan pengurusan jenazah bagi umat Islam adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Fardu ain</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Fardu kifayah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sunnah muakkad</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mubah</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 12</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan firman Allah Swt. berikut:</p><p><img src="@@PLUGINFILE@@/q12_stem_1.png" alt="q12_stem_1.png" style="max-width:100%;height:auto;" /></p><p>Artinya: “Setiap yang bernyawa akan merasakan mati.” (Q.S. Ali</p><p>&#x27;Imran/3:185).. Ayat tersebut mengingatkan manusia bahwa ....</p>]]></text>
+      <file name="q12_stem_1.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kematian hanya terjadi kepada orang tertentu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Manusia dapat menghindari kematian dengan amalnya</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Setiap makhluk yang bernyawa pasti akan mengalami kematian</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kematian hanya terjadi ketika seseorang telah tua</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 13</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Setelah seseorang dinyatakan meninggal oleh pihak yang berwenang, masyarakat di sekitarnya</p><p>berkumpul untuk membantu keluarga. Urutan kewajiban utama dalam pengurusan jenazah yang</p><p>tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menguburkan – memandikan – mengafani – menyalatkan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Memandikan – mengafani – menyalatkan – menguburkan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengafani – memandikan – menguburkan – menyalatkan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menyalatkan – menguburkan – memandikan – mengafani</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 14</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Saat akan melaksanakan shalat jenazah, seorang siswa bertanya mengapa shalat jenazah tidak</p><p>dilakukan seperti shalat wajib lima waktu. Shalat jenazah memiliki karakteristik khusus, salah satunya</p><p>adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Terdapat rukuk dan sujud</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dilakukan dengan empat kali takbir dan tanpa rukuk serta sujud</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>dilakukan dua rakaat dengan rukuk</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>dilakukan dengan tiga rakaat dan satu kali salam</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 15</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Keluarga seorang siswa sedang berduka karena salah satu anggota keluarganya meninggal dunia.</p><p>Teman-temannya ingin memberikan dukungan. Tindakan yang paling tepat sebagai bentuk takziah</p><p>adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Datang dengan sopan, mendoakan dan memberikan dukungan kepada keluarga</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Datang untuk menghibur dengan bercanda agar keluarga tidak sedih</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengambil foto suasana rumah duka dan mengunggahnya ke media sosial</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Meminta keluarga menceritakan secara rinci penyebab kematian</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah bacaan berikut untuk menjawab soal nomor 16 sampai 18</p><p>Berdirinya Bani Abbasiyah dan Kemajuan Ilmu Pengetahuan</p><p>Setelah mengalami berbagai perkembangan politik, Kekhalifahan Bani Umayyah</p><p>menghadapi munculnya berbagai gerakan yang menentang pemerintahannya. Gerakan yang</p><p>mendukung berdirinya pemerintahan baru berkembang di beberapa wilayah. Akhirnya, kekuasaan</p><p>Bani Umayyah berhasil digulingkan dan digantikan oleh Bani Abbasiyah pada tahun 750 M.</p><p>Tokoh yang menjadi khalifah pertama Bani Abbasiyah adalah Abu al-Abbas as-Saffah.</p><p>Setelah itu, pemerintahan Abbasiyah terus berkembang dan memberikan perhatian besar terhadap</p><p>kemajuan kehidupan umat Islam, terutama dalam bidang ilmu pengetahuan dan pendidikan. Pada</p><p>masa Bani Abbasiyah, kegiatan penerjemahan karya-karya dari berbagai bahasa ke dalam bahasa</p><p>Arab berkembang dengan pesat. Para ilmuwan tidak hanya menerjemahkan karya-karya tersebut,</p><p>tetapi juga melakukan penelitian dan mengembangkan ilmu pengetahuan. Berbagai bidang ilmu</p><p>seperti matematika, kedokteran, astronomi, filsafat, dan ilmu lainnya mengalami perkembangan.</p><p>Kemajuan tersebut menunjukkan bahwa kegiatan penerjemahan, penelitian, pendidikan, dan</p><p>semangat mempelajari ilmu pengetahuan menjadi salah satu faktor penting dalam perkembangan</p><p>peradaban Islam pada masa Bani Abbasiyah.</p><p>Kekhalifahan Bani Abbasiyah berdiri setelah berakhirnya kekuasaan Bani Umayyah. Gerakan yang</p><p>mendukung berdirinya Abbasiyah berkembang di berbagai wilayah. Setelah berhasil menggulingkan</p><p>Bani Umayyah, pemerintahan Abbasiyah mulai berkuasa pada tahun 750 M. Tokoh yang menjadi</p><p>khalifah pertama Bani Abbasiyah adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Abu al-Abbas as-Saffah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Harun ar-Rasyid</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Al-Ma’mun</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Abu Ja’far al-Mansur</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 17</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah bacaan berikut untuk menjawab soal nomor 16 sampai 18</p><p>Berdirinya Bani Abbasiyah dan Kemajuan Ilmu Pengetahuan</p><p>Setelah mengalami berbagai perkembangan politik, Kekhalifahan Bani Umayyah</p><p>menghadapi munculnya berbagai gerakan yang menentang pemerintahannya. Gerakan yang</p><p>mendukung berdirinya pemerintahan baru berkembang di beberapa wilayah. Akhirnya, kekuasaan</p><p>Bani Umayyah berhasil digulingkan dan digantikan oleh Bani Abbasiyah pada tahun 750 M.</p><p>Tokoh yang menjadi khalifah pertama Bani Abbasiyah adalah Abu al-Abbas as-Saffah.</p><p>Setelah itu, pemerintahan Abbasiyah terus berkembang dan memberikan perhatian besar terhadap</p><p>kemajuan kehidupan umat Islam, terutama dalam bidang ilmu pengetahuan dan pendidikan. Pada</p><p>masa Bani Abbasiyah, kegiatan penerjemahan karya-karya dari berbagai bahasa ke dalam bahasa</p><p>Arab berkembang dengan pesat. Para ilmuwan tidak hanya menerjemahkan karya-karya tersebut,</p><p>tetapi juga melakukan penelitian dan mengembangkan ilmu pengetahuan. Berbagai bidang ilmu</p><p>seperti matematika, kedokteran, astronomi, filsafat, dan ilmu lainnya mengalami perkembangan.</p><p>Kemajuan tersebut menunjukkan bahwa kegiatan penerjemahan, penelitian, pendidikan, dan</p><p>semangat mempelajari ilmu pengetahuan menjadi salah satu faktor penting dalam perkembangan</p><p>peradaban Islam pada masa Bani Abbasiyah.</p><p>Perhatikan bagan sederhana berikut!</p><p>Bani Umayyah → Pergantian kekuasaan → Bani Abbasiyah → Perkembangan peradaban Islam</p><p>Berdasarkan bagan tersebut, salah satu faktor yang berkaitan dengan berdirinya Bani Abbasiyah</p><p>adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Munculnya gerakan yang menentang pemerintahan Bani Umayyah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Berhentinya kegiatan ilmu pengetahuan umat Islam</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Larangan umat Islam mempelajari ilmu dari luar Arab</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Runtuhnya seluruh pusat perdagangan di dunia Islam</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 18</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah bacaan berikut untuk menjawab soal nomor 16 sampai 18</p><p>Berdirinya Bani Abbasiyah dan Kemajuan Ilmu Pengetahuan</p><p>Setelah mengalami berbagai perkembangan politik, Kekhalifahan Bani Umayyah</p><p>menghadapi munculnya berbagai gerakan yang menentang pemerintahannya. Gerakan yang</p><p>mendukung berdirinya pemerintahan baru berkembang di beberapa wilayah. Akhirnya, kekuasaan</p><p>Bani Umayyah berhasil digulingkan dan digantikan oleh Bani Abbasiyah pada tahun 750 M.</p><p>Tokoh yang menjadi khalifah pertama Bani Abbasiyah adalah Abu al-Abbas as-Saffah.</p><p>Setelah itu, pemerintahan Abbasiyah terus berkembang dan memberikan perhatian besar terhadap</p><p>kemajuan kehidupan umat Islam, terutama dalam bidang ilmu pengetahuan dan pendidikan. Pada</p><p>masa Bani Abbasiyah, kegiatan penerjemahan karya-karya dari berbagai bahasa ke dalam bahasa</p><p>Arab berkembang dengan pesat. Para ilmuwan tidak hanya menerjemahkan karya-karya tersebut,</p><p>tetapi juga melakukan penelitian dan mengembangkan ilmu pengetahuan. Berbagai bidang ilmu</p><p>seperti matematika, kedokteran, astronomi, filsafat, dan ilmu lainnya mengalami perkembangan.</p><p>Kemajuan tersebut menunjukkan bahwa kegiatan penerjemahan, penelitian, pendidikan, dan</p><p>semangat mempelajari ilmu pengetahuan menjadi salah satu faktor penting dalam perkembangan</p><p>peradaban Islam pada masa Bani Abbasiyah.</p><p>Pada masa Bani Abbasiyah, berbagai ilmu pengetahuan berkembang. Kegiatan penerjemahan karya-</p><p>karya dari bahasa asing ke bahasa Arab dilakukan secara luas. Para ilmuwan mengembangkan ilmu</p><p>matematika, kedokteran, astronomi, filsafat, dan berbagai bidang lainnya.</p><p>Berdasarkan bacaan tersebut, faktor yang paling mendukung berkembangnya ilmu pengetahuan</p><p>adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pembatasan kegiatan membaca</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Berkembangnya kegiatan penerjemahan dan penelitian</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Larangan mempelajari ilmu dari bangsa lain</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pengurangan kegiatan pendidikan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 19</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan data berikut :</p><p>Kebiasaan Siswa</p><p>Persentase</p><p>Membaca dari beberapa sumber</p><p>65%</p><p>Mencatat sumber informasi</p><p>55%</p><p>Memeriksa kebenaran informasi</p><p>72%</p><p>Langsung menggunakan informasi tanpa memeriksa</p><p>18%</p><p>Data tersebut menunjukkan bahwa kegiatan membaca, mencatat sumber, dan memeriksa kebenaran</p><p>informasi merupakan bagian penting dalam membangun budaya literasi Ahmad mencari informasi</p><p>dari beberapa buku. Fatimah mencatat sumber informasi yang digunakan. Hasan memeriksa kembali</p><p>kebenaran informasi sebelum mempresentasikannya.</p><p>Berdasarkan data dan ilustrasi tersebut, perilaku mereka paling sesuai dengan keteladanan</p><p>perkembangan literasi pada masa Bani Abbasiyah, yaitu ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menerima semua informasi tanpa diperiksa</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>membaca, meneliti, dan menggunakan informasi secara bertanggung jawab</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>hanya menggunakan informasi yang berasal dari teman</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menghindari buku karena membutuhkan waktu lama</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 20</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan data hasil pengamatan berikut!</p><p>Dalam sebuah diskusi kelas yang diikuti oleh 30 siswa dengan latar belakang yang berbeda</p><p>agama, diperoleh data sebagai berikut:</p><p>Sikap dalam Diskusi</p><p>Jumlah Siswa</p><p>Presentase</p><p>Memberikan kesempatan kepada teman untuk berpendapat</p><p>26 siswa</p><p>90%</p><p>Menghargai pendapat yang berbeda</p><p>24 siswa</p><p>85%</p><p>Bekerja sama dalam mencari informasi</p><p>22 siswa</p><p>80%</p><p>Menolak pendapat yang berbeda</p><p>3 siswa</p><p>10%</p><p>Diskusi tersebut membahas perkembangan ilmu pengetahuan pada masa Bani Abbasiyah. Para</p><p>siswa saling bertukar pendapat dan bekerja sama meskipun memiliki latar belakang agama yang</p><p>berbeda. Berdasarkan data tersebut, sikap yang paling sesuai untuk diteladani dari kehidupan</p><p>intelektual pada masa Bani Abbasiyah adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>hanya menerima pendapat dari kelompok sendiri</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menghindari perbedaan pendapat dalam diskusi</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>menghargai dialog dan kerja sama dalam mengembangkan ilmu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menganggap pendapat orang lain selalu salah</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 21 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Menjadi generasi pecinta Al-Qur&#x27;an dapat diwujudkan melalui kebiasaan sederhana yang</p><p>dilakukan secara konsisten. Pilihlah semua tindakan yang menunjukkan perilaku sebagai generasi</p><p>pecinta Al-Qur&#x27;an!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Membaca Al-Qur&#x27;an secara rutin.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Berusaha memahami kandungan ayat.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Mengamalkan ajaran Al-Qur&#x27;an hanya jika dilihat orang lain</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Membaca Al-Qur&#x27;an hanya ketika diperintah guru.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 22 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Menjadikan Al-Qur&#x27;an sebagai pedoman dalam berperilaku.Perhatikan table berikut !</p><p>Berdasarkan tabel tersebut, pasangan hukum</p><p><img src="@@PLUGINFILE@@/q22_stem_1.png" alt="q22_stem_1.png" style="max-width:100%;height:auto;" /></p><p>bacaan yang benar adalah ....</p>]]></text>
+      <file name="q22_stem_1.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Nomor 1 = izhar syafawi</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Nomor 2 = idgham bighunnah</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Nomor 3 = idgham bilaghunnah</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Nomor 4 = ikhfa’</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 23 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam Project Lost &amp; Found, tim siswa harus bekerja sama agar barang yang ditemukan dapat</p><p>kembali kepada pemiliknya. Pilihlah semua tindakan yang tepat!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Menyimpan barang di tempat yang aman.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Membuka isi barang untuk mengambil sesuatu yang disukai.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Mengumumkan informasi barang secara bertanggung jawab.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Mengembalikan barang kepada orang yang tidak dapat menunjukkan bukti kepemilikan.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 24 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan situasi berikut!</p><p>Setelah mendengar kabar kematian tetangganya, warga segera berkumpul. Sebagian warga</p><p>membantu pengurusan jenazah, sebagian membantu keluarga, dan sebagian lainnya</p><p>mempersiapkan tempat pemakaman.</p><p>Pilihlah tindakan yang sesuai dengan adab dan hikmah takziah!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Mendoakan orang yang meninggal.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Membicarakan kekurangan dan aib jenazah.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Hanya melihat keluarga yang sedang berduka dari jauh.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Menjaga sikap dan ucapan selama berada di rumah duka</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 25 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah teks berikut!</p><p>Masa Bani Abbasiyah dikenal sebagai salah satu periode penting dalam perkembangan</p><p>peradaban Islam. Baghdad berkembang sebagai pusat pemerintahan, perdagangan, pendidikan,</p><p>dan ilmu pengetahuan. Kegiatan penerjemahan serta penelitian berkembang dan melibatkan para</p><p>ilmuwan dari berbagai latar belakang.</p><p>Pernyataan yang sesuai dengan bacaan tersebut adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Baghdad menjadi salah satu pusat perkembangan ilmu pengetahuan.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Perkembangan ilmu hanya terjadi dalam bidang keagamaan.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Ilmuwan dari berbagai latar belakang dapat berkontribusi dalam perkembangan ilmu.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Masa Abbasiyah tidak memberikan perhatian terhadap kegiatan intelektual.</p><p>BENAR SALAH</p><p>Dalam kehidupan masyarakat Indonesia yang memiliki beragam suku,</p><p>agama, bahasa, dan budaya, setiap orang perlu menghargai perbedaan.</p><p>QS Al-Kafirun mengajarkan sikap teguh dalam keyakinan sekaligus</p><p>menghormati keyakinan orang lain. Sementara itu, QS Al-Hujurat ayat 13</p>]]></text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 26 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>menjelaskan bahwa manusia diciptakan berbangsa-bangsa dan bersuku-</p><p>suku agar saling mengenal.</p><p>Pernyataan: Toleransi berarti mengikuti atau mencampuradukkan ajaran</p><p>agama lain agar tercipta kerukunan dalam masyarakat.</p><p>Amanah berarti dapat dipercaya dalam menjaga atau melaksanakan</p><p>sesuatu yang menjadi tanggung jawab. Sementara itu, jujur berarti</p><p>menyampaikan sesuatu sesuai dengan kenyataan dan tidak melakukan</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 27 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>kebohongan.</p><p>Pernyataan : Seseorang yang menjaga barang titipan dengan baik dan</p><p>mengembalikannya kepada pemilik sesuai keadaan semula telah</p><p>menunjukkan perilaku amanah dan jujur</p><p>Ahmad ingin menjadi generasi pecinta Al-Qur&#x27;an. Setiap hari ia</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 28 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>meluangkan waktu untuk membaca Al-Qur&#x27;an, berusaha memahami</p><p>maknanya, dan menerapkan ajarannya dalam kehidupan. Ia juga</p><p>menghormati teman yang berbeda agama.</p><p>Pernyataan: Kebiasaan Ahmad mencerminkan perilaku generasi pecinta</p><p>Al-Qur&#x27;an karena ia tidak hanya rajin membaca Al-Qur&#x27;an, tetapi juga</p><p>berusaha memahami dan mengamalkan ajarannya serta menghormati</p><p>orang lain.</p><p>Ketika seorang muslim meninggal dunia, umat Islam memiliki kewajiban</p><p>untuk</p><p>mengurus</p><p>jenazahnya.</p><p>Pengurusan</p><p>jenazah</p><p>meliputi</p><p>memandikan,,mengafani, menyalatkan, dan menguburkan. Kewajiban</p><p>tersebut termasuk fardu kifayah, sehingga apabila sudah dilaksanakan</p><p>oleh sebagian umat Islam, kewajiban tersebut gugur bagi umat Islam</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 29 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>lainnya di daerah tersebut.</p><p>Pernyataan: Jika sudah ada beberapa orang yang mengurus jenazah</p><p>seorang muslim dengan benar, maka seluruh umat Islam di daerah</p><p>tersebut tetap berdosa karena setiap orang wajib melakukan pengurusan</p><p>jenazah secara langsung.</p><p>Pelajar masa kini dapat meneladani kehidupan intelektual pada masa</p><p>Bani Abbasiyah dengan meningkatkan budaya literasi, menghargai</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 30 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>pendapat yang berbeda, dan bekerja sama dalam kegiatan keilmuan</p><p>tanpa membeda-bedakan latar belakang seseorang.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+</quiz>
