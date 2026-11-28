@@ -186,11 +186,51 @@
         </div>
       </div>
 
-      <!-- Items Grid -->
-      <div id="catalog-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div class="col-span-full text-center py-12 text-slate-400 text-sm">
-          <i class="fas fa-spinner fa-spin text-2xl mb-2 text-emerald-400"></i>
-          <div>Memuat daftar paket soal dari catalog.json...</div>
+      <!-- Floating/Sticky Bulk Delete Action Bar -->
+      <div id="bulk-delete-bar" class="hidden mb-4 p-3 bg-red-950/70 border border-red-500/40 rounded-xl flex items-center justify-between transition-all shadow-lg">
+        <div class="flex items-center space-x-3">
+          <span class="flex h-3 w-3 relative">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+          </span>
+          <span id="selected-count-label" class="text-xs text-red-200 font-bold">0 paket soal dipilih</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <button type="button" onclick="clearAllSelections()" class="px-3 py-1.5 text-xs text-slate-400 hover:text-white transition rounded-lg hover:bg-slate-800 cursor-pointer">Batal</button>
+          <button type="button" id="btn-delete-selected" onclick="deleteSelectedItems()" class="px-4 py-1.5 bg-red-600 hover:bg-red-500 text-white rounded-lg text-xs font-bold transition flex items-center space-x-1.5 shadow-lg shadow-red-600/40 cursor-pointer">
+            <i class="fas fa-trash-alt"></i>
+            <span>Hapus yang Dipilih</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Compact Table View -->
+      <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-900/90 shadow-2xl">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-800/90 text-slate-300 uppercase text-[10px] tracking-wider border-b border-slate-700/80 select-none">
+            <tr>
+              <th class="py-3 px-3 w-10 text-center">
+                <input type="checkbox" id="check-all" onchange="toggleSelectAll(this)" class="w-4 h-4 rounded border-slate-700 bg-slate-950 text-blue-600 focus:ring-0 cursor-pointer" title="Pilih Semua">
+              </th>
+              <th class="py-3 px-3 font-bold">Format Kode (KELAS_MAPEL_SEMESTER_TYPE)</th>
+              <th class="py-3 px-3 font-bold">Judul & Nama Berkas</th>
+              <th class="py-3 px-3 font-bold text-center">Format</th>
+              <th class="py-3 px-3 font-bold text-center">Ukuran</th>
+              <th class="py-3 px-3 font-bold text-center">Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="catalog-table-body" class="divide-y divide-slate-800/70 text-slate-300">
+            <tr>
+              <td colspan="6" class="py-12 text-center text-slate-400 text-sm">
+                <i class="fas fa-spinner fa-spin text-2xl mb-2 text-emerald-400"></i>
+                <div>Memuat daftar paket soal dari catalog.json...</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div id="catalog-empty-state" class="hidden py-12 text-center text-slate-500 text-xs">
+          <i class="fas fa-folder-open text-2xl mb-2 text-slate-600"></i>
+          <div>Tidak ada paket soal yang cocok dengan filter Anda.</div>
         </div>
       </div>
     </div>
@@ -575,7 +615,17 @@
         }
       }
 
-      var judul = 'Penilaian Akhir Semester - ' + mapel + ' Kelas ' + kelas;
+      var semester = 'Ganjil';
+      if (/\bgenap\b/i.test(lowerName) || /\bpat\b/i.test(lowerName) || /\bsat\b/i.test(lowerName)) {
+        semester = 'Genap';
+      }
+
+      var typeSoal = 'Objektif';
+      if (/\bessay\b/i.test(lowerName) || /\besai\b/i.test(lowerName) || /\buraian\b/i.test(lowerName)) {
+        typeSoal = 'Essay';
+      }
+
+      var judul = 'Kelas ' + kelas + ' - ' + mapel + ' - ' + semester + ' - ' + typeSoal;
 
       return {
         filename: filename,
@@ -584,6 +634,8 @@
         kelas: kelas,
         mapel: mapel,
         judul: judul,
+        semester: semester,
+        typeSoal: typeSoal,
         jumlah_soal: 40,
         waktu_menit: 90
       };
@@ -848,7 +900,7 @@
             sekolah: globalSekolah.toUpperCase(),
             jumlah_soal: parseInt(item.jumlah_soal) || 40,
             waktu_menit: parseInt(item.waktu_menit) || 90,
-            tipe: item.format === 'xml' ? 'Pilihan Ganda & Ragam Soal' : 'Pilihan Ganda',
+            tipe: item.typeSoal || (item.format === 'xml' ? 'Objektif' : 'Pilihan Ganda'),
             file_path: repoFilePath,
             file_url: rawUrl,
             ukuran_mb: sizeMb,
@@ -1059,12 +1111,150 @@
       }
     }
 
-    async function deleteCatalogItem(itemId) {
+    function generateCompactCode(item) {
+      // 1. KELAS
+      var kls = item.kelas ? item.kelas : (item.jenjang || 'UMUM');
+      kls = String(kls).replace(/[^0-9A-Za-z]/g, '').toUpperCase();
+
+      // 2. MAPEL
+      var mapel = (item.mapel || 'MAPEL').toUpperCase().replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').replace(/^_|_$/g, '');
+
+      // 3. SEMESTER
+      var textAll = ((item.judul || '') + ' ' + (item.deskripsi || '') + ' ' + (item.file_path || '')).toUpperCase();
+      var semester = 'GANJIL';
+      if (textAll.indexOf('GENAP') !== -1 || textAll.indexOf('PAT') !== -1 || textAll.indexOf('SAT') !== -1) {
+        semester = 'GENAP';
+      } else if (textAll.indexOf('GANJIL') !== -1 || textAll.indexOf('PAS') !== -1 || textAll.indexOf('PTS') !== -1 || textAll.indexOf('SAS') !== -1) {
+        semester = 'GANJIL';
+      }
+
+      // 4. TYPE SOAL
+      var type = 'OBJEKTIF';
+      if (textAll.indexOf('ESSAY') !== -1 || textAll.indexOf('ESAI') !== -1 || textAll.indexOf('URAIAN') !== -1) {
+        type = 'ESSAY';
+      } else if (textAll.indexOf('OBJEKTIF') !== -1 || textAll.indexOf('PG') !== -1 || textAll.indexOf('PILIHAN GANDA') !== -1 || textAll.indexOf('PILIHAN_GANDA') !== -1) {
+        type = 'OBJEKTIF';
+      } else if (textAll.indexOf('KOMPLEKS') !== -1) {
+        type = 'KOMPLEKS';
+      } else if (item.tipe) {
+        var rawTipe = item.tipe.toUpperCase();
+        if (rawTipe.indexOf('ESAI') !== -1 || rawTipe.indexOf('ESSAY') !== -1) {
+          type = 'ESSAY';
+        } else if (rawTipe.indexOf('PILIHAN GANDA') !== -1 || rawTipe.indexOf('PG') !== -1) {
+          type = 'OBJEKTIF';
+        } else {
+          type = rawTipe.replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').substring(0, 12);
+        }
+      }
+
+      return kls + '_' + mapel + '_' + semester + '_' + type;
+    }
+
+    function toggleSelectAll(masterCheckbox) {
+      var checkboxes = document.querySelectorAll('.catalog-check');
+      checkboxes.forEach(function(cb) {
+        cb.checked = masterCheckbox.checked;
+      });
+      updateSelectedCount();
+    }
+
+    function updateSelectedCount() {
+      var checkboxes = document.querySelectorAll('.catalog-check:checked');
+      var totalCheckboxes = document.querySelectorAll('.catalog-check');
+      var masterCheckbox = document.getElementById('check-all');
+      var bar = document.getElementById('bulk-delete-bar');
+      var label = document.getElementById('selected-count-label');
+
+      if (masterCheckbox && totalCheckboxes.length > 0) {
+        masterCheckbox.checked = (checkboxes.length === totalCheckboxes.length);
+      }
+
+      if (checkboxes.length > 0) {
+        bar.classList.remove('hidden');
+        label.innerText = checkboxes.length + ' paket soal dipilih';
+      } else {
+        bar.classList.add('hidden');
+      }
+    }
+
+    function clearAllSelections() {
+      var checkboxes = document.querySelectorAll('.catalog-check');
+      checkboxes.forEach(function(cb) { cb.checked = false; });
+      var master = document.getElementById('check-all');
+      if (master) master.checked = false;
+      var bar = document.getElementById('bulk-delete-bar');
+      if (bar) bar.classList.add('hidden');
+    }
+
+    async function deleteSelectedItems() {
+      var checkboxes = document.querySelectorAll('.catalog-check:checked');
+      var idsToDelete = [];
+      checkboxes.forEach(function(cb) {
+        idsToDelete.push(cb.value);
+      });
+
+      if (idsToDelete.length === 0) {
+        alert('Pilih setidaknya 1 paket soal yang ingin dihapus dengan mencentang kotak.');
+        return;
+      }
+
+      if (!confirm('Apakah Anda yakin ingin menghapus ' + idsToDelete.length + ' paket soal yang dipilih dari katalog cloud?')) {
+        return;
+      }
+
       var token = getSecureToken();
+      var btn = document.getElementById('btn-delete-selected');
+      var originalHtml = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1.5"></i> Menghapus...';
+
+      try {
+        var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
+          headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
+        });
+        if (!catRes.ok) throw new Error('Gagal membaca catalog.json dari GitHub');
+        var catMeta = await catRes.json();
+        var catJsonStr = decodeURIComponent(escape(atob(catMeta.content.replace(/\s/g, ''))));
+        var items = JSON.parse(catJsonStr);
+
+        var deleteMap = {};
+        idsToDelete.forEach(function(id) { deleteMap[id] = true; });
+        var filtered = items.filter(function(i) { return !deleteMap[i.id]; });
+        var updatedBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(filtered, null, 2))));
+
+        var saveRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json', {
+          method: 'PUT',
+          headers: { 'Authorization': 'token ' + token, 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: 'Hapus massal ' + idsToDelete.length + ' paket soal dari catalog.json via Web Portal',
+            content: updatedBase64,
+            sha: catMeta.sha,
+            branch: REPO_BRANCH
+          })
+        });
+
+        if (!saveRes.ok) {
+          var errData = await saveRes.json().catch(function() { return {}; });
+          throw new Error(errData.message || 'Gagal menyimpan perubahan ke GitHub');
+        }
+
+        alert('✅ Berhasil menghapus ' + idsToDelete.length + ' paket soal dari katalog cloud!');
+        clearAllSelections();
+        loadCatalog();
+      } catch (e) {
+        alert('❌ Gagal menghapus: ' + e.message);
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = originalHtml;
+      }
+    }
+
+    async function deleteCatalogItem(itemId) {
       if (!confirm('Apakah Anda yakin ingin menghapus paket soal [' + itemId + '] dari katalog cloud?')) {
         return;
       }
 
+      var token = getSecureToken();
       try {
         var catRes = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/bank_soal/catalog.json?ref=' + REPO_BRANCH, {
           headers: { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github.v3+json' }
@@ -1089,10 +1279,11 @@
         });
 
         if (!saveRes.ok) throw new Error('Gagal menyimpan perubahan ke GitHub');
-        alert('Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
+        alert('✅ Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
+        clearAllSelections();
         loadCatalog();
       } catch (e) {
-        alert('Gagal menghapus: ' + e.message);
+        alert('❌ Gagal menghapus: ' + e.message);
       }
     }
 
@@ -1142,8 +1333,8 @@
           renderItems();
         })
         .catch(function(err) {
-          document.getElementById('catalog-container').innerHTML = 
-            '<div class="col-span-full p-4 bg-red-500/10 border border-red-500/20 text-red-400 rounded-xl text-center text-xs">Gagal memuat katalog soal.</div>';
+          document.getElementById('catalog-table-body').innerHTML = 
+            '<tr><td colspan="6" class="p-6 text-red-400 text-center text-xs">Gagal memuat katalog soal.</td></tr>';
         });
     }
 
@@ -1154,7 +1345,8 @@
     }
 
     function renderItems() {
-      var container = document.getElementById('catalog-container');
+      var tbody = document.getElementById('catalog-table-body');
+      var emptyState = document.getElementById('catalog-empty-state');
       var formatFilter = document.getElementById('filter-format').value.toLowerCase();
       var jenjangFilter = document.getElementById('filter-jenjang').value.toUpperCase();
       var searchFilter = document.getElementById('filter-search').value.toLowerCase();
@@ -1164,54 +1356,77 @@
         if (formatFilter && itFormat !== formatFilter) return false;
         if (jenjangFilter && item.jenjang && item.jenjang.toUpperCase() !== jenjangFilter) return false;
         if (searchFilter) {
-          var text = ((item.judul || '') + ' ' + (item.deskripsi || '') + ' ' + (item.mapel || '')).toLowerCase();
+          var compactCode = generateCompactCode(item).toLowerCase();
+          var text = ((item.judul || '') + ' ' + (item.deskripsi || '') + ' ' + (item.mapel || '') + ' ' + compactCode).toLowerCase();
           if (text.indexOf(searchFilter) === -1) return false;
         }
         return true;
       });
 
+      // Clear selections when list changes
+      clearAllSelections();
+
       if (filtered.length === 0) {
-        container.innerHTML = '<div class="col-span-full py-12 text-center text-slate-500 text-sm">Tidak ada paket soal yang cocok dengan filter Anda.</div>';
+        tbody.innerHTML = '';
+        emptyState.classList.remove('hidden');
         return;
       }
 
-      container.innerHTML = '';
+      emptyState.classList.add('hidden');
+      tbody.innerHTML = '';
+
       filtered.forEach(function(item) {
         var format = getItemFormat(item);
         var isXml = (format === 'xml');
-
-        var card = document.createElement('div');
-        card.className = 'bg-slate-800/80 border border-slate-700/80 rounded-xl p-5 flex flex-col justify-between hover:border-slate-600 transition';
+        var compactCode = generateCompactCode(item);
 
         var formatBadge = isXml 
-          ? '<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">📜 XML Bank Soal</span>'
-          : '<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20">📦 Paket MBZ</span>';
+          ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 whitespace-nowrap">📜 XML</span>'
+          : '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20 whitespace-nowrap">📦 MBZ</span>';
 
-        var jenjangBadge = '<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-slate-700 text-slate-300">' + (item.jenjang || 'UMUM') + ' • Kls ' + (item.kelas || '-') + '</span>';
+        var jenjangBadge = '<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-300 border border-slate-700/60 whitespace-nowrap">' + (item.jenjang || 'UMUM') + ' • Kls ' + (item.kelas || '-') + '</span>';
 
-        var html = '<div>';
-        html += '<div class="flex items-center space-x-2 mb-3 flex-wrap gap-y-1">' + formatBadge + jenjangBadge + '<span class="text-xs font-semibold text-slate-400">' + (item.mapel || '-') + '</span></div>';
-        html += '<h4 class="font-bold text-white text-sm mb-2 leading-snug">' + item.judul + '</h4>';
-        html += '<p class="text-xs text-slate-400 mb-4 line-clamp-2 leading-relaxed">' + (item.deskripsi || '-') + '</p>';
-        html += '<div class="bg-slate-900/60 rounded-lg p-2.5 text-xs text-slate-400 space-y-1 mb-4 border border-slate-800">';
-        html += '<div class="flex justify-between"><span>Jumlah Soal:</span><b class="text-slate-200">' + (item.jumlah_soal || '-') + ' Butir</b></div>';
-        html += '<div class="flex justify-between"><span>Alokasi Waktu:</span><b class="text-slate-200">' + (item.waktu_menit || '-') + ' Menit</b></div>';
-        html += '<div class="flex justify-between"><span>Ukuran File:</span><b class="text-slate-200">' + (item.ukuran_mb || '0.1') + ' MB</b></div>';
-        html += '</div>';
-        html += '</div>';
+        var tr = document.createElement('tr');
+        tr.className = 'hover:bg-slate-800/40 transition group';
 
-        html += '<div class="pt-3 border-t border-slate-700/50 flex items-center justify-between flex-wrap gap-2">';
-        html += '<span class="text-[11px] text-slate-500">ID: ' + item.id + '</span>';
+        var html = '<td class="py-2.5 px-3 text-center">';
+        html += '<input type="checkbox" class="catalog-check w-4 h-4 rounded border-slate-700 bg-slate-950 text-blue-600 focus:ring-0 cursor-pointer" value="' + escapeHtml(item.id) + '" onchange="updateSelectedCount()">';
+        html += '</td>';
+
+        // Format Kode (KELAS_MAPEL_SEMESTER_TYPE)
+        html += '<td class="py-2.5 px-3 whitespace-nowrap">';
         html += '<div class="flex items-center space-x-2">';
-        html += '<a href="' + item.file_path + '" download class="inline-flex items-center space-x-1 px-3 py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-xs font-bold transition">';
-        html += '<i class="fas fa-download text-[10px]"></i><span>Unduh ' + (isXml ? 'XML' : 'MBZ') + '</span>';
-        html += '</a>';
-        html += '<button onclick="deleteCatalogItem(\'' + item.id + '\')" class="p-1.5 text-slate-500 hover:text-red-400 rounded transition" title="Hapus dari katalog"><i class="fas fa-trash-alt text-xs"></i></button>';
+        html += '<code class="px-2 py-1 bg-slate-950 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-bold rounded tracking-wide">' + compactCode + '</code>';
+        html += jenjangBadge;
         html += '</div>';
-        html += '</div>';
+        html += '</td>';
 
-        card.innerHTML = html;
-        container.appendChild(card);
+        // Judul & Path Berkas
+        html += '<td class="py-2.5 px-3">';
+        html += '<div class="font-bold text-white text-xs leading-snug">' + escapeHtml(item.judul) + '</div>';
+        html += '<div class="text-[10px] text-slate-500 font-mono truncate max-w-xs mt-0.5">' + escapeHtml(item.file_path || item.file_url || item.id) + '</div>';
+        html += '</td>';
+
+        // Format
+        html += '<td class="py-2.5 px-3 text-center whitespace-nowrap">' + formatBadge + '</td>';
+
+        // Ukuran File
+        html += '<td class="py-2.5 px-3 text-center whitespace-nowrap text-slate-400 font-mono text-xs">' + (item.ukuran_mb || '0.05') + ' MB</td>';
+
+        // Aksi (Unduh & Hapus)
+        html += '<td class="py-2.5 px-3 text-center whitespace-nowrap">';
+        html += '<div class="flex items-center justify-center space-x-1.5">';
+        html += '<a href="' + escapeHtml(item.file_path || item.file_url || '#') + '" download class="px-2.5 py-1 bg-blue-600 hover:bg-blue-500 text-white rounded text-xs font-bold inline-flex items-center space-x-1 transition shadow-sm" title="Unduh Berkas">';
+        html += '<i class="fas fa-download text-[10px]"></i><span>Unduh</span>';
+        html += '</a>';
+        html += '<button type="button" onclick="deleteCatalogItem(\'' + escapeHtml(item.id) + '\')" class="p-1.5 text-slate-500 hover:text-red-400 hover:bg-red-500/10 rounded transition cursor-pointer" title="Hapus dari katalog">';
+        html += '<i class="fas fa-trash-alt text-xs"></i>';
+        html += '</button>';
+        html += '</div>';
+        html += '</td>';
+
+        tr.innerHTML = html;
+        tbody.appendChild(tr);
       });
     }
 
