@@ -1,13 +1,13 @@
 {
-  "version": "2.28.2",
-  "build": 2026112911,
+  "version": "2.28.3",
+  "build": 2026112912,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.28.2 (Tetap di Bank Soal Cloud setelah Pasang Soal)",
+  "name": "CBT Admin Nusantara v2.28.3 (Sakelar ON/OFF Notifikasi Pelanggaran Admin)",
   "changelog": [
-    "Pertahankan Halaman Bank Soal Cloud: Setelah berhasil memasang soal via Cloud atau mengunggah XML lokal, halaman tidak lagi dialihkan ke status_peserta.php melainkan tetap berada di cloud_bank.php",
-    "Preservasi Kategori XML Moodle: Mengaktifkan catfromfile dan contextfromfile sehingga seluruh kategori dan subkategori butir soal XML otomatis terbuat utuh",
-    "Upgrade Database Otomatis: Menyelesaikan migrasi skema database di latar belakang tanpa mengarahkan admin ke layar konfirmasi Moodle"
+    "Tombol Sakelar Notifikasi Pelanggaran Admin: Menyediakan tombol ON / OFF instan di Pengaturan Ujian (quiz_config.php) untuk mematikan atau mengaktifkan popup dan audio pelanggaran siswa ke layar proktor/admin",
+    "Sinkronisasi Status Notifikasi Real-time: Perubahan status sakelar langsung diterapkan secara instan tanpa perlu reload halaman",
+    "Pertahankan Halaman Bank Soal Cloud: Tetap berada di halaman cloud_bank.php setelah memasang paket soal"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
