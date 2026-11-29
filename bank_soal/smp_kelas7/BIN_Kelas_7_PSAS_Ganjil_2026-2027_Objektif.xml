@@ -2,7 +2,7 @@
 <quiz>
   <question type="category">
     <category>
-      <text>$course$/Bahasa_Indonesia/BIN_Kelas_7_PSAS_Ganjil_2026-2027/Objektif</text>
+      <text>$course$/Bahasa_Indonesia/BIN_Kelas_7_PSAS_Ganjil_2026-2027/Objektif/Pilihan Ganda</text>
     </category>
   </question>
   <question type="multichoice">
@@ -507,6 +507,11 @@
       <text><![CDATA[<p>Agar supaya tanaman tumbuh subur, harus disiram setiap hari.</p><p>II.</p><p>Pilihlah dua atau lebih jawaban yang benar!</p>]]></text>
     </answer>
   </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Indonesia/BIN_Kelas_7_PSAS_Ganjil_2026-2027/Objektif/Pilihan Ganda Kompleks</text>
+    </category>
+  </question>
   <question type="multichoice">
     <name><text>No 21 (PG Kompleks)</text></name>
     <questiontext format="html">
@@ -631,6 +636,11 @@
     <answer fraction="-50.0" format="html">
       <text><![CDATA[<p>Plot cerita bersifat terbuka tanpa penyelesaian.</p><p></p><p>III.</p><p>Tentukan pernyataan berikut benar atau salah berdasarkan informasi yang tersedia!</p>]]></text>
     </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Indonesia/BIN_Kelas_7_PSAS_Ganjil_2026-2027/Objektif/Benar Salah</text>
+    </category>
   </question>
   <question type="truefalse">
     <name><text>No 26 (Benar-Salah)</text></name>
