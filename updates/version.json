@@ -1,13 +1,13 @@
 {
-  "version": "2.28.0",
-  "build": 2026112909,
+  "version": "2.28.1",
+  "build": 2026112910,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.28.0 (Upgrade Database Otomatis Tanpa Layar Konfirmasi)",
+  "name": "CBT Admin Nusantara v2.28.1 (Preservasi Hierarki Kategori Soal XML Moodle)",
   "changelog": [
-    "Upgrade Database Otomatis (Zero-Click Database Upgrade): Saat klik 'Terapkan Pembaruan Sekarang', seluruh migrasi skema database Moodle untuk local_cbtadmin dan tema blue_boost langsung diselesaikan otomatis di latar belakang",
-    "Bypass Layar /admin/index.php: Memperbarui hash versi komponen (allversionshash) dan cache Moodle secara instan, sehingga admin tidak akan lagi diarahkan ke layar 'Upgrading to new version' atau 'Upgrade Moodle database now'",
-    "Auto-Heal Upgrade Tertunda: Setiap halaman CBT Admin secara proaktif mendeteksi dan menyelesaikan upgrade plugin yang tertunda tanpa gangguan bagi pengguna"
+    "Preservasi Kategori XML Moodle: Mengaktifkan catfromfile dan contextfromfile sehingga seluruh kategori dan subkategori butir soal XML (seperti Pilihan Ganda, PG Kompleks, Benar-Salah, Essay) otomatis terbuat dan muncul utuh di Moodle",
+    "Hierarki Konteks Question Bank: Menerapkan question_edit_contexts untuk mengenali token $course$, $category$, dan struktur bertingkat bank soal",
+    "Upgrade Database Otomatis: Menyelesaikan migrasi skema database di latar belakang tanpa mengarahkan admin ke layar konfirmasi Moodle"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"

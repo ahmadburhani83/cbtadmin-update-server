@@ -1,58 +1,74 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CBT Admin Nusantara - Cloud Update & Bank Soal Server</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0f172a; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #0f172a;
+    }
   </style>
 </head>
+
 <body class="text-slate-100 min-h-screen flex flex-col justify-between">
 
   <!-- ============================================================== -->
   <!-- SECURE LOGIN SCREEN (IMMUNE TO INSPECT ELEMENT) -->
   <!-- ============================================================== -->
   <div id="login-screen" class="fixed inset-0 z-50 bg-slate-950 flex items-center justify-center p-4">
-    <div class="w-full max-w-md bg-slate-900 border border-slate-800 rounded-3xl p-8 shadow-2xl relative overflow-hidden">
+    <div
+      class="w-full max-w-md bg-slate-900 border border-slate-800 rounded-3xl p-8 shadow-2xl relative overflow-hidden">
       <!-- Glow ambient backdrop -->
       <div class="absolute -top-12 -left-12 w-40 h-40 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
-      <div class="absolute -bottom-12 -right-12 w-40 h-40 bg-emerald-600/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-12 -right-12 w-40 h-40 bg-emerald-600/15 rounded-full blur-3xl pointer-events-none">
+      </div>
 
       <div class="text-center mb-8 relative">
-        <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-blue-600 to-emerald-500 flex items-center justify-center shadow-lg shadow-blue-500/20 text-white text-2xl font-bold">
+        <div
+          class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-blue-600 to-emerald-500 flex items-center justify-center shadow-lg shadow-blue-500/20 text-white text-2xl font-bold">
           <i class="fas fa-shield-halved"></i>
         </div>
         <h2 class="text-2xl font-extrabold text-white tracking-tight">CBT Admin Cloud Portal</h2>
-        <p class="text-xs text-slate-400 mt-2">Autentikasi Diperlukan untuk Mengakses Dashboard & Pengelolaan Bank Soal</p>
+        <p class="text-xs text-slate-400 mt-2">Autentikasi Diperlukan untuk Mengakses Dashboard & Pengelolaan Bank Soal
+        </p>
       </div>
 
       <form id="login-form" onsubmit="handleLoginSubmit(event)" class="space-y-5 relative">
-        <div id="login-error" class="hidden p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs flex items-center space-x-2">
+        <div id="login-error"
+          class="hidden p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs flex items-center space-x-2">
           <i class="fas fa-exclamation-circle text-sm flex-shrink-0"></i>
           <span id="login-error-text">Password salah.</span>
         </div>
 
         <div>
-          <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Password Akses Admin</label>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5 uppercase tracking-wider">Password Akses
+            Admin</label>
           <div class="relative">
             <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-500">
               <i class="fas fa-key text-xs"></i>
             </span>
-            <input type="password" id="login-password-input" required placeholder="Masukkan password akses..." class="w-full bg-slate-950 border border-slate-700/80 rounded-xl pl-10 pr-10 py-3 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition">
-            <button type="button" onclick="togglePasswordVisibility()" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-500 hover:text-slate-300 transition">
+            <input type="password" id="login-password-input" required placeholder="Masukkan password akses..."
+              class="w-full bg-slate-950 border border-slate-700/80 rounded-xl pl-10 pr-10 py-3 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition">
+            <button type="button" onclick="togglePasswordVisibility()"
+              class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-500 hover:text-slate-300 transition">
               <i class="fas fa-eye" id="toggle-pwd-icon"></i>
             </button>
           </div>
         </div>
 
-        <button type="submit" id="btn-login-submit" class="w-full py-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-blue-600/30 flex items-center justify-center space-x-2 cursor-pointer">
+        <button type="submit" id="btn-login-submit"
+          class="w-full py-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-blue-600/30 flex items-center justify-center space-x-2 cursor-pointer">
           <span id="btn-login-text">Masuk ke Dashboard</span>
           <i class="fas fa-arrow-right text-xs"></i>
         </button>
@@ -69,1398 +85,1475 @@
 
   <div id="app-content" class="hidden flex flex-col min-h-screen">
 
-  <!-- Top Navigation -->
-  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <div class="flex items-center space-x-3">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-blue-500/30">
-          <i class="fas fa-cloud text-lg"></i>
-        </div>
-        <div>
-          <h1 class="font-bold text-base text-white leading-tight">CBT Admin Nusantara</h1>
-          <p class="text-xs text-slate-400">Cloud Update & Bank Soal Server</p>
-        </div>
-      </div>
-      <div class="flex items-center space-x-2.5">
-        <button onclick="openModalBulkUpload()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-blue-600/30">
-          <i class="fas fa-folder-open"></i>
-          <span>Bulk Upload Folder / File</span>
-        </button>
-        <button onclick="openModalTambahSoal()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-emerald-600/30">
-          <i class="fas fa-plus-circle"></i>
-          <span>Upload 1 Soal</span>
-        </button>
-        <a href="https://github.com/ahmadburhani83/cbtadmin-update-server" target="_blank" rel="noreferrer" class="text-slate-400 hover:text-white text-sm font-medium flex items-center space-x-1.5 transition ml-2" title="Repositori GitHub">
-          <i class="fab fa-github text-base"></i>
-        </a>
-        <button onclick="handleLogout()" class="px-3 py-1.5 bg-slate-800 hover:bg-red-500/20 text-slate-300 hover:text-red-300 border border-slate-700 hover:border-red-500/30 rounded-lg text-xs font-bold transition flex items-center space-x-1.5 ml-2 cursor-pointer" title="Keluar dari Dashboard">
-          <i class="fas fa-sign-out-alt"></i>
-          <span>Keluar</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex-grow">
-    
-    <div class="text-center max-w-3xl mx-auto mb-10">
-      <div class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-4">
-        🚀 Pusat Distribusi OTA & Bank Soal Asesmen Nasional
-      </div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
-        Layanan Cloud Bank Soal & Pembaruan Sistem Terpadu
-      </h2>
-      <p class="mt-3 text-slate-400 text-sm sm:text-base leading-relaxed">
-        Menyediakan repositori resmi paket kuis Moodle (<b>.mbz</b>), Bank Soal XML (<b>.xml</b>), serta berkas pembaruan otomatis (OTA) untuk seluruh sekolah klien CBT Admin Nusantara.
-      </p>
-      
-      <!-- Primary Action Buttons -->
-      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
-        <button onclick="openModalBulkUpload()" class="px-5 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-blue-500/25 flex items-center space-x-2">
-          <i class="fas fa-folder-plus text-base"></i>
-          <span>📁 Bulk Upload 1 Folder / Banyak File Sekaligus</span>
-        </button>
-        <button onclick="openModalTambahSoal()" class="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-emerald-500/25 flex items-center space-x-2">
-          <i class="fas fa-upload"></i>
-          <span>Upload 1 Soal Manual</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Quick Status Cards Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-      
-      <!-- Card Versi Sistem -->
-      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl relative overflow-hidden">
-        <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-blue-500/5 rounded-full blur-xl"></div>
-        <div class="flex items-center justify-between mb-4">
-          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Versi Rilis Terkini</span>
-          <span class="p-2 rounded-lg bg-blue-500/10 text-blue-400 text-sm"><i class="fas fa-code-branch"></i></span>
-        </div>
-        <div class="text-2xl font-extrabold text-white" id="stat-version">Memuat...</div>
-        <div class="text-xs text-slate-400 mt-1" id="stat-build">Build: -</div>
-        <div class="mt-4 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
-          <span class="text-slate-400">Rilis: <span id="stat-date" class="text-slate-300 font-semibold">-</span></span>
-          <a href="updates/version.json" target="_blank" class="text-blue-400 hover:text-blue-300 font-medium">version.json &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Card Bank Soal Aktif -->
-      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl relative overflow-hidden">
-        <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-emerald-500/5 rounded-full blur-xl"></div>
-        <div class="flex items-center justify-between mb-4">
-          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Katalog Bank Soal</span>
-          <span class="p-2 rounded-lg bg-emerald-500/10 text-emerald-400 text-sm"><i class="fas fa-book-open"></i></span>
-        </div>
-        <div class="text-2xl font-extrabold text-white" id="stat-total-soal">Memuat...</div>
-        <div class="text-xs text-slate-400 mt-1" id="stat-format-info">Moodle XML & Paket MBZ</div>
-        <div class="mt-4 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
-          <span class="text-emerald-400 font-medium"><i class="fas fa-check-circle mr-1"></i> Siap Pasang</span>
-          <a href="bank_soal/catalog.json" target="_blank" class="text-emerald-400 hover:text-emerald-300 font-medium">catalog.json &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Card Unduh Berkas Update -->
-      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Paket Instalasi Mandiri</span>
-            <span class="p-2 rounded-lg bg-indigo-500/10 text-indigo-400 text-sm"><i class="fas fa-download"></i></span>
+    <!-- Top Navigation -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <div class="flex items-center space-x-3">
+          <div
+            class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-blue-500/30">
+            <i class="fas fa-cloud text-lg"></i>
           </div>
-          <p class="text-xs text-slate-400 mb-4">Unduh arsip zip plugin dan tema resmi untuk update manual atau instalasi baru.</p>
+          <div>
+            <h1 class="font-bold text-base text-white leading-tight">CBT Admin Nusantara</h1>
+            <p class="text-xs text-slate-400">Cloud Update & Bank Soal Server</p>
+          </div>
         </div>
-        <div class="space-y-2">
-          <a href="updates/cbtadmin.zip" download class="w-full flex items-center justify-center space-x-2 px-3 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-blue-600/20">
-            <i class="fas fa-file-archive"></i>
-            <span>Unduh cbtadmin.zip</span>
-          </a>
-          <a href="updates/blue_boost.zip" download class="w-full flex items-center justify-center space-x-2 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded-lg text-xs font-semibold transition">
-            <i class="fas fa-palette"></i>
-            <span>Unduh Tema blue_boost.zip</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Section Changelog & Catatan Rilis -->
-    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 mb-12 shadow-xl">
-      <div class="flex flex-wrap items-center justify-between gap-4 mb-4 pb-4 border-b border-slate-800">
-        <div>
-          <h3 class="text-lg font-bold text-white flex items-center space-x-2">
-            <i class="fas fa-bullhorn text-blue-400"></i>
-            <span>Catatan Pembaruan Rilis Terkini</span>
-          </h3>
-          <p class="text-xs text-slate-400 mt-0.5" id="release-title">-</p>
-        </div>
-        <span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300 border border-slate-700" id="badge-maturity">
-          Stable Production
-        </span>
-      </div>
-      <ul class="space-y-2.5 text-sm text-slate-300" id="changelog-list">
-        <li class="flex items-start space-x-2">
-          <i class="fas fa-circle-notch fa-spin text-blue-400 mt-1 text-xs"></i>
-          <span>Memuat catatan rilis...</span>
-        </li>
-      </ul>
-    </div>
-
-    <!-- Section Katalog Bank Soal Terbuka -->
-    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-        <div>
-          <h3 class="text-xl font-bold text-white flex items-center space-x-2">
-            <i class="fas fa-layer-group text-emerald-400"></i>
-            <span>Katalog Bank Soal Cloud Terbuka</span>
-          </h3>
-          <p class="text-xs text-slate-400 mt-1">Daftar paket soal resmi yang dapat diimpor langsung oleh CBT Admin klien.</p>
-        </div>
-
-        <!-- Action & Filter Controls -->
-        <div class="flex flex-wrap items-center gap-2">
-          <button onclick="openModalBulkUpload()" class="bg-blue-600 hover:bg-blue-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5 shadow-sm">
+        <div class="flex items-center space-x-2.5">
+          <button onclick="openModalBulkUpload()"
+            class="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-blue-600/30">
             <i class="fas fa-folder-open"></i>
-            <span>Bulk Upload</span>
+            <span>Bulk Upload Folder / File</span>
           </button>
-          <button onclick="openModalTambahSoal()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5 shadow-sm">
-            <i class="fas fa-plus"></i>
+          <button onclick="openModalTambahSoal()"
+            class="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-emerald-600/30">
+            <i class="fas fa-plus-circle"></i>
             <span>Upload 1 Soal</span>
           </button>
-          <select id="filter-format" onchange="renderItems();" class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-blue-500">
-            <option value="">Semua Format</option>
-            <option value="xml">📜 Moodle XML (.xml)</option>
-            <option value="mbz">📦 Paket Cadangan (.mbz)</option>
-          </select>
-          <select id="filter-jenjang" onchange="renderItems();" class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-blue-500">
-            <option value="">Semua Jenjang</option>
-            <option value="SD">SD / MI</option>
-            <option value="SMP">SMP / MTs</option>
-            <option value="SMA">SMA / MA</option>
-            <option value="SMK">SMK</option>
-          </select>
-          <input type="text" id="filter-search" oninput="renderItems();" placeholder="Cari soal..." class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 placeholder-slate-500 focus:outline-none focus:border-blue-500 w-36 sm:w-48">
+          <a href="https://github.com/ahmadburhani83/cbtadmin-update-server" target="_blank" rel="noreferrer"
+            class="text-slate-400 hover:text-white text-sm font-medium flex items-center space-x-1.5 transition ml-2"
+            title="Repositori GitHub">
+            <i class="fab fa-github text-base"></i>
+          </a>
+          <button onclick="handleLogout()"
+            class="px-3 py-1.5 bg-slate-800 hover:bg-red-500/20 text-slate-300 hover:text-red-300 border border-slate-700 hover:border-red-500/30 rounded-lg text-xs font-bold transition flex items-center space-x-1.5 ml-2 cursor-pointer"
+            title="Keluar dari Dashboard">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>Keluar</span>
+          </button>
         </div>
       </div>
+    </header>
 
-      <!-- Floating/Sticky Bulk Delete Action Bar -->
-      <div id="bulk-delete-bar" class="hidden mb-4 p-3 bg-red-950/70 border border-red-500/40 rounded-xl flex items-center justify-between transition-all shadow-lg">
-        <div class="flex items-center space-x-3">
-          <span class="flex h-3 w-3 relative">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
-          </span>
-          <span id="selected-count-label" class="text-xs text-red-200 font-bold">0 paket soal dipilih</span>
+    <!-- Hero Section -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex-grow">
+
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <div
+          class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-4">
+          🚀 Pusat Distribusi OTA & Bank Soal Asesmen Nasional
         </div>
-        <div class="flex items-center space-x-2">
-          <button type="button" onclick="clearAllSelections()" class="px-3 py-1.5 text-xs text-slate-400 hover:text-white transition rounded-lg hover:bg-slate-800 cursor-pointer">Batal</button>
-          <button type="button" id="btn-delete-selected" onclick="deleteSelectedItems()" class="px-4 py-1.5 bg-red-600 hover:bg-red-500 text-white rounded-lg text-xs font-bold transition flex items-center space-x-1.5 shadow-lg shadow-red-600/40 cursor-pointer">
-            <i class="fas fa-trash-alt"></i>
-            <span>Hapus yang Dipilih</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
+          Layanan Cloud Bank Soal & Pembaruan Sistem Terpadu
+        </h2>
+        <p class="mt-3 text-slate-400 text-sm sm:text-base leading-relaxed">
+          Menyediakan repositori resmi paket kuis Moodle (<b>.mbz</b>), Bank Soal XML (<b>.xml</b>), serta berkas
+          pembaruan otomatis (OTA) untuk seluruh sekolah klien CBT Admin Nusantara.
+        </p>
+
+        <!-- Primary Action Buttons -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <button onclick="openModalBulkUpload()"
+            class="px-5 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-blue-500/25 flex items-center space-x-2">
+            <i class="fas fa-folder-plus text-base"></i>
+            <span>📁 Bulk Upload 1 Folder / Banyak File Sekaligus</span>
+          </button>
+          <button onclick="openModalTambahSoal()"
+            class="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-emerald-500/25 flex items-center space-x-2">
+            <i class="fas fa-upload"></i>
+            <span>Upload 1 Soal Manual</span>
           </button>
         </div>
       </div>
 
-      <!-- Compact Table View -->
-      <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-900/90 shadow-2xl">
-        <table class="w-full text-left text-xs border-collapse">
-          <thead class="bg-slate-800/90 text-slate-300 uppercase text-[10px] tracking-wider border-b border-slate-700/80 select-none">
-            <tr>
-              <th class="py-3 px-3 w-10 text-center">
-                <input type="checkbox" id="check-all" onchange="toggleSelectAll(this)" class="w-4 h-4 rounded border-slate-700 bg-slate-950 text-blue-600 focus:ring-0 cursor-pointer" title="Pilih Semua">
-              </th>
-              <th class="py-3 px-3 font-bold">Format Kode (KELAS_MAPEL_SEMESTER_TYPE)</th>
-              <th class="py-3 px-3 font-bold">Judul & Nama Berkas</th>
-              <th class="py-3 px-3 font-bold text-center">Format</th>
-              <th class="py-3 px-3 font-bold text-center">Ukuran</th>
-              <th class="py-3 px-3 font-bold text-center">Aksi</th>
-            </tr>
-          </thead>
-          <tbody id="catalog-table-body" class="divide-y divide-slate-800/70 text-slate-300">
-            <tr>
-              <td colspan="6" class="py-12 text-center text-slate-400 text-sm">
-                <i class="fas fa-spinner fa-spin text-2xl mb-2 text-emerald-400"></i>
-                <div>Memuat daftar paket soal dari catalog.json...</div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-        <div id="catalog-empty-state" class="hidden py-12 text-center text-slate-500 text-xs">
-          <i class="fas fa-folder-open text-2xl mb-2 text-slate-600"></i>
-          <div>Tidak ada paket soal yang cocok dengan filter Anda.</div>
-        </div>
-      </div>
-    </div>
+      <!-- Quick Status Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
 
-  </main>
-
-  <!-- ============================================================== -->
-  <!-- MODAL BULK UPLOAD FOLDER / BANYAK FILE SEKALIGUS -->
-  <!-- ============================================================== -->
-  <div id="modalBulkUpload" class="fixed inset-0 bg-slate-950/85 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-4xl p-6 shadow-2xl relative my-8 max-h-[90vh] flex flex-col">
-      
-      <!-- Modal Header -->
-      <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-4 flex-shrink-0">
-        <div class="flex items-center space-x-3">
-          <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center font-bold text-base">
-            <i class="fas fa-folder-plus"></i>
+        <!-- Card Versi Sistem -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl relative overflow-hidden">
+          <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-blue-500/5 rounded-full blur-xl"></div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Versi Rilis Terkini</span>
+            <span class="p-2 rounded-lg bg-blue-500/10 text-blue-400 text-sm"><i class="fas fa-code-branch"></i></span>
           </div>
+          <div class="text-2xl font-extrabold text-white" id="stat-version">Memuat...</div>
+          <div class="text-xs text-slate-400 mt-1" id="stat-build">Build: -</div>
+          <div class="mt-4 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+            <span class="text-slate-400">Rilis: <span id="stat-date"
+                class="text-slate-300 font-semibold">-</span></span>
+            <a href="updates/version.json" target="_blank"
+              class="text-blue-400 hover:text-blue-300 font-medium">version.json &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Card Bank Soal Aktif -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl relative overflow-hidden">
+          <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-emerald-500/5 rounded-full blur-xl"></div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Katalog Bank Soal</span>
+            <span class="p-2 rounded-lg bg-emerald-500/10 text-emerald-400 text-sm"><i
+                class="fas fa-book-open"></i></span>
+          </div>
+          <div class="text-2xl font-extrabold text-white" id="stat-total-soal">Memuat...</div>
+          <div class="text-xs text-slate-400 mt-1" id="stat-format-info">Moodle XML & Paket MBZ</div>
+          <div class="mt-4 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+            <span class="text-emerald-400 font-medium"><i class="fas fa-check-circle mr-1"></i> Siap Pasang</span>
+            <a href="bank_soal/catalog.json" target="_blank"
+              class="text-emerald-400 hover:text-emerald-300 font-medium">catalog.json &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Card Unduh Berkas Update -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col justify-between">
           <div>
-            <h3 class="font-bold text-base text-white">Bulk Upload: 1 Folder atau Banyak Berkas Sekaligus</h3>
-            <p class="text-xs text-slate-400">Pilih berkas/folder &rarr; Sistem otomatis membaca nama berkas & menghasilkan <code>catalog.json</code></p>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Paket Instalasi Mandiri</span>
+              <span class="p-2 rounded-lg bg-indigo-500/10 text-indigo-400 text-sm"><i
+                  class="fas fa-download"></i></span>
+            </div>
+            <p class="text-xs text-slate-400 mb-4">Unduh arsip zip plugin dan tema resmi untuk update manual atau
+              instalasi baru.</p>
+          </div>
+          <div class="space-y-2">
+            <a href="updates/cbtadmin.zip" download
+              class="w-full flex items-center justify-center space-x-2 px-3 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-xs font-bold transition shadow-md shadow-blue-600/20">
+              <i class="fas fa-file-archive"></i>
+              <span>Unduh cbtadmin.zip</span>
+            </a>
+            <a href="updates/blue_boost.zip" download
+              class="w-full flex items-center justify-center space-x-2 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded-lg text-xs font-semibold transition">
+              <i class="fas fa-palette"></i>
+              <span>Unduh Tema blue_boost.zip</span>
+            </a>
           </div>
         </div>
-        <button onclick="closeModalBulkUpload()" class="text-slate-400 hover:text-white text-xl p-1">&times;</button>
+
       </div>
 
-      <!-- File / Folder Picker Area -->
-      <div class="flex-shrink-0 space-y-4 mb-4">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          
-          <!-- Tombol Pilih Folder -->
-          <div class="border-2 border-dashed border-blue-500/40 hover:border-blue-400 rounded-xl p-4 text-center cursor-pointer relative bg-blue-500/5 transition">
-            <input type="file" id="bulk-folder-input" webkitdirectory directory multiple onchange="handleBulkFilesSelected(this.files)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
-            <i class="fas fa-folder-open text-2xl text-blue-400 mb-1"></i>
-            <div class="text-xs font-bold text-slate-200">📂 Unggah 1 Folder Penuh</div>
-            <p class="text-[11px] text-slate-400 mt-0.5">Pilih folder yang berisi berkas .xml / .mbz</p>
-          </div>
-
-          <!-- Tombol Pilih Banyak File -->
-          <div class="border-2 border-dashed border-emerald-500/40 hover:border-emerald-400 rounded-xl p-4 text-center cursor-pointer relative bg-emerald-500/5 transition">
-            <input type="file" id="bulk-files-input" accept=".xml,.mbz" multiple onchange="handleBulkFilesSelected(this.files)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
-            <i class="fas fa-file-code text-2xl text-emerald-400 mb-1"></i>
-            <div class="text-xs font-bold text-slate-200">📑 Pilih Banyak Berkas (.xml / .mbz)</div>
-            <p class="text-[11px] text-slate-400 mt-0.5">Tekan Ctrl / Shift untuk memilih banyak file sekaligus</p>
-          </div>
-
-        </div>
-
-        <!-- Global Settings Bar -->
-        <div class="bg-slate-800/80 border border-slate-700/80 rounded-xl p-3 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+      <!-- Section Changelog & Catatan Rilis -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 mb-12 shadow-xl">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-4 pb-4 border-b border-slate-800">
           <div>
-            <label class="block font-bold text-slate-400 uppercase mb-1 text-[10px]">Target Sekolah (Publik / Khusus)</label>
-            <input type="text" id="bulk-global-sekolah" value="ALL" placeholder="ALL" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-blue-500">
+            <h3 class="text-lg font-bold text-white flex items-center space-x-2">
+              <i class="fas fa-bullhorn text-blue-400"></i>
+              <span>Catatan Pembaruan Rilis Terkini</span>
+            </h3>
+            <p class="text-xs text-slate-400 mt-0.5" id="release-title">-</p>
           </div>
+          <span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300 border border-slate-700"
+            id="badge-maturity">
+            Stable Production
+          </span>
+        </div>
+        <ul class="space-y-2.5 text-sm text-slate-300" id="changelog-list">
+          <li class="flex items-start space-x-2">
+            <i class="fas fa-circle-notch fa-spin text-blue-400 mt-1 text-xs"></i>
+            <span>Memuat catatan rilis...</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Section Katalog Bank Soal Terbuka -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div>
-            <label class="block font-bold text-slate-400 uppercase mb-1 text-[10px]">Penyusun / Author</label>
-            <input type="text" id="bulk-global-author" value="Tim Asesmen Nusantara" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-blue-500">
+            <h3 class="text-xl font-bold text-white flex items-center space-x-2">
+              <i class="fas fa-layer-group text-emerald-400"></i>
+              <span>Katalog Bank Soal Cloud Terbuka</span>
+            </h3>
+            <p class="text-xs text-slate-400 mt-1">Daftar paket soal resmi yang dapat diimpor langsung oleh CBT Admin
+              klien.</p>
           </div>
-        </div>
-      </div>
 
-      <!-- Table Header & Counter -->
-      <div class="flex items-center justify-between pb-2 text-xs flex-shrink-0">
-        <div class="font-bold text-slate-300">
-          Daftar Berkas Terdeteksi: <span id="bulk-count-badge" class="px-2 py-0.5 bg-blue-500/20 text-blue-400 rounded-full font-extrabold">0 Berkas</span>
-        </div>
-        <div class="text-slate-400 text-[11px]">
-          Anda dapat memeriksa dan mengedit data sebelum diunggah ke cloud.
-        </div>
-      </div>
-
-      <!-- Interactive Parsed Table Area (Scrollable) -->
-      <div class="flex-grow overflow-y-auto border border-slate-800 rounded-xl bg-slate-950/50 mb-4 min-h-[180px]">
-        <table class="w-full text-left text-xs border-collapse">
-          <thead class="bg-slate-800/90 sticky top-0 border-b border-slate-700 text-slate-400 font-bold uppercase text-[10px] tracking-wider">
-            <tr>
-              <th class="p-2.5 w-10 text-center">#</th>
-              <th class="p-2.5 w-16 text-center">Format</th>
-              <th class="p-2.5 min-w-[180px]">Judul Paket Ujian</th>
-              <th class="p-2.5 w-24">Jenjang</th>
-              <th class="p-2.5 w-20">Kelas</th>
-              <th class="p-2.5 min-w-[130px]">Mata Pelajaran</th>
-              <th class="p-2.5 w-20 text-center">Soal</th>
-              <th class="p-2.5 w-24 text-center">Status</th>
-              <th class="p-2.5 w-10 text-center"><i class="fas fa-trash-alt"></i></th>
-            </tr>
-          </thead>
-          <tbody id="bulk-table-body" class="divide-y divide-slate-800/60 text-slate-200">
-            <tr>
-              <td colspan="9" class="p-8 text-center text-slate-500">
-                <i class="fas fa-folder-open text-3xl mb-2 text-slate-600 block"></i>
-                Belum ada berkas yang dipilih. Silakan klik tombol "Unggah 1 Folder" atau "Pilih Banyak Berkas" di atas.
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Live Progress Bar -->
-      <div id="bulk-progress-container" class="hidden flex-shrink-0 mb-4 p-3.5 bg-blue-500/10 border border-blue-500/20 rounded-xl">
-        <div class="flex justify-between items-center text-xs font-bold text-blue-400 mb-1.5">
-          <span id="bulk-progress-status">Mengunggah berkas...</span>
-          <span id="bulk-progress-pct">0%</span>
-        </div>
-        <div class="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
-          <div id="bulk-progress-bar" class="bg-gradient-to-r from-blue-500 to-indigo-500 h-2.5 rounded-full transition-all duration-300" style="width: 0%"></div>
-        </div>
-      </div>
-
-      <!-- Modal Footer -->
-      <div class="flex items-center justify-between pt-3 border-t border-slate-800 flex-shrink-0">
-        <button type="button" onclick="closeModalBulkUpload()" id="btn-cancel-bulk" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl text-xs font-semibold transition">
-          Batal
-        </button>
-        <button type="button" id="btn-start-bulk" onclick="executeBulkUpload()" disabled class="px-5 py-2.5 bg-blue-600 hover:bg-blue-500 disabled:opacity-50 disabled:cursor-not-allowed text-white rounded-xl text-xs font-bold transition flex items-center space-x-2 shadow-lg shadow-blue-600/30">
-          <i class="fas fa-cloud-upload-alt text-sm"></i>
-          <span id="btn-start-bulk-text">Unggah & Buat JSON Otomatis (0 Berkas)</span>
-        </button>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- Modal Tambah 1 Paket Soal Manual -->
-  <div id="modalTambahSoal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-xl p-6 shadow-2xl relative my-8">
-      <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-5">
-        <div class="flex items-center space-x-2.5">
-          <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-bold text-sm">
-            <i class="fas fa-upload"></i>
-          </div>
-          <h3 class="font-bold text-base text-white">Unggah 1 Paket Soal Manual</h3>
-        </div>
-        <button onclick="closeModalTambahSoal()" class="text-slate-400 hover:text-white text-lg">&times;</button>
-      </div>
-
-      <form id="form-tambah-soal" onsubmit="handleUploadSoal(event)" class="space-y-4">
-        
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Judul Paket Ujian *</label>
-          <input type="text" id="soal-judul" required placeholder="Contoh: Penilaian Akhir Semester Matematika Kelas 7" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500">
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Jenjang *</label>
-            <select id="soal-jenjang" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+          <!-- Action & Filter Controls -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="openModalBulkUpload()"
+              class="bg-blue-600 hover:bg-blue-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5 shadow-sm">
+              <i class="fas fa-folder-open"></i>
+              <span>Bulk Upload</span>
+            </button>
+            <button onclick="openModalTambahSoal()"
+              class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs rounded-lg px-3 py-2 font-bold transition flex items-center space-x-1.5 shadow-sm">
+              <i class="fas fa-plus"></i>
+              <span>Upload 1 Soal</span>
+            </button>
+            <select id="filter-format" onchange="renderItems();"
+              class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-blue-500">
+              <option value="">Semua Format</option>
+              <option value="xml">📜 Moodle XML (.xml)</option>
+              <option value="mbz">📦 Paket Cadangan (.mbz)</option>
+            </select>
+            <select id="filter-jenjang" onchange="renderItems();"
+              class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-blue-500">
+              <option value="">Semua Jenjang</option>
               <option value="SD">SD / MI</option>
-              <option value="SMP" selected>SMP / MTs</option>
+              <option value="SMP">SMP / MTs</option>
               <option value="SMA">SMA / MA</option>
               <option value="SMK">SMK</option>
             </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Tingkat Kelas *</label>
-            <select id="soal-kelas" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
-              <option value="1">Kelas 1</option>
-              <option value="2">Kelas 2</option>
-              <option value="3">Kelas 3</option>
-              <option value="4">Kelas 4</option>
-              <option value="5">Kelas 5</option>
-              <option value="6">Kelas 6</option>
-              <option value="7" selected>Kelas 7</option>
-              <option value="8">Kelas 8</option>
-              <option value="9">Kelas 9</option>
-              <option value="10">Kelas 10</option>
-              <option value="11">Kelas 11</option>
-              <option value="12">Kelas 12</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Mata Pelajaran *</label>
-            <input type="text" id="soal-mapel" required placeholder="Matematika" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500">
+            <input type="text" id="filter-search" oninput="renderItems();" placeholder="Cari soal..."
+              class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-3 py-2 placeholder-slate-500 focus:outline-none focus:border-blue-500 w-36 sm:w-48">
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Jumlah Soal</label>
-            <input type="number" id="soal-jumlah" value="40" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+        <!-- Floating/Sticky Bulk Delete Action Bar -->
+        <div id="bulk-delete-bar"
+          class="hidden mb-4 p-3 bg-red-950/70 border border-red-500/40 rounded-xl flex items-center justify-between transition-all shadow-lg">
+          <div class="flex items-center space-x-3">
+            <span class="flex h-3 w-3 relative">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+            </span>
+            <span id="selected-count-label" class="text-xs text-red-200 font-bold">0 paket soal dipilih</span>
           </div>
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Alokasi Waktu (Menit)</label>
-            <input type="number" id="soal-waktu" value="90" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Target Sekolah</label>
-            <input type="text" id="soal-sekolah" value="ALL" placeholder="ALL atau kode sekolah" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
-            <span class="text-[10px] text-slate-500">Ketik <b>ALL</b> agar bisa diunduh semua sekolah.</span>
-          </div>
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Penyusun / Author</label>
-            <input type="text" id="soal-author" value="Tim Asesmen Nusantara" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+          <div class="flex items-center space-x-2">
+            <button type="button" onclick="clearAllSelections()"
+              class="px-3 py-1.5 text-xs text-slate-400 hover:text-white transition rounded-lg hover:bg-slate-800 cursor-pointer">Batal</button>
+            <button type="button" id="btn-delete-selected" onclick="deleteSelectedItems()"
+              class="px-4 py-1.5 bg-red-600 hover:bg-red-500 text-white rounded-lg text-xs font-bold transition flex items-center space-x-1.5 shadow-lg shadow-red-600/40 cursor-pointer">
+              <i class="fas fa-trash-alt"></i>
+              <span>Hapus yang Dipilih</span>
+            </button>
           </div>
         </div>
 
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Deskripsi Singkat</label>
-          <textarea id="soal-deskripsi" rows="2" placeholder="Catatan mengenai materi atau kompetensi dasar kuis ini..." class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500"></textarea>
+        <!-- Compact Table View -->
+        <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-900/90 shadow-2xl">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead
+              class="bg-slate-800/90 text-slate-300 uppercase text-[10px] tracking-wider border-b border-slate-700/80 select-none">
+              <tr>
+                <th class="py-3 px-3 w-10 text-center">
+                  <input type="checkbox" id="check-all" onchange="toggleSelectAll(this)"
+                    class="w-4 h-4 rounded border-slate-700 bg-slate-950 text-blue-600 focus:ring-0 cursor-pointer"
+                    title="Pilih Semua">
+                </th>
+                <th class="py-3 px-3 font-bold">Format Kode (KELAS_MAPEL_SEMESTER_TYPE)</th>
+                <th class="py-3 px-3 font-bold">Judul & Nama Berkas</th>
+                <th class="py-3 px-3 font-bold text-center">Format</th>
+                <th class="py-3 px-3 font-bold text-center">Ukuran</th>
+                <th class="py-3 px-3 font-bold text-center">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="catalog-table-body" class="divide-y divide-slate-800/70 text-slate-300">
+              <tr>
+                <td colspan="6" class="py-12 text-center text-slate-400 text-sm">
+                  <i class="fas fa-spinner fa-spin text-2xl mb-2 text-emerald-400"></i>
+                  <div>Memuat daftar paket soal dari catalog.json...</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div id="catalog-empty-state" class="hidden py-12 text-center text-slate-500 text-xs">
+            <i class="fas fa-folder-open text-2xl mb-2 text-slate-600"></i>
+            <div>Tidak ada paket soal yang cocok dengan filter Anda.</div>
+          </div>
         </div>
+      </div>
 
-        <!-- File Upload Box -->
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Pilih Berkas Soal (.xml / .mbz) *</label>
-          <div class="border-2 border-dashed border-slate-700 hover:border-emerald-500 rounded-xl p-4 text-center cursor-pointer relative bg-slate-800/40 transition">
-            <input type="file" id="soal-file" accept=".xml,.mbz" required onchange="handleFileSelected(this)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
-            <div id="file-placeholder" class="space-y-1">
-              <i class="fas fa-file-import text-2xl text-slate-400"></i>
-              <div class="text-xs font-semibold text-slate-300">Klik untuk memilih berkas atau Drag & Drop ke sini</div>
-              <p class="text-[11px] text-slate-500">Mendukung berkas Moodle XML (<b>.xml</b>) dan Paket Cadangan (<b>.mbz</b>)</p>
+    </main>
+
+    <!-- ============================================================== -->
+    <!-- MODAL BULK UPLOAD FOLDER / BANYAK FILE SEKALIGUS -->
+    <!-- ============================================================== -->
+    <div id="modalBulkUpload"
+      class="fixed inset-0 bg-slate-950/85 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+      <div
+        class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-4xl p-6 shadow-2xl relative my-8 max-h-[90vh] flex flex-col">
+
+        <!-- Modal Header -->
+        <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-4 flex-shrink-0">
+          <div class="flex items-center space-x-3">
+            <div
+              class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center font-bold text-base">
+              <i class="fas fa-folder-plus"></i>
             </div>
-            <div id="file-selected-info" class="hidden text-xs text-emerald-400 font-bold space-y-1">
-              <i class="fas fa-check-circle text-xl text-emerald-400"></i>
-              <div id="file-selected-name" class="text-white"></div>
-              <div id="file-selected-size" class="text-slate-400 font-normal"></div>
+            <div>
+              <h3 class="font-bold text-base text-white">Bulk Upload: 1 Folder atau Banyak Berkas Sekaligus</h3>
+              <p class="text-xs text-slate-400">Pilih berkas/folder &rarr; Sistem otomatis membaca nama berkas &
+                menghasilkan <code>catalog.json</code></p>
+            </div>
+          </div>
+          <button onclick="closeModalBulkUpload()" class="text-slate-400 hover:text-white text-xl p-1">&times;</button>
+        </div>
+
+        <!-- File / Folder Picker Area -->
+        <div class="flex-shrink-0 space-y-4 mb-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+            <!-- Tombol Pilih Folder -->
+            <div
+              class="border-2 border-dashed border-blue-500/40 hover:border-blue-400 rounded-xl p-4 text-center cursor-pointer relative bg-blue-500/5 transition">
+              <input type="file" id="bulk-folder-input" webkitdirectory directory multiple
+                onchange="handleBulkFilesSelected(this.files)"
+                class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+              <i class="fas fa-folder-open text-2xl text-blue-400 mb-1"></i>
+              <div class="text-xs font-bold text-slate-200">📂 Unggah 1 Folder Penuh</div>
+              <p class="text-[11px] text-slate-400 mt-0.5">Pilih folder yang berisi berkas .xml / .mbz</p>
+            </div>
+
+            <!-- Tombol Pilih Banyak File -->
+            <div
+              class="border-2 border-dashed border-emerald-500/40 hover:border-emerald-400 rounded-xl p-4 text-center cursor-pointer relative bg-emerald-500/5 transition">
+              <input type="file" id="bulk-files-input" accept=".xml,.mbz" multiple
+                onchange="handleBulkFilesSelected(this.files)"
+                class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+              <i class="fas fa-file-code text-2xl text-emerald-400 mb-1"></i>
+              <div class="text-xs font-bold text-slate-200">📑 Pilih Banyak Berkas (.xml / .mbz)</div>
+              <p class="text-[11px] text-slate-400 mt-0.5">Tekan Ctrl / Shift untuk memilih banyak file sekaligus</p>
+            </div>
+
+          </div>
+
+          <!-- Global Settings Bar -->
+          <div
+            class="bg-slate-800/80 border border-slate-700/80 rounded-xl p-3 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-400 uppercase mb-1 text-[10px]">Target Sekolah (Publik /
+                Khusus)</label>
+              <input type="text" id="bulk-global-sekolah" value="ALL" placeholder="ALL"
+                class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-blue-500">
+            </div>
+            <div>
+              <label class="block font-bold text-slate-400 uppercase mb-1 text-[10px]">Penyusun / Author</label>
+              <input type="text" id="bulk-global-author" value="Tim Asesmen Nusantara"
+                class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-blue-500">
             </div>
           </div>
         </div>
 
-        <!-- Progress Box -->
-        <div id="upload-status-box" class="hidden p-3.5 bg-blue-500/10 border border-blue-500/20 rounded-xl text-xs text-blue-400 flex items-center space-x-2.5">
-          <div class="w-4 h-4 border-2 border-blue-400 border-t-transparent rounded-full animate-spin"></div>
-          <span id="upload-status-text" class="font-medium">Memproses...</span>
+        <!-- Table Header & Counter -->
+        <div class="flex items-center justify-between pb-2 text-xs flex-shrink-0">
+          <div class="font-bold text-slate-300">
+            Daftar Berkas Terdeteksi: <span id="bulk-count-badge"
+              class="px-2 py-0.5 bg-blue-500/20 text-blue-400 rounded-full font-extrabold">0 Berkas</span>
+          </div>
+          <div class="text-slate-400 text-[11px]">
+            Anda dapat memeriksa dan mengedit data sebelum diunggah ke cloud.
+          </div>
         </div>
 
-        <div class="pt-4 border-t border-slate-800 flex justify-end space-x-3">
-          <button type="button" onclick="closeModalTambahSoal()" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl text-xs font-semibold transition">Batal</button>
-          <button type="submit" id="btn-submit-upload" class="px-5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold transition flex items-center space-x-1.5 shadow-lg shadow-emerald-600/30">
-            <i class="fas fa-paper-plane"></i>
-            <span>Unggah & Terbitkan Sekarang</span>
+        <!-- Interactive Parsed Table Area (Scrollable) -->
+        <div class="flex-grow overflow-y-auto border border-slate-800 rounded-xl bg-slate-950/50 mb-4 min-h-[180px]">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead
+              class="bg-slate-800/90 sticky top-0 border-b border-slate-700 text-slate-400 font-bold uppercase text-[10px] tracking-wider">
+              <tr>
+                <th class="p-2.5 w-10 text-center">#</th>
+                <th class="p-2.5 w-16 text-center">Format</th>
+                <th class="p-2.5 min-w-[180px]">Judul Paket Ujian</th>
+                <th class="p-2.5 w-24">Jenjang</th>
+                <th class="p-2.5 w-20">Kelas</th>
+                <th class="p-2.5 min-w-[130px]">Mata Pelajaran</th>
+                <th class="p-2.5 w-20 text-center">Soal</th>
+                <th class="p-2.5 w-24 text-center">Status</th>
+                <th class="p-2.5 w-10 text-center"><i class="fas fa-trash-alt"></i></th>
+              </tr>
+            </thead>
+            <tbody id="bulk-table-body" class="divide-y divide-slate-800/60 text-slate-200">
+              <tr>
+                <td colspan="9" class="p-8 text-center text-slate-500">
+                  <i class="fas fa-folder-open text-3xl mb-2 text-slate-600 block"></i>
+                  Belum ada berkas yang dipilih. Silakan klik tombol "Unggah 1 Folder" atau "Pilih Banyak Berkas" di
+                  atas.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Live Progress Bar -->
+        <div id="bulk-progress-container"
+          class="hidden flex-shrink-0 mb-4 p-3.5 bg-blue-500/10 border border-blue-500/20 rounded-xl">
+          <div class="flex justify-between items-center text-xs font-bold text-blue-400 mb-1.5">
+            <span id="bulk-progress-status">Mengunggah berkas...</span>
+            <span id="bulk-progress-pct">0%</span>
+          </div>
+          <div class="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
+            <div id="bulk-progress-bar"
+              class="bg-gradient-to-r from-blue-500 to-indigo-500 h-2.5 rounded-full transition-all duration-300"
+              style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="flex items-center justify-between pt-3 border-t border-slate-800 flex-shrink-0">
+          <button type="button" onclick="closeModalBulkUpload()" id="btn-cancel-bulk"
+            class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl text-xs font-semibold transition">
+            Batal
+          </button>
+          <button type="button" id="btn-start-bulk" onclick="executeBulkUpload()" disabled
+            class="px-5 py-2.5 bg-blue-600 hover:bg-blue-500 disabled:opacity-50 disabled:cursor-not-allowed text-white rounded-xl text-xs font-bold transition flex items-center space-x-2 shadow-lg shadow-blue-600/30">
+            <i class="fas fa-cloud-upload-alt text-sm"></i>
+            <span id="btn-start-bulk-text">Unggah & Buat JSON Otomatis (0 Berkas)</span>
           </button>
         </div>
 
-      </form>
+      </div>
     </div>
-  </div>
 
-  <!-- Footer -->
-  <footer class="border-t border-slate-800 bg-slate-900/50 py-6 text-center text-xs text-slate-500">
-    <div class="max-w-7xl mx-auto px-4">
-      <p>CBT Admin Nusantara &copy; 2026 • Master Cloud Update & Bank Soal Server</p>
-      <p class="mt-1 text-[11px] text-slate-600">Terhubung ke Repositori: <code>ahmadburhani83/cbtadmin-update-server</code></p>
+    <!-- Modal Tambah 1 Paket Soal Manual -->
+    <div id="modalTambahSoal"
+      class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-xl p-6 shadow-2xl relative my-8">
+        <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-5">
+          <div class="flex items-center space-x-2.5">
+            <div
+              class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-bold text-sm">
+              <i class="fas fa-upload"></i>
+            </div>
+            <h3 class="font-bold text-base text-white">Unggah 1 Paket Soal Manual</h3>
+          </div>
+          <button onclick="closeModalTambahSoal()" class="text-slate-400 hover:text-white text-lg">&times;</button>
+        </div>
+
+        <form id="form-tambah-soal" onsubmit="handleUploadSoal(event)" class="space-y-4">
+
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Judul Paket Ujian *</label>
+            <input type="text" id="soal-judul" required
+              placeholder="Contoh: Penilaian Akhir Semester Matematika Kelas 7"
+              class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500">
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Jenjang *</label>
+              <select id="soal-jenjang" required
+                class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+                <option value="SD">SD / MI</option>
+                <option value="SMP" selected>SMP / MTs</option>
+                <option value="SMA">SMA / MA</option>
+                <option value="SMK">SMK</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Tingkat Kelas *</label>
+              <select id="soal-kelas" required
+                class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+                <option value="1">Kelas 1</option>
+                <option value="2">Kelas 2</option>
+                <option value="3">Kelas 3</option>
+                <option value="4">Kelas 4</option>
+                <option value="5">Kelas 5</option>
+                <option value="6">Kelas 6</option>
+                <option value="7" selected>Kelas 7</option>
+                <option value="8">Kelas 8</option>
+                <option value="9">Kelas 9</option>
+                <option value="10">Kelas 10</option>
+                <option value="11">Kelas 11</option>
+                <option value="12">Kelas 12</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Mata Pelajaran *</label>
+              <input type="text" id="soal-mapel" required placeholder="Matematika"
+                class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Jumlah Soal</label>
+              <input type="number" id="soal-jumlah" value="40"
+                class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Alokasi Waktu (Menit)</label>
+              <input type="number" id="soal-waktu" value="90"
+                class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Target Sekolah</label>
+              <input type="text" id="soal-sekolah" value="ALL" placeholder="ALL atau kode sekolah"
+                class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+              <span class="text-[10px] text-slate-500">Ketik <b>ALL</b> agar bisa diunduh semua sekolah.</span>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Penyusun / Author</label>
+              <input type="text" id="soal-author" value="Tim Asesmen Nusantara"
+                class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-emerald-500">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Deskripsi Singkat</label>
+            <textarea id="soal-deskripsi" rows="2"
+              placeholder="Catatan mengenai materi atau kompetensi dasar kuis ini..."
+              class="w-full bg-slate-800 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500"></textarea>
+          </div>
+
+          <!-- File Upload Box -->
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Pilih Berkas Soal (.xml / .mbz)
+              *</label>
+            <div
+              class="border-2 border-dashed border-slate-700 hover:border-emerald-500 rounded-xl p-4 text-center cursor-pointer relative bg-slate-800/40 transition">
+              <input type="file" id="soal-file" accept=".xml,.mbz" required onchange="handleFileSelected(this)"
+                class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+              <div id="file-placeholder" class="space-y-1">
+                <i class="fas fa-file-import text-2xl text-slate-400"></i>
+                <div class="text-xs font-semibold text-slate-300">Klik untuk memilih berkas atau Drag & Drop ke sini
+                </div>
+                <p class="text-[11px] text-slate-500">Mendukung berkas Moodle XML (<b>.xml</b>) dan Paket Cadangan
+                  (<b>.mbz</b>)</p>
+              </div>
+              <div id="file-selected-info" class="hidden text-xs text-emerald-400 font-bold space-y-1">
+                <i class="fas fa-check-circle text-xl text-emerald-400"></i>
+                <div id="file-selected-name" class="text-white"></div>
+                <div id="file-selected-size" class="text-slate-400 font-normal"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Progress Box -->
+          <div id="upload-status-box"
+            class="hidden p-3.5 bg-blue-500/10 border border-blue-500/20 rounded-xl text-xs text-blue-400 flex items-center space-x-2.5">
+            <div class="w-4 h-4 border-2 border-blue-400 border-t-transparent rounded-full animate-spin"></div>
+            <span id="upload-status-text" class="font-medium">Memproses...</span>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800 flex justify-end space-x-3">
+            <button type="button" onclick="closeModalTambahSoal()"
+              class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl text-xs font-semibold transition">Batal</button>
+            <button type="submit" id="btn-submit-upload"
+              class="px-5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold transition flex items-center space-x-1.5 shadow-lg shadow-emerald-600/30">
+              <i class="fas fa-paper-plane"></i>
+              <span>Unggah & Terbitkan Sekarang</span>
+            </button>
+          </div>
+
+        </form>
+      </div>
     </div>
-  </footer>
 
-  <script>
-    var catalogData = [];
-    var REPO_OWNER = 'ahmadburhani83';
-    var REPO_NAME = 'cbtadmin-update-server';
-    var REPO_BRANCH = 'main';
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 bg-slate-900/50 py-6 text-center text-xs text-slate-500">
+      <div class="max-w-7xl mx-auto px-4">
+        <p>CBT Admin Nusantara &copy; 2026 • Master Cloud Update & Bank Soal Server</p>
+        <p class="mt-1 text-[11px] text-slate-600">Terhubung ke Repositori:
+          <code>ahmadburhani83/cbtadmin-update-server</code></p>
+      </div>
+    </footer>
 
-    var bulkParsedItems = [];
+    <script>
+      var catalogData = [];
+      var REPO_OWNER = 'ahmadburhani83';
+      var REPO_NAME = 'cbtadmin-update-server';
+      var REPO_BRANCH = 'main';
 
-    // CBT Admin Update Server API client (Zero Token on Client)
+      var bulkParsedItems = [];
 
-    function getStoredAuthToken() {
-      return sessionStorage.getItem('cbt_admin_session_token') || localStorage.getItem('cbt_admin_session_token') || '';
-    }
+      // CBT Admin Update Server API client (Zero Token on Client)
 
-    function setStoredAuthToken(token) {
-      if (token) {
-        sessionStorage.setItem('cbt_admin_session_token', token);
-        localStorage.setItem('cbt_admin_session_token', token);
-      } else {
-        sessionStorage.removeItem('cbt_admin_session_token');
-        localStorage.removeItem('cbt_admin_session_token');
-      }
-    }
-
-    async function checkAuthSession() {
-      var token = getStoredAuthToken();
-      if (!token) {
-        showLoginScreen();
-        return false;
+      function getStoredAuthToken() {
+        return sessionStorage.getItem('cbt_admin_session_token') || localStorage.getItem('cbt_admin_session_token') || '';
       }
 
-      try {
-        var res = await fetch('/api/verify', {
-          headers: { 'Authorization': 'Bearer ' + token }
-        });
-        if (res.ok) {
-          showDashboard();
-          return true;
+      function setStoredAuthToken(token) {
+        if (token) {
+          sessionStorage.setItem('cbt_admin_session_token', token);
+          localStorage.setItem('cbt_admin_session_token', token);
         } else {
+          sessionStorage.removeItem('cbt_admin_session_token');
+          localStorage.removeItem('cbt_admin_session_token');
+        }
+      }
+
+      async function checkAuthSession() {
+        var token = getStoredAuthToken();
+        if (!token) {
           showLoginScreen();
           return false;
         }
-      } catch (err) {
-        showLoginScreen();
-        return false;
-      }
-    }
 
-    function showLoginScreen() {
-      document.getElementById('login-screen').classList.remove('hidden');
-      document.getElementById('app-content').classList.add('hidden');
-    }
-
-    function showDashboard() {
-      document.getElementById('login-screen').classList.add('hidden');
-      document.getElementById('app-content').classList.remove('hidden');
-      loadCatalog();
-    }
-
-    function togglePasswordVisibility() {
-      var inp = document.getElementById('login-password-input');
-      var icon = document.getElementById('toggle-pwd-icon');
-      if (inp.type === 'password') {
-        inp.type = 'text';
-        icon.className = 'fas fa-eye-slash';
-      } else {
-        inp.type = 'password';
-        icon.className = 'fas fa-eye';
-      }
-    }
-
-    async function handleLoginSubmit(e) {
-      e.preventDefault();
-      var pwdInput = document.getElementById('login-password-input');
-      var errBox = document.getElementById('login-error');
-      var errText = document.getElementById('login-error-text');
-      var btn = document.getElementById('btn-login-submit');
-      var btnText = document.getElementById('btn-login-text');
-
-      var password = pwdInput.value.trim();
-      if (!password) return;
-
-      errBox.classList.add('hidden');
-      btn.disabled = true;
-      btnText.innerText = 'Memverifikasi...';
-
-      try {
-        var res = await fetch('/api/login', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
-          body: JSON.stringify({ password: password })
-        });
-        var data = await res.json();
-
-        if (!res.ok) {
-          throw new Error(data.error || 'Password akses salah!');
-        }
-
-        setStoredAuthToken(data.token);
-        pwdInput.value = '';
-        showDashboard();
-      } catch (err) {
-        errBox.classList.remove('hidden');
-        errText.innerText = err.message;
-        pwdInput.focus();
-      } finally {
-        btn.disabled = false;
-        btnText.innerText = 'Masuk ke Dashboard';
-      }
-    }
-
-    function handleLogout() {
-      if (confirm('Apakah Anda yakin ingin keluar dari dashboard admin?')) {
-        setStoredAuthToken(null);
-        showLoginScreen();
-      }
-    }
-
-
-    function openModalTambahSoal() {
-      document.getElementById('modalTambahSoal').classList.remove('hidden');
-    }
-
-    function closeModalTambahSoal() {
-      document.getElementById('modalTambahSoal').classList.add('hidden');
-      document.getElementById('upload-status-box').classList.add('hidden');
-    }
-
-    function openModalBulkUpload() {
-      document.getElementById('modalBulkUpload').classList.remove('hidden');
-    }
-
-    function closeModalBulkUpload() {
-      document.getElementById('modalBulkUpload').classList.add('hidden');
-      document.getElementById('bulk-progress-container').classList.add('hidden');
-    }
-
-    function handleFileSelected(input) {
-      if (input.files && input.files[0]) {
-        var file = input.files[0];
-        document.getElementById('file-placeholder').classList.add('hidden');
-        var info = document.getElementById('file-selected-info');
-        info.classList.remove('hidden');
-        document.getElementById('file-selected-name').innerText = file.name;
-        var sizeMb = (file.size / (1024 * 1024)).toFixed(2);
-        var formatDesc = file.name.toLowerCase().endsWith('.xml') ? '📜 Moodle Question XML' : '📦 Paket Cadangan Moodle (.mbz)';
-        document.getElementById('file-selected-size').innerText = sizeMb + ' MB • ' + formatDesc;
-
-        // Auto-fill mapel or title if empty
-        var titleInp = document.getElementById('soal-judul');
-        if (!titleInp.value) {
-          titleInp.value = file.name.replace(/\.[^/.]+$/, '').replace(/_/g, ' ');
-        }
-      }
-    }
-
-    // ==============================================================
-    // INTELLIGENT FILENAME PARSER ENGINE
-    // ==============================================================
-    function parseFilenameInfo(filename) {
-      var nameNoExt = filename.replace(/\.(xml|mbz)$/i, '');
-      var isXml = filename.toLowerCase().endsWith('.xml');
-      var tokens = nameNoExt.split(/[_\-\s]+/);
-
-      // 1. Deteksi Jenjang
-      var jenjang = null;
-      for (var i = 0; i < tokens.length; i++) {
-        var tu = tokens[i].toUpperCase();
-        if (tu === 'SD' || tu === 'MI') { jenjang = 'SD'; break; }
-        if (tu === 'SMP' || tu === 'MTS') { jenjang = 'SMP'; break; }
-        if (tu === 'SMA' || tu === 'MA') { jenjang = 'SMA'; break; }
-        if (tu === 'SMK') { jenjang = 'SMK'; break; }
-      }
-
-      // 2. Deteksi Tingkat Kelas
-      var kelas = null;
-      var matchKls = nameNoExt.match(/(?:kelas|kls)[_\-\s]?([0-9]{1,2})/i);
-      if (matchKls) {
-        kelas = parseInt(matchKls[1]);
-      } else {
-        for (var j = 0; j < tokens.length; j++) {
-          if (/^(?:[1-9]|1[0-2])$/.test(tokens[j])) {
-            kelas = parseInt(tokens[j]);
-            break;
-          }
-        }
-      }
-      if (!kelas || kelas < 1 || kelas > 12) kelas = 7;
-
-      if (!jenjang) {
-        if (kelas <= 6) jenjang = 'SD';
-        else if (kelas <= 9) jenjang = 'SMP';
-        else jenjang = 'SMA';
-      }
-
-      // 3. Deteksi Mata Pelajaran
-      var lowerName = nameNoExt.toLowerCase();
-      var mapel = 'Mata Pelajaran';
-
-      if (/\binformatika\b/i.test(lowerName) || /\btik\b/i.test(lowerName) || /\bkomputer\b/i.test(lowerName)) {
-        mapel = 'Informatika';
-      } else if (/\bmatematika\b/i.test(lowerName) || /\bmat\b/i.test(lowerName) || /\bmtk\b/i.test(lowerName)) {
-        mapel = 'Matematika';
-      } else if (/\bipa\b/i.test(lowerName) || /\bsains\b/i.test(lowerName)) {
-        mapel = 'IPA';
-      } else if (/\bips\b/i.test(lowerName) || /\bsosial\b/i.test(lowerName)) {
-        mapel = 'IPS';
-      } else if (/\bindonesia\b/i.test(lowerName) || /\bbindo\b/i.test(lowerName)) {
-        mapel = 'Bahasa Indonesia';
-      } else if (/\binggris\b/i.test(lowerName) || /\bbing\b/i.test(lowerName)) {
-        mapel = 'Bahasa Inggris';
-      } else if (/\bpjok\b/i.test(lowerName) || /\bpenjas\b/i.test(lowerName) || /\bolahraga\b/i.test(lowerName)) {
-        mapel = 'PJOK';
-      } else if (/\bppkn\b/i.test(lowerName) || /\bpkn\b/i.test(lowerName) || /\bpancasila\b/i.test(lowerName)) {
-        mapel = 'PPKn';
-      } else if (/\bpai\b/i.test(lowerName) || /\bagama\b/i.test(lowerName)) {
-        mapel = 'Pendidikan Agama';
-      } else if (/\bseni\b/i.test(lowerName) || /\bbudaya\b/i.test(lowerName)) {
-        mapel = 'Seni Budaya';
-      } else if (/\bfisika\b/i.test(lowerName)) {
-        mapel = 'Fisika';
-      } else if (/\bkimia\b/i.test(lowerName)) {
-        mapel = 'Kimia';
-      } else if (/\bbiologi\b/i.test(lowerName)) {
-        mapel = 'Biologi';
-      } else if (/\bekonomi\b/i.test(lowerName)) {
-        mapel = 'Ekonomi';
-      } else if (/\bgeografi\b/i.test(lowerName)) {
-        mapel = 'Geografi';
-      } else if (/\bsosiologi\b/i.test(lowerName)) {
-        mapel = 'Sosiologi';
-      } else if (/\bsejarah\b/i.test(lowerName)) {
-        mapel = 'Sejarah';
-      } else {
-        var stopwords = {'SD':1,'MI':1,'SMP':1,'MTS':1,'SMA':1,'MA':1,'SMK':1,'KELAS':1,'KLS':1,'PAS':1,'PAT':1,'PTS':1,'SAS':1,'SAT':1,'US':1,'UJIAN':1,'SEMESTER':1,'FINAL':1,'SOAL':1,'CONTOH':1,'PAKET':1,'2024':1,'2025':1,'2026':1};
-        stopwords[String(kelas)] = 1;
-        var filteredTokens = tokens.filter(function(t) { return !stopwords[t.toUpperCase()]; });
-        if (filteredTokens.length > 0) {
-          mapel = filteredTokens.join(' ').replace(/\b\w/g, function(l){ return l.toUpperCase(); });
-        }
-      }
-
-      var semester = 'Ganjil';
-      if (/\bgenap\b/i.test(lowerName) || /\bpat\b/i.test(lowerName) || /\bsat\b/i.test(lowerName)) {
-        semester = 'Genap';
-      }
-
-      var typeSoal = 'Objektif';
-      if (/\bessay\b/i.test(lowerName) || /\besai\b/i.test(lowerName) || /\buraian\b/i.test(lowerName)) {
-        typeSoal = 'Essay';
-      }
-
-      var judul = 'Kelas ' + kelas + ' - ' + mapel + ' - ' + semester + ' - ' + typeSoal;
-
-      return {
-        filename: filename,
-        format: isXml ? 'xml' : 'mbz',
-        jenjang: jenjang,
-        kelas: kelas,
-        mapel: mapel,
-        judul: judul,
-        semester: semester,
-        typeSoal: typeSoal,
-        jumlah_soal: 40,
-        waktu_menit: 90
-      };
-    }
-
-    // ==============================================================
-    // BULK UPLOAD HANDLER (FOLDER / MULTI-FILE)
-    // ==============================================================
-    async function handleBulkFilesSelected(fileList) {
-      if (!fileList || fileList.length === 0) return;
-
-      var validFiles = [];
-      for (var i = 0; i < fileList.length; i++) {
-        var f = fileList[i];
-        var ln = f.name.toLowerCase();
-        if (ln.endsWith('.xml') || ln.endsWith('.mbz')) {
-          validFiles.push(f);
-        }
-      }
-
-      if (validFiles.length === 0) {
-        alert('Tidak ditemukan berkas berekstensi .xml atau .mbz di dalam folder/pilihan Anda.');
-        return;
-      }
-
-      bulkParsedItems = [];
-      var tbody = document.getElementById('bulk-table-body');
-      tbody.innerHTML = '<tr><td colspan="9" class="p-4 text-center text-blue-400 font-semibold"><i class="fas fa-spinner fa-spin mr-2"></i>Menganalisis ' + validFiles.length + ' berkas...</td></tr>';
-
-      for (var idx = 0; idx < validFiles.length; idx++) {
-        var fileObj = validFiles[idx];
-        var parsed = parseFilenameInfo(fileObj.name);
-        parsed.fileRef = fileObj;
-        parsed.idx = idx;
-
-        if (parsed.format === 'xml') {
-          try {
-            var textSlice = await readFileSlice(fileObj, 50000);
-            var qMatches = textSlice.match(/<question\b[^>]*\btype="(?!(category))/gi);
-            if (qMatches && qMatches.length > 0) {
-              parsed.jumlah_soal = qMatches.length;
-            }
-          } catch(e) {}
-        }
-
-        bulkParsedItems.push(parsed);
-      }
-
-      renderBulkTable();
-    }
-
-    function readFileSlice(file, bytes) {
-      return new Promise(function(resolve, reject) {
-        var reader = new FileReader();
-        var blob = file.slice(0, bytes || 50000);
-        reader.onload = function() { resolve(reader.result); };
-        reader.onerror = reject;
-        reader.readAsText(blob);
-      });
-    }
-
-    function renderBulkTable() {
-      var tbody = document.getElementById('bulk-table-body');
-      var badge = document.getElementById('bulk-count-badge');
-      var btnStart = document.getElementById('btn-start-bulk');
-      var btnText = document.getElementById('btn-start-bulk-text');
-
-      badge.innerText = bulkParsedItems.length + ' Berkas';
-      btnText.innerText = 'Unggah & Buat JSON Otomatis (' + bulkParsedItems.length + ' Berkas)';
-      btnStart.disabled = (bulkParsedItems.length === 0);
-
-      if (bulkParsedItems.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="9" class="p-8 text-center text-slate-500">Semua berkas telah dihapus. Silakan pilih kembali berkas/folder.</td></tr>';
-        return;
-      }
-
-      tbody.innerHTML = '';
-      bulkParsedItems.forEach(function(item, i) {
-        var tr = document.createElement('tr');
-        tr.id = 'bulk-row-' + i;
-        tr.className = 'hover:bg-slate-900/60 transition';
-
-        var formatBadge = item.format === 'xml'
-          ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">XML</span>'
-          : '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20">MBZ</span>';
-
-        var html = '<td class="p-2 text-center text-slate-500 text-[11px] font-bold">' + (i + 1) + '</td>';
-        html += '<td class="p-2 text-center">' + formatBadge + '</td>';
-        
-        // Judul Input
-        html += '<td class="p-2">';
-        html += '<input type="text" value="' + escapeHtml(item.judul) + '" onchange="updateBulkItem(' + i + ', \'judul\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-100 text-xs focus:outline-none focus:border-blue-500">';
-        html += '<div class="text-[10px] text-slate-500 truncate max-w-[200px]" title="' + escapeHtml(item.filename) + '">' + escapeHtml(item.filename) + '</div>';
-        html += '</td>';
-
-        // Jenjang Select
-        html += '<td class="p-2">';
-        html += '<select onchange="updateBulkItem(' + i + ', \'jenjang\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs focus:outline-none">';
-        ['SD', 'SMP', 'SMA', 'SMK'].forEach(function(j) {
-          html += '<option value="' + j + '" ' + (item.jenjang === j ? 'selected' : '') + '>' + j + '</option>';
-        });
-        html += '</select></td>';
-
-        // Kelas Select
-        html += '<td class="p-2">';
-        html += '<select onchange="updateBulkItem(' + i + ', \'kelas\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs focus:outline-none">';
-        for (var k = 1; k <= 12; k++) {
-          html += '<option value="' + k + '" ' + (parseInt(item.kelas) === k ? 'selected' : '') + '>' + k + '</option>';
-        }
-        html += '</select></td>';
-
-        // Mapel Input
-        html += '<td class="p-2">';
-        html += '<input type="text" value="' + escapeHtml(item.mapel) + '" onchange="updateBulkItem(' + i + ', \'mapel\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-100 text-xs focus:outline-none focus:border-blue-500">';
-        html += '</td>';
-
-        // Jumlah Soal
-        html += '<td class="p-2 text-center">';
-        html += '<input type="number" value="' + item.jumlah_soal + '" onchange="updateBulkItem(' + i + ', \'jumlah_soal\', this.value)" class="w-14 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs text-center focus:outline-none">';
-        html += '</td>';
-
-        // Status
-        html += '<td class="p-2 text-center" id="bulk-status-' + i + '">';
-        html += '<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-400">Siap</span>';
-        html += '</td>';
-
-        // Delete Row
-        html += '<td class="p-2 text-center">';
-        html += '<button onclick="removeBulkItem(' + i + ')" class="text-slate-500 hover:text-red-400 p-1"><i class="fas fa-times"></i></button>';
-        html += '</td>';
-
-        tr.innerHTML = html;
-        tbody.appendChild(tr);
-      });
-    }
-
-    function updateBulkItem(idx, field, val) {
-      if (bulkParsedItems[idx]) {
-        bulkParsedItems[idx][field] = val;
-      }
-    }
-
-    function removeBulkItem(idx) {
-      bulkParsedItems.splice(idx, 1);
-      renderBulkTable();
-    }
-
-    function escapeHtml(str) {
-      return (str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    }
-
-    // ==============================================================
-    // EXECUTE BULK UPLOAD + AUTOMATED CATALOG.JSON GENERATOR
-    // ==============================================================
-    async function executeBulkUpload() {
-      if (!bulkParsedItems || bulkParsedItems.length === 0) {
-        alert('Tidak ada berkas yang dipilih!');
-        return;
-      }
-
-      var globalSekolah = document.getElementById('bulk-global-sekolah').value.trim() || 'ALL';
-      var globalAuthor = document.getElementById('bulk-global-author').value.trim() || 'Tim Asesmen Nusantara';
-
-      var progressBox = document.getElementById('bulk-progress-container');
-      var progressBar = document.getElementById('bulk-progress-bar');
-      var progressStatus = document.getElementById('bulk-progress-status');
-      var progressPct = document.getElementById('bulk-progress-pct');
-      var btnStart = document.getElementById('btn-start-bulk');
-      var btnCancel = document.getElementById('btn-cancel-bulk');
-
-      progressBox.classList.remove('hidden');
-      btnStart.disabled = true;
-      btnCancel.disabled = true;
-
-      var total = bulkParsedItems.length;
-      var successCount = 0;
-      var failedCount = 0;
-      var errors = [];
-
-      try {
-        for (var i = 0; i < total; i++) {
-          var item = bulkParsedItems[i];
-          var fileObj = item.fileRef;
-          var statusCell = document.getElementById('bulk-status-' + i);
-
-          if (statusCell) {
-            statusCell.innerHTML = '<span class="text-blue-400 font-bold text-[10px]"><i class="fas fa-spinner fa-spin mr-1"></i>Mengunggah...</span>';
-          }
-
-          var pct = Math.round((i / total) * 100);
-          progressBar.style.width = pct + '%';
-          progressPct.innerText = pct + '%';
-          progressStatus.innerText = 'Mengunggah (' + (i + 1) + '/' + total + '): ' + item.filename;
-
-          // Batas ukuran serverless Vercel: 4.5 MB body (file biner maksimal ~3.2 MB karena Base64 expand 33%)
-          if (fileObj.size > 3.2 * 1024 * 1024) {
-            var errMsg = 'Ukuran berkas (' + (fileObj.size / (1024 * 1024)).toFixed(1) + ' MB) melebihi batas 3.2 MB per berkas Vercel Serverless';
-            if (statusCell) {
-              statusCell.innerHTML = '<span class="text-rose-400 font-bold text-[10px]" title="' + errMsg + '">❌ Terlalu besar</span>';
-            }
-            errors.push(item.filename + ': ' + errMsg);
-            failedCount++;
-            continue;
-          }
-
-          try {
-            var base64 = await readFileAsBase64(fileObj);
-
-            var payload = {
-              filename: item.filename,
-              content: base64,
-              judul: item.judul,
-              jenjang: item.jenjang,
-              kelas: item.kelas,
-              mapel: item.mapel,
-              format: item.format,
-              semester: item.semester,
-              typeSoal: item.typeSoal,
-              tipe: item.typeSoal || (item.format === 'xml' ? 'Objektif' : 'Pilihan Ganda'),
-              jumlah_soal: parseInt(item.jumlah_soal) || 40,
-              waktu_menit: parseInt(item.waktu_menit) || 90,
-              sekolah: globalSekolah,
-              author: globalAuthor,
-              ukuran_mb: parseFloat((fileObj.size / (1024 * 1024)).toFixed(2)) || 0.05
-            };
-
-            var res = await fetch('/api/upload', {
-              method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                'Authorization': 'Bearer ' + getStoredAuthToken()
-              },
-              body: JSON.stringify(payload)
-            });
-
-            var text = await res.text();
-            var data;
-            try {
-              data = JSON.parse(text);
-            } catch (e) {
-              if (res.status === 413) {
-                throw new Error('Ukuran berkas melebihi kuota request serverless Vercel (4.5 MB)');
-              }
-              throw new Error('Respon server tidak valid (' + res.status + '): ' + text.substring(0, 100));
-            }
-
-            if (!res.ok) {
-              throw new Error(data.error || data.message || 'Gagal mengunggah berkas');
-            }
-
-            if (statusCell) {
-              statusCell.innerHTML = '<span class="text-emerald-400 font-bold text-[10px]">✅ Berhasil</span>';
-            }
-            successCount++;
-          } catch (fileErr) {
-            if (statusCell) {
-              statusCell.innerHTML = '<span class="text-rose-400 font-bold text-[10px]" title="' + fileErr.message + '">❌ Gagal</span>';
-            }
-            errors.push(item.filename + ': ' + fileErr.message);
-            failedCount++;
-          }
-        }
-
-        progressBar.style.width = '100%';
-        progressPct.innerText = '100%';
-        progressStatus.innerText = 'Selesai: ' + successCount + ' berhasil, ' + failedCount + ' gagal.';
-
-        var reportMsg = '🎉 Proses Selesai!\n' + successCount + ' berkas berhasil diunggah ke cloud.';
-        if (failedCount > 0) {
-          reportMsg += '\n\n⚠️ ' + failedCount + ' berkas gagal:\n- ' + errors.join('\n- ');
-        }
-        alert(reportMsg);
-
-        if (successCount > 0) {
-          closeModalBulkUpload();
-          loadCatalog();
-        }
-      } catch (err) {
-        alert('❌ Terjadi kesalahan saat upload bulk:\n' + err.message);
-      } finally {
-        btnStart.disabled = false;
-        btnCancel.disabled = false;
-      }
-    }
-
-    // ==============================================================
-    // SINGLE UPLOAD LOGIC
-    // ==============================================================
-    async function handleUploadSoal(e) {
-      e.preventDefault();
-
-      var fileInp = document.getElementById('soal-file');
-      if (!fileInp.files || !fileInp.files[0]) {
-        alert('Silakan pilih berkas .xml atau .mbz!');
-        return;
-      }
-      var file = fileInp.files[0];
-
-      // Batas ukuran per berkas untuk Vercel Serverless
-      if (file.size > 3.2 * 1024 * 1024) {
-        alert('❌ Ukuran berkas (' + (file.size / (1024 * 1024)).toFixed(1) + ' MB) melebihi batas maksimal serverless Vercel (~3.2 MB per berkas).\nSilakan perkecil atau kompres berkas soal.');
-        return;
-      }
-
-      var judul = document.getElementById('soal-judul').value.trim();
-      var jenjang = document.getElementById('soal-jenjang').value;
-      var kelas = document.getElementById('soal-kelas').value;
-      var mapel = document.getElementById('soal-mapel').value.trim();
-      var jumlah = parseInt(document.getElementById('soal-jumlah').value) || 40;
-      var waktu = parseInt(document.getElementById('soal-waktu').value) || 90;
-      var sekolah = document.getElementById('soal-sekolah').value.trim() || 'ALL';
-      var author = document.getElementById('soal-author').value.trim() || 'Tim Asesmen Nusantara';
-      var deskripsi = document.getElementById('soal-deskripsi').value.trim();
-
-      var statusBox = document.getElementById('upload-status-box');
-      var statusText = document.getElementById('upload-status-text');
-      var btnSubmit = document.getElementById('btn-submit-upload');
-
-      statusBox.classList.remove('hidden');
-      btnSubmit.disabled = true;
-
-      try {
-        statusText.innerText = '1/2 Membaca berkas...';
-        var base64 = await readFileAsBase64(file);
-
-        statusText.innerText = '2/2 Mengunggah ke server cloud...';
-        var res = await fetch('/api/upload', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
-          body: JSON.stringify({
-            filename: file.name,
-            content: base64,
-            judul: judul,
-            jenjang: jenjang,
-            kelas: kelas,
-            mapel: mapel,
-            jumlah_soal: jumlah,
-            waktu_menit: waktu,
-            sekolah: sekolah,
-            author: author,
-            deskripsi: deskripsi,
-            ukuran_mb: parseFloat((file.size / (1024 * 1024)).toFixed(2)) || 0.05
-          })
-        });
-
-        var text = await res.text();
-        var result;
         try {
-          result = JSON.parse(text);
-        } catch (e) {
-          if (res.status === 413) {
-            throw new Error('Ukuran berkas melebihi batas serverless Vercel (4.5 MB)');
-          }
-          throw new Error('Respon server tidak valid (' + res.status + '): ' + text.substring(0, 100));
-        }
-
-        if (!res.ok) {
-          throw new Error(result.error || result.message || 'Gagal mengunggah ke server');
-        }
-
-        alert('✅ Paket soal berhasil diunggah ke cloud!');
-        closeModalTambahSoal();
-        loadCatalog();
-      } catch (err) {
-        alert('❌ Terjadi kesalahan:\n' + err.message);
-      } finally {
-        btnSubmit.disabled = false;
-        statusBox.classList.add('hidden');
-      }
-    }
-
-    function generateCompactCode(item) {
-      // 1. KELAS
-      var kls = item.kelas ? item.kelas : (item.jenjang || 'UMUM');
-      kls = String(kls).replace(/[^0-9A-Za-z]/g, '').toUpperCase();
-
-      // 2. MAPEL
-      var mapel = (item.mapel || 'MAPEL').toUpperCase().replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').replace(/^_|_$/g, '');
-
-      // 3. SEMESTER
-      var textAll = ((item.judul || '') + ' ' + (item.deskripsi || '') + ' ' + (item.file_path || '')).toUpperCase();
-      var semester = 'GANJIL';
-      if (textAll.indexOf('GENAP') !== -1 || textAll.indexOf('PAT') !== -1 || textAll.indexOf('SAT') !== -1) {
-        semester = 'GENAP';
-      } else if (textAll.indexOf('GANJIL') !== -1 || textAll.indexOf('PAS') !== -1 || textAll.indexOf('PTS') !== -1 || textAll.indexOf('SAS') !== -1) {
-        semester = 'GANJIL';
-      }
-
-      // 4. TYPE SOAL
-      var type = 'OBJEKTIF';
-      if (textAll.indexOf('ESSAY') !== -1 || textAll.indexOf('ESAI') !== -1 || textAll.indexOf('URAIAN') !== -1) {
-        type = 'ESSAY';
-      } else if (textAll.indexOf('OBJEKTIF') !== -1 || textAll.indexOf('PG') !== -1 || textAll.indexOf('PILIHAN GANDA') !== -1 || textAll.indexOf('PILIHAN_GANDA') !== -1) {
-        type = 'OBJEKTIF';
-      } else if (textAll.indexOf('KOMPLEKS') !== -1) {
-        type = 'KOMPLEKS';
-      } else if (item.tipe) {
-        var rawTipe = item.tipe.toUpperCase();
-        if (rawTipe.indexOf('ESAI') !== -1 || rawTipe.indexOf('ESSAY') !== -1) {
-          type = 'ESSAY';
-        } else if (rawTipe.indexOf('PILIHAN GANDA') !== -1 || rawTipe.indexOf('PG') !== -1) {
-          type = 'OBJEKTIF';
-        } else {
-          type = rawTipe.replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').substring(0, 12);
-        }
-      }
-
-      return kls + '_' + mapel + '_' + semester + '_' + type;
-    }
-
-    function toggleSelectAll(masterCheckbox) {
-      var checkboxes = document.querySelectorAll('.catalog-check');
-      checkboxes.forEach(function(cb) {
-        cb.checked = masterCheckbox.checked;
-      });
-      updateSelectedCount();
-    }
-
-    function updateSelectedCount() {
-      var checkboxes = document.querySelectorAll('.catalog-check:checked');
-      var totalCheckboxes = document.querySelectorAll('.catalog-check');
-      var masterCheckbox = document.getElementById('check-all');
-      var bar = document.getElementById('bulk-delete-bar');
-      var label = document.getElementById('selected-count-label');
-
-      if (masterCheckbox && totalCheckboxes.length > 0) {
-        masterCheckbox.checked = (checkboxes.length === totalCheckboxes.length);
-      }
-
-      if (checkboxes.length > 0) {
-        bar.classList.remove('hidden');
-        label.innerText = checkboxes.length + ' paket soal dipilih';
-      } else {
-        bar.classList.add('hidden');
-      }
-    }
-
-    function clearAllSelections() {
-      var checkboxes = document.querySelectorAll('.catalog-check');
-      checkboxes.forEach(function(cb) { cb.checked = false; });
-      var master = document.getElementById('check-all');
-      if (master) master.checked = false;
-      var bar = document.getElementById('bulk-delete-bar');
-      if (bar) bar.classList.add('hidden');
-    }
-
-    async function deleteSelectedItems() {
-      var checkboxes = document.querySelectorAll('.catalog-check:checked');
-      var idsToDelete = [];
-      checkboxes.forEach(function(cb) {
-        idsToDelete.push(cb.value);
-      });
-
-      if (idsToDelete.length === 0) {
-        alert('Pilih setidaknya 1 paket soal yang ingin dihapus dengan mencentang kotak.');
-        return;
-      }
-
-      if (!confirm('Apakah Anda yakin ingin menghapus ' + idsToDelete.length + ' paket soal yang dipilih dari katalog cloud?')) {
-        return;
-      }
-
-      var btn = document.getElementById('btn-delete-selected');
-      var originalHtml = btn.innerHTML;
-      btn.disabled = true;
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1.5"></i> Menghapus...';
-
-      try {
-        var res = await fetch('/api/delete', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
-          body: JSON.stringify({ ids: idsToDelete })
-        });
-
-        var result = await res.json();
-        if (!res.ok) {
-          throw new Error(result.error || result.message || 'Gagal menghapus');
-        }
-
-        alert('✅ ' + (result.message || 'Berhasil menghapus paket soal yang dipilih!'));
-        clearAllSelections();
-        loadCatalog();
-      } catch (e) {
-        alert('❌ Gagal menghapus: ' + e.message);
-      } finally {
-        btn.disabled = false;
-        btn.innerHTML = originalHtml;
-      }
-    }
-
-    async function deleteCatalogItem(itemId) {
-      if (!confirm('Apakah Anda yakin ingin menghapus paket soal [' + itemId + '] dari katalog cloud?')) {
-        return;
-      }
-
-      try {
-        var res = await fetch('/api/delete', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
-          body: JSON.stringify({ ids: [itemId] })
-        });
-
-        var result = await res.json();
-        if (!res.ok) {
-          throw new Error(result.error || result.message || 'Gagal menghapus');
-        }
-
-        alert('✅ Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
-        clearAllSelections();
-        loadCatalog();
-      } catch (e) {
-        alert('❌ Gagal menghapus: ' + e.message);
-      }
-    }
-
-    function readFileAsBase64(file) {
-      return new Promise(function(resolve, reject) {
-        var reader = new FileReader();
-        reader.onload = function() {
-          var base64 = reader.result.split(',')[1];
-          resolve(base64);
-        };
-        reader.onerror = reject;
-        reader.readAsDataURL(file);
-      });
-    }
-
-    // Load Version Info
-    fetch('updates/version.json')
-      .then(function(res) { return res.json(); })
-      .then(function(data) {
-        document.getElementById('stat-version').innerText = 'v' + data.version;
-        document.getElementById('stat-build').innerText = 'Build: ' + data.build;
-        document.getElementById('stat-date').innerText = data.release_date || '-';
-        document.getElementById('release-title').innerText = data.name || 'Pembaruan Sistem';
-
-        var list = document.getElementById('changelog-list');
-        list.innerHTML = '';
-        if (data.changelog && data.changelog.length > 0) {
-          data.changelog.forEach(function(item) {
-            var li = document.createElement('li');
-            li.className = 'flex items-start space-x-2';
-            li.innerHTML = '<span class="text-blue-400 mr-1.5 font-bold">&#8226;</span><span>' + item + '</span>';
-            list.appendChild(li);
+          var res = await fetch('/api/verify', {
+            headers: { 'Authorization': 'Bearer ' + token }
           });
+          if (res.ok) {
+            showDashboard();
+            return true;
+          } else {
+            showLoginScreen();
+            return false;
+          }
+        } catch (err) {
+          showLoginScreen();
+          return false;
         }
-      })
-      .catch(function(err) {
-        document.getElementById('stat-version').innerText = 'v2.24.0';
-      });
-
-    // Load Catalog Info
-    function loadCatalog() {
-      fetch('bank_soal/catalog.json?t=' + Date.now())
-        .then(function(res) { return res.json(); })
-        .then(function(data) {
-          catalogData = data || [];
-          document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
-          renderItems();
-        })
-        .catch(function(err) {
-          document.getElementById('catalog-table-body').innerHTML = 
-            '<tr><td colspan="6" class="p-6 text-red-400 text-center text-xs">Gagal memuat katalog soal.</td></tr>';
-        });
-    }
-
-    function getItemFormat(item) {
-      if (item.format) return item.format.toLowerCase();
-      var p = (item.file_path || item.file_url || '').toLowerCase();
-      return p.endsWith('.xml') ? 'xml' : 'mbz';
-    }
-
-    function renderItems() {
-      var tbody = document.getElementById('catalog-table-body');
-      var emptyState = document.getElementById('catalog-empty-state');
-      var formatFilter = document.getElementById('filter-format').value.toLowerCase();
-      var jenjangFilter = document.getElementById('filter-jenjang').value.toUpperCase();
-      var searchFilter = document.getElementById('filter-search').value.toLowerCase();
-
-      var filtered = catalogData.filter(function(item) {
-        var itFormat = getItemFormat(item);
-        if (formatFilter && itFormat !== formatFilter) return false;
-        if (jenjangFilter && item.jenjang && item.jenjang.toUpperCase() !== jenjangFilter) return false;
-        if (searchFilter) {
-          var compactCode = generateCompactCode(item).toLowerCase();
-          var text = ((item.judul || '') + ' ' + (item.deskripsi || '') + ' ' + (item.mapel || '') + ' ' + compactCode).toLowerCase();
-          if (text.indexOf(searchFilter) === -1) return false;
-        }
-        return true;
-      });
-
-      // Clear selections when list changes
-      clearAllSelections();
-
-      if (filtered.length === 0) {
-        tbody.innerHTML = '';
-        emptyState.classList.remove('hidden');
-        return;
       }
 
-      emptyState.classList.add('hidden');
-      tbody.innerHTML = '';
+      function showLoginScreen() {
+        document.getElementById('login-screen').classList.remove('hidden');
+        document.getElementById('app-content').classList.add('hidden');
+      }
 
-      filtered.forEach(function(item) {
-        var format = getItemFormat(item);
-        var isXml = (format === 'xml');
-        var compactCode = generateCompactCode(item);
+      function showDashboard() {
+        document.getElementById('login-screen').classList.add('hidden');
+        document.getElementById('app-content').classList.remove('hidden');
+        loadCatalog();
+      }
 
-        var formatBadge = isXml 
-          ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 whitespace-nowrap">📜 XML</span>'
-          : '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20 whitespace-nowrap">📦 MBZ</span>';
+      function togglePasswordVisibility() {
+        var inp = document.getElementById('login-password-input');
+        var icon = document.getElementById('toggle-pwd-icon');
+        if (inp.type === 'password') {
+          inp.type = 'text';
+          icon.className = 'fas fa-eye-slash';
+        } else {
+          inp.type = 'password';
+          icon.className = 'fas fa-eye';
+        }
+      }
 
-        var jenjangBadge = '<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-300 border border-slate-700/60 whitespace-nowrap">' + (item.jenjang || 'UMUM') + ' • Kls ' + (item.kelas || '-') + '</span>';
+      async function handleLoginSubmit(e) {
+        e.preventDefault();
+        var pwdInput = document.getElementById('login-password-input');
+        var errBox = document.getElementById('login-error');
+        var errText = document.getElementById('login-error-text');
+        var btn = document.getElementById('btn-login-submit');
+        var btnText = document.getElementById('btn-login-text');
 
-        var tr = document.createElement('tr');
-        tr.className = 'hover:bg-slate-800/40 transition group';
+        var password = pwdInput.value.trim();
+        if (!password) return;
 
-        var html = '<td class="py-2.5 px-3 text-center">';
-        html += '<input type="checkbox" class="catalog-check w-4 h-4 rounded border-slate-700 bg-slate-950 text-blue-600 focus:ring-0 cursor-pointer" value="' + escapeHtml(item.id) + '" onchange="updateSelectedCount()">';
-        html += '</td>';
+        errBox.classList.add('hidden');
+        btn.disabled = true;
+        btnText.innerText = 'Memverifikasi...';
 
-        // Format Kode (KELAS_MAPEL_SEMESTER_TYPE)
-        html += '<td class="py-2.5 px-3 whitespace-nowrap">';
-        html += '<div class="flex items-center space-x-2">';
-        html += '<code class="px-2 py-1 bg-slate-950 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-bold rounded tracking-wide">' + compactCode + '</code>';
-        html += jenjangBadge;
-        html += '</div>';
-        html += '</td>';
+        try {
+          var res = await fetch('/api/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
+            body: JSON.stringify({ password: password })
+          });
+          var data = await res.json();
 
-        // Judul & Path Berkas
-        html += '<td class="py-2.5 px-3">';
-        html += '<div class="font-bold text-white text-xs leading-snug">' + escapeHtml(item.judul) + '</div>';
-        html += '<div class="text-[10px] text-slate-500 font-mono truncate max-w-xs mt-0.5">' + escapeHtml(item.file_path || item.file_url || item.id) + '</div>';
-        html += '</td>';
+          if (!res.ok) {
+            throw new Error(data.error || 'Password akses salah!');
+          }
 
-        // Format
-        html += '<td class="py-2.5 px-3 text-center whitespace-nowrap">' + formatBadge + '</td>';
+          setStoredAuthToken(data.token);
+          pwdInput.value = '';
+          showDashboard();
+        } catch (err) {
+          errBox.classList.remove('hidden');
+          errText.innerText = err.message;
+          pwdInput.focus();
+        } finally {
+          btn.disabled = false;
+          btnText.innerText = 'Masuk ke Dashboard';
+        }
+      }
 
-        // Ukuran File
-        html += '<td class="py-2.5 px-3 text-center whitespace-nowrap text-slate-400 font-mono text-xs">' + (item.ukuran_mb || '0.05') + ' MB</td>';
+      function handleLogout() {
+        if (confirm('Apakah Anda yakin ingin keluar dari dashboard admin?')) {
+          setStoredAuthToken(null);
+          showLoginScreen();
+        }
+      }
 
-        // Aksi (Unduh & Hapus)
-        html += '<td class="py-2.5 px-3 text-center whitespace-nowrap">';
-        html += '<div class="flex items-center justify-center space-x-1.5">';
-        html += '<a href="' + escapeHtml(item.file_path || item.file_url || '#') + '" download class="px-2.5 py-1 bg-blue-600 hover:bg-blue-500 text-white rounded text-xs font-bold inline-flex items-center space-x-1 transition shadow-sm" title="Unduh Berkas">';
-        html += '<i class="fas fa-download text-[10px]"></i><span>Unduh</span>';
-        html += '</a>';
-        html += '<button type="button" onclick="deleteCatalogItem(\'' + escapeHtml(item.id) + '\')" class="p-1.5 text-slate-500 hover:text-red-400 hover:bg-red-500/10 rounded transition cursor-pointer" title="Hapus dari katalog">';
-        html += '<i class="fas fa-trash-alt text-xs"></i>';
-        html += '</button>';
-        html += '</div>';
-        html += '</td>';
 
-        tr.innerHTML = html;
-        tbody.appendChild(tr);
+      function openModalTambahSoal() {
+        document.getElementById('modalTambahSoal').classList.remove('hidden');
+      }
+
+      function closeModalTambahSoal() {
+        document.getElementById('modalTambahSoal').classList.add('hidden');
+        document.getElementById('upload-status-box').classList.add('hidden');
+      }
+
+      function openModalBulkUpload() {
+        document.getElementById('modalBulkUpload').classList.remove('hidden');
+      }
+
+      function closeModalBulkUpload() {
+        document.getElementById('modalBulkUpload').classList.add('hidden');
+        document.getElementById('bulk-progress-container').classList.add('hidden');
+      }
+
+      function handleFileSelected(input) {
+        if (input.files && input.files[0]) {
+          var file = input.files[0];
+          document.getElementById('file-placeholder').classList.add('hidden');
+          var info = document.getElementById('file-selected-info');
+          info.classList.remove('hidden');
+          document.getElementById('file-selected-name').innerText = file.name;
+          var sizeMb = (file.size / (1024 * 1024)).toFixed(2);
+          var formatDesc = file.name.toLowerCase().endsWith('.xml') ? '📜 Moodle Question XML' : '📦 Paket Cadangan Moodle (.mbz)';
+          document.getElementById('file-selected-size').innerText = sizeMb + ' MB • ' + formatDesc;
+
+          // Auto-fill mapel or title if empty
+          var titleInp = document.getElementById('soal-judul');
+          if (!titleInp.value) {
+            titleInp.value = file.name.replace(/\.[^/.]+$/, '').replace(/_/g, ' ');
+          }
+        }
+      }
+
+      // ==============================================================
+      // INTELLIGENT FILENAME PARSER ENGINE
+      // ==============================================================
+      function parseFilenameInfo(filename) {
+        var nameNoExt = filename.replace(/\.(xml|mbz)$/i, '');
+        var isXml = filename.toLowerCase().endsWith('.xml');
+        var tokens = nameNoExt.split(/[_\-\s]+/);
+
+        // 1. Deteksi Jenjang
+        var jenjang = null;
+        for (var i = 0; i < tokens.length; i++) {
+          var tu = tokens[i].toUpperCase();
+          if (tu === 'SD' || tu === 'MI') { jenjang = 'SD'; break; }
+          if (tu === 'SMP' || tu === 'MTS') { jenjang = 'SMP'; break; }
+          if (tu === 'SMA' || tu === 'MA') { jenjang = 'SMA'; break; }
+          if (tu === 'SMK') { jenjang = 'SMK'; break; }
+        }
+
+        // 2. Deteksi Tingkat Kelas
+        var kelas = null;
+        var matchKls = nameNoExt.match(/(?:kelas|kls)[_\-\s]?([0-9]{1,2})/i);
+        if (matchKls) {
+          kelas = parseInt(matchKls[1]);
+        } else {
+          for (var j = 0; j < tokens.length; j++) {
+            if (/^(?:[1-9]|1[0-2])$/.test(tokens[j])) {
+              kelas = parseInt(tokens[j]);
+              break;
+            }
+          }
+        }
+        if (!kelas || kelas < 1 || kelas > 12) kelas = 7;
+
+        if (!jenjang) {
+          if (kelas <= 6) jenjang = 'SD';
+          else if (kelas <= 9) jenjang = 'SMP';
+          else jenjang = 'SMA';
+        }
+
+        // 3. Deteksi Mata Pelajaran
+        var lowerName = nameNoExt.toLowerCase();
+        var mapel = 'Mata Pelajaran';
+
+        if (/\binformatika\b/i.test(lowerName) || /\btik\b/i.test(lowerName) || /\bkomputer\b/i.test(lowerName)) {
+          mapel = 'Informatika';
+        } else if (/\bmatematika\b/i.test(lowerName) || /\bmat\b/i.test(lowerName) || /\bmtk\b/i.test(lowerName)) {
+          mapel = 'Matematika';
+        } else if (/\bipa\b/i.test(lowerName) || /\bsains\b/i.test(lowerName)) {
+          mapel = 'IPA';
+        } else if (/\bips\b/i.test(lowerName) || /\bsosial\b/i.test(lowerName)) {
+          mapel = 'IPS';
+        } else if (/\bindonesia\b/i.test(lowerName) || /\bbindo\b/i.test(lowerName)) {
+          mapel = 'Bahasa Indonesia';
+        } else if (/\binggris\b/i.test(lowerName) || /\bbing\b/i.test(lowerName)) {
+          mapel = 'Bahasa Inggris';
+        } else if (/\bpjok\b/i.test(lowerName) || /\bpenjas\b/i.test(lowerName) || /\bolahraga\b/i.test(lowerName)) {
+          mapel = 'PJOK';
+        } else if (/\bppkn\b/i.test(lowerName) || /\bpkn\b/i.test(lowerName) || /\bpancasila\b/i.test(lowerName)) {
+          mapel = 'PPKn';
+        } else if (/\bpai\b/i.test(lowerName) || /\bagama\b/i.test(lowerName)) {
+          mapel = 'Pendidikan Agama';
+        } else if (/\bseni\b/i.test(lowerName) || /\bbudaya\b/i.test(lowerName)) {
+          mapel = 'Seni Budaya';
+        } else if (/\bfisika\b/i.test(lowerName)) {
+          mapel = 'Fisika';
+        } else if (/\bkimia\b/i.test(lowerName)) {
+          mapel = 'Kimia';
+        } else if (/\bbiologi\b/i.test(lowerName)) {
+          mapel = 'Biologi';
+        } else if (/\bekonomi\b/i.test(lowerName)) {
+          mapel = 'Ekonomi';
+        } else if (/\bgeografi\b/i.test(lowerName)) {
+          mapel = 'Geografi';
+        } else if (/\bsosiologi\b/i.test(lowerName)) {
+          mapel = 'Sosiologi';
+        } else if (/\bsejarah\b/i.test(lowerName)) {
+          mapel = 'Sejarah';
+        } else {
+          var stopwords = { 'SD': 1, 'MI': 1, 'SMP': 1, 'MTS': 1, 'SMA': 1, 'MA': 1, 'SMK': 1, 'KELAS': 1, 'KLS': 1, 'PAS': 1, 'PAT': 1, 'PTS': 1, 'SAS': 1, 'SAT': 1, 'US': 1, 'UJIAN': 1, 'SEMESTER': 1, 'FINAL': 1, 'SOAL': 1, 'CONTOH': 1, 'PAKET': 1, '2024': 1, '2025': 1, '2026': 1 };
+          stopwords[String(kelas)] = 1;
+          var filteredTokens = tokens.filter(function (t) { return !stopwords[t.toUpperCase()]; });
+          if (filteredTokens.length > 0) {
+            mapel = filteredTokens.join(' ').replace(/\b\w/g, function (l) { return l.toUpperCase(); });
+          }
+        }
+
+        var semester = 'Ganjil';
+        if (/\bgenap\b/i.test(lowerName) || /\bpat\b/i.test(lowerName) || /\bsat\b/i.test(lowerName)) {
+          semester = 'Genap';
+        }
+
+        var typeSoal = 'Objektif';
+        if (/\bessay\b/i.test(lowerName) || /\besai\b/i.test(lowerName) || /\buraian\b/i.test(lowerName)) {
+          typeSoal = 'Essay';
+        }
+
+        var judul = 'Kelas ' + kelas + ' - ' + mapel + ' - ' + semester + ' - ' + typeSoal;
+
+        return {
+          filename: filename,
+          format: isXml ? 'xml' : 'mbz',
+          jenjang: jenjang,
+          kelas: kelas,
+          mapel: mapel,
+          judul: judul,
+          semester: semester,
+          typeSoal: typeSoal,
+          jumlah_soal: 40,
+          waktu_menit: 90
+        };
+      }
+
+      // ==============================================================
+      // BULK UPLOAD HANDLER (FOLDER / MULTI-FILE)
+      // ==============================================================
+      async function handleBulkFilesSelected(fileList) {
+        if (!fileList || fileList.length === 0) return;
+
+        var validFiles = [];
+        for (var i = 0; i < fileList.length; i++) {
+          var f = fileList[i];
+          var ln = f.name.toLowerCase();
+          if (ln.endsWith('.xml') || ln.endsWith('.mbz')) {
+            validFiles.push(f);
+          }
+        }
+
+        if (validFiles.length === 0) {
+          alert('Tidak ditemukan berkas berekstensi .xml atau .mbz di dalam folder/pilihan Anda.');
+          return;
+        }
+
+        bulkParsedItems = [];
+        var tbody = document.getElementById('bulk-table-body');
+        tbody.innerHTML = '<tr><td colspan="9" class="p-4 text-center text-blue-400 font-semibold"><i class="fas fa-spinner fa-spin mr-2"></i>Menganalisis ' + validFiles.length + ' berkas...</td></tr>';
+
+        for (var idx = 0; idx < validFiles.length; idx++) {
+          var fileObj = validFiles[idx];
+          var parsed = parseFilenameInfo(fileObj.name);
+          parsed.fileRef = fileObj;
+          parsed.idx = idx;
+
+          if (parsed.format === 'xml') {
+            try {
+              var textSlice = await readFileSlice(fileObj, 50000);
+              var qMatches = textSlice.match(/<question\b[^>]*\btype="(?!(category))/gi);
+              if (qMatches && qMatches.length > 0) {
+                parsed.jumlah_soal = qMatches.length;
+              }
+            } catch (e) { }
+          }
+
+          bulkParsedItems.push(parsed);
+        }
+
+        renderBulkTable();
+      }
+
+      function readFileSlice(file, bytes) {
+        return new Promise(function (resolve, reject) {
+          var reader = new FileReader();
+          var blob = file.slice(0, bytes || 50000);
+          reader.onload = function () { resolve(reader.result); };
+          reader.onerror = reject;
+          reader.readAsText(blob);
+        });
+      }
+
+      function renderBulkTable() {
+        var tbody = document.getElementById('bulk-table-body');
+        var badge = document.getElementById('bulk-count-badge');
+        var btnStart = document.getElementById('btn-start-bulk');
+        var btnText = document.getElementById('btn-start-bulk-text');
+
+        badge.innerText = bulkParsedItems.length + ' Berkas';
+        btnText.innerText = 'Unggah & Buat JSON Otomatis (' + bulkParsedItems.length + ' Berkas)';
+        btnStart.disabled = (bulkParsedItems.length === 0);
+
+        if (bulkParsedItems.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="9" class="p-8 text-center text-slate-500">Semua berkas telah dihapus. Silakan pilih kembali berkas/folder.</td></tr>';
+          return;
+        }
+
+        tbody.innerHTML = '';
+        bulkParsedItems.forEach(function (item, i) {
+          var tr = document.createElement('tr');
+          tr.id = 'bulk-row-' + i;
+          tr.className = 'hover:bg-slate-900/60 transition';
+
+          var formatBadge = item.format === 'xml'
+            ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">XML</span>'
+            : '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20">MBZ</span>';
+
+          var html = '<td class="p-2 text-center text-slate-500 text-[11px] font-bold">' + (i + 1) + '</td>';
+          html += '<td class="p-2 text-center">' + formatBadge + '</td>';
+
+          // Judul Input
+          html += '<td class="p-2">';
+          html += '<input type="text" value="' + escapeHtml(item.judul) + '" onchange="updateBulkItem(' + i + ', \'judul\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-100 text-xs focus:outline-none focus:border-blue-500">';
+          html += '<div class="text-[10px] text-slate-500 truncate max-w-[200px]" title="' + escapeHtml(item.filename) + '">' + escapeHtml(item.filename) + '</div>';
+          html += '</td>';
+
+          // Jenjang Select
+          html += '<td class="p-2">';
+          html += '<select onchange="updateBulkItem(' + i + ', \'jenjang\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs focus:outline-none">';
+          ['SD', 'SMP', 'SMA', 'SMK'].forEach(function (j) {
+            html += '<option value="' + j + '" ' + (item.jenjang === j ? 'selected' : '') + '>' + j + '</option>';
+          });
+          html += '</select></td>';
+
+          // Kelas Select
+          html += '<td class="p-2">';
+          html += '<select onchange="updateBulkItem(' + i + ', \'kelas\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs focus:outline-none">';
+          for (var k = 1; k <= 12; k++) {
+            html += '<option value="' + k + '" ' + (parseInt(item.kelas) === k ? 'selected' : '') + '>' + k + '</option>';
+          }
+          html += '</select></td>';
+
+          // Mapel Input
+          html += '<td class="p-2">';
+          html += '<input type="text" value="' + escapeHtml(item.mapel) + '" onchange="updateBulkItem(' + i + ', \'mapel\', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-100 text-xs focus:outline-none focus:border-blue-500">';
+          html += '</td>';
+
+          // Jumlah Soal
+          html += '<td class="p-2 text-center">';
+          html += '<input type="number" value="' + item.jumlah_soal + '" onchange="updateBulkItem(' + i + ', \'jumlah_soal\', this.value)" class="w-14 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-100 text-xs text-center focus:outline-none">';
+          html += '</td>';
+
+          // Status
+          html += '<td class="p-2 text-center" id="bulk-status-' + i + '">';
+          html += '<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-400">Siap</span>';
+          html += '</td>';
+
+          // Delete Row
+          html += '<td class="p-2 text-center">';
+          html += '<button onclick="removeBulkItem(' + i + ')" class="text-slate-500 hover:text-red-400 p-1"><i class="fas fa-times"></i></button>';
+          html += '</td>';
+
+          tr.innerHTML = html;
+          tbody.appendChild(tr);
+        });
+      }
+
+      function updateBulkItem(idx, field, val) {
+        if (bulkParsedItems[idx]) {
+          bulkParsedItems[idx][field] = val;
+        }
+      }
+
+      function removeBulkItem(idx) {
+        bulkParsedItems.splice(idx, 1);
+        renderBulkTable();
+      }
+
+      function escapeHtml(str) {
+        return (str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      }
+
+      // ==============================================================
+      // EXECUTE BULK UPLOAD + AUTOMATED CATALOG.JSON GENERATOR
+      // ==============================================================
+      async function executeBulkUpload() {
+        if (!bulkParsedItems || bulkParsedItems.length === 0) {
+          alert('Tidak ada berkas yang dipilih!');
+          return;
+        }
+
+        var globalSekolah = document.getElementById('bulk-global-sekolah').value.trim() || 'ALL';
+        var globalAuthor = document.getElementById('bulk-global-author').value.trim() || 'Tim Asesmen Nusantara';
+
+        var progressBox = document.getElementById('bulk-progress-container');
+        var progressBar = document.getElementById('bulk-progress-bar');
+        var progressStatus = document.getElementById('bulk-progress-status');
+        var progressPct = document.getElementById('bulk-progress-pct');
+        var btnStart = document.getElementById('btn-start-bulk');
+        var btnCancel = document.getElementById('btn-cancel-bulk');
+
+        progressBox.classList.remove('hidden');
+        btnStart.disabled = true;
+        btnCancel.disabled = true;
+
+        var total = bulkParsedItems.length;
+        var successCount = 0;
+        var failedCount = 0;
+        var errors = [];
+
+        try {
+          for (var i = 0; i < total; i++) {
+            var item = bulkParsedItems[i];
+            var fileObj = item.fileRef;
+            var statusCell = document.getElementById('bulk-status-' + i);
+
+            if (statusCell) {
+              statusCell.innerHTML = '<span class="text-blue-400 font-bold text-[10px]"><i class="fas fa-spinner fa-spin mr-1"></i>Mengunggah...</span>';
+            }
+
+            var pct = Math.round((i / total) * 100);
+            progressBar.style.width = pct + '%';
+            progressPct.innerText = pct + '%';
+            progressStatus.innerText = 'Mengunggah (' + (i + 1) + '/' + total + '): ' + item.filename;
+
+            // Batas ukuran serverless Vercel: 4.5 MB body (file biner maksimal ~3.2 MB karena Base64 expand 33%)
+            if (fileObj.size > 3.2 * 1024 * 1024) {
+              var errMsg = 'Ukuran berkas (' + (fileObj.size / (1024 * 1024)).toFixed(1) + ' MB) melebihi batas 3.2 MB per berkas Vercel Serverless';
+              if (statusCell) {
+                statusCell.innerHTML = '<span class="text-rose-400 font-bold text-[10px]" title="' + errMsg + '">❌ Terlalu besar</span>';
+              }
+              errors.push(item.filename + ': ' + errMsg);
+              failedCount++;
+              continue;
+            }
+
+            try {
+              var base64 = await readFileAsBase64(fileObj);
+
+              var payload = {
+                filename: item.filename,
+                content: base64,
+                judul: item.judul,
+                jenjang: item.jenjang,
+                kelas: item.kelas,
+                mapel: item.mapel,
+                format: item.format,
+                semester: item.semester,
+                typeSoal: item.typeSoal,
+                tipe: item.typeSoal || (item.format === 'xml' ? 'Objektif' : 'Pilihan Ganda'),
+                jumlah_soal: parseInt(item.jumlah_soal) || 40,
+                waktu_menit: parseInt(item.waktu_menit) || 90,
+                sekolah: globalSekolah,
+                author: globalAuthor,
+                ukuran_mb: parseFloat((fileObj.size / (1024 * 1024)).toFixed(2)) || 0.05
+              };
+
+              var res = await fetch('/api/upload', {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Authorization': 'Bearer ' + getStoredAuthToken()
+                },
+                body: JSON.stringify(payload)
+              });
+
+              var text = await res.text();
+              var data;
+              try {
+                data = JSON.parse(text);
+              } catch (e) {
+                if (res.status === 413) {
+                  throw new Error('Ukuran berkas melebihi kuota request serverless Vercel (4.5 MB)');
+                }
+                throw new Error('Respon server tidak valid (' + res.status + '): ' + text.substring(0, 100));
+              }
+
+              if (!res.ok) {
+                throw new Error(data.error || data.message || 'Gagal mengunggah berkas');
+              }
+
+              if (statusCell) {
+                statusCell.innerHTML = '<span class="text-emerald-400 font-bold text-[10px]">✅ Berhasil</span>';
+              }
+              successCount++;
+            } catch (fileErr) {
+              if (statusCell) {
+                statusCell.innerHTML = '<span class="text-rose-400 font-bold text-[10px]" title="' + fileErr.message + '">❌ Gagal</span>';
+              }
+              errors.push(item.filename + ': ' + fileErr.message);
+              failedCount++;
+            }
+          }
+
+          progressBar.style.width = '100%';
+          progressPct.innerText = '100%';
+          progressStatus.innerText = 'Selesai: ' + successCount + ' berhasil, ' + failedCount + ' gagal.';
+
+          var reportMsg = '🎉 Proses Selesai!\n' + successCount + ' berkas berhasil diunggah ke cloud.';
+          if (failedCount > 0) {
+            reportMsg += '\n\n⚠️ ' + failedCount + ' berkas gagal:\n- ' + errors.join('\n- ');
+          }
+          alert(reportMsg);
+
+          if (successCount > 0) {
+            closeModalBulkUpload();
+            loadCatalog();
+          }
+        } catch (err) {
+          alert('❌ Terjadi kesalahan saat upload bulk:\n' + err.message);
+        } finally {
+          btnStart.disabled = false;
+          btnCancel.disabled = false;
+        }
+      }
+
+      // ==============================================================
+      // SINGLE UPLOAD LOGIC
+      // ==============================================================
+      async function handleUploadSoal(e) {
+        e.preventDefault();
+
+        var fileInp = document.getElementById('soal-file');
+        if (!fileInp.files || !fileInp.files[0]) {
+          alert('Silakan pilih berkas .xml atau .mbz!');
+          return;
+        }
+        var file = fileInp.files[0];
+
+        // Batas ukuran per berkas untuk Vercel Serverless
+        if (file.size > 3.2 * 1024 * 1024) {
+          alert('❌ Ukuran berkas (' + (file.size / (1024 * 1024)).toFixed(1) + ' MB) melebihi batas maksimal serverless Vercel (~3.2 MB per berkas).\nSilakan perkecil atau kompres berkas soal.');
+          return;
+        }
+
+        var judul = document.getElementById('soal-judul').value.trim();
+        var jenjang = document.getElementById('soal-jenjang').value;
+        var kelas = document.getElementById('soal-kelas').value;
+        var mapel = document.getElementById('soal-mapel').value.trim();
+        var jumlah = parseInt(document.getElementById('soal-jumlah').value) || 40;
+        var waktu = parseInt(document.getElementById('soal-waktu').value) || 90;
+        var sekolah = document.getElementById('soal-sekolah').value.trim() || 'ALL';
+        var author = document.getElementById('soal-author').value.trim() || 'Tim Asesmen Nusantara';
+        var deskripsi = document.getElementById('soal-deskripsi').value.trim();
+
+        var statusBox = document.getElementById('upload-status-box');
+        var statusText = document.getElementById('upload-status-text');
+        var btnSubmit = document.getElementById('btn-submit-upload');
+
+        statusBox.classList.remove('hidden');
+        btnSubmit.disabled = true;
+
+        try {
+          statusText.innerText = '1/2 Membaca berkas...';
+          var base64 = await readFileAsBase64(file);
+
+          statusText.innerText = '2/2 Mengunggah ke server cloud...';
+          var res = await fetch('/api/upload', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
+            body: JSON.stringify({
+              filename: file.name,
+              content: base64,
+              judul: judul,
+              jenjang: jenjang,
+              kelas: kelas,
+              mapel: mapel,
+              jumlah_soal: jumlah,
+              waktu_menit: waktu,
+              sekolah: sekolah,
+              author: author,
+              deskripsi: deskripsi,
+              ukuran_mb: parseFloat((file.size / (1024 * 1024)).toFixed(2)) || 0.05
+            })
+          });
+
+          var text = await res.text();
+          var result;
+          try {
+            result = JSON.parse(text);
+          } catch (e) {
+            if (res.status === 413) {
+              throw new Error('Ukuran berkas melebihi batas serverless Vercel (4.5 MB)');
+            }
+            throw new Error('Respon server tidak valid (' + res.status + '): ' + text.substring(0, 100));
+          }
+
+          if (!res.ok) {
+            throw new Error(result.error || result.message || 'Gagal mengunggah ke server');
+          }
+
+          alert('✅ Paket soal berhasil diunggah ke cloud!');
+          closeModalTambahSoal();
+          loadCatalog();
+        } catch (err) {
+          alert('❌ Terjadi kesalahan:\n' + err.message);
+        } finally {
+          btnSubmit.disabled = false;
+          statusBox.classList.add('hidden');
+        }
+      }
+
+      function generateCompactCode(item) {
+        // 1. KELAS
+        var kls = item.kelas ? item.kelas : (item.jenjang || 'UMUM');
+        kls = String(kls).replace(/[^0-9A-Za-z]/g, '').toUpperCase();
+
+        // 2. MAPEL
+        var mapel = (item.mapel || 'MAPEL').toUpperCase().replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').replace(/^_|_$/g, '');
+
+        // 3. SEMESTER
+        var textAll = ((item.judul || '') + ' ' + (item.deskripsi || '') + ' ' + (item.file_path || '')).toUpperCase();
+        var semester = 'GANJIL';
+        if (textAll.indexOf('GENAP') !== -1 || textAll.indexOf('PAT') !== -1 || textAll.indexOf('SAT') !== -1) {
+          semester = 'GENAP';
+        } else if (textAll.indexOf('GANJIL') !== -1 || textAll.indexOf('PAS') !== -1 || textAll.indexOf('PTS') !== -1 || textAll.indexOf('SAS') !== -1) {
+          semester = 'GANJIL';
+        }
+
+        // 4. TYPE SOAL
+        var type = 'OBJEKTIF';
+        if (textAll.indexOf('ESSAY') !== -1 || textAll.indexOf('ESAI') !== -1 || textAll.indexOf('URAIAN') !== -1) {
+          type = 'ESSAY';
+        } else if (textAll.indexOf('OBJEKTIF') !== -1 || textAll.indexOf('PG') !== -1 || textAll.indexOf('PILIHAN GANDA') !== -1 || textAll.indexOf('PILIHAN_GANDA') !== -1) {
+          type = 'OBJEKTIF';
+        } else if (textAll.indexOf('KOMPLEKS') !== -1) {
+          type = 'KOMPLEKS';
+        } else if (item.tipe) {
+          var rawTipe = item.tipe.toUpperCase();
+          if (rawTipe.indexOf('ESAI') !== -1 || rawTipe.indexOf('ESSAY') !== -1) {
+            type = 'ESSAY';
+          } else if (rawTipe.indexOf('PILIHAN GANDA') !== -1 || rawTipe.indexOf('PG') !== -1) {
+            type = 'OBJEKTIF';
+          } else {
+            type = rawTipe.replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').substring(0, 12);
+          }
+        }
+
+        return kls + '_' + mapel + '_' + semester + '_' + type;
+      }
+
+      function toggleSelectAll(masterCheckbox) {
+        var checkboxes = document.querySelectorAll('.catalog-check');
+        checkboxes.forEach(function (cb) {
+          cb.checked = masterCheckbox.checked;
+        });
+        updateSelectedCount();
+      }
+
+      function updateSelectedCount() {
+        var checkboxes = document.querySelectorAll('.catalog-check:checked');
+        var totalCheckboxes = document.querySelectorAll('.catalog-check');
+        var masterCheckbox = document.getElementById('check-all');
+        var bar = document.getElementById('bulk-delete-bar');
+        var label = document.getElementById('selected-count-label');
+
+        if (masterCheckbox && totalCheckboxes.length > 0) {
+          masterCheckbox.checked = (checkboxes.length === totalCheckboxes.length);
+        }
+
+        if (checkboxes.length > 0) {
+          bar.classList.remove('hidden');
+          label.innerText = checkboxes.length + ' paket soal dipilih';
+        } else {
+          bar.classList.add('hidden');
+        }
+      }
+
+      function clearAllSelections() {
+        var checkboxes = document.querySelectorAll('.catalog-check');
+        checkboxes.forEach(function (cb) { cb.checked = false; });
+        var master = document.getElementById('check-all');
+        if (master) master.checked = false;
+        var bar = document.getElementById('bulk-delete-bar');
+        if (bar) bar.classList.add('hidden');
+      }
+
+      async function deleteSelectedItems() {
+        var checkboxes = document.querySelectorAll('.catalog-check:checked');
+        var idsToDelete = [];
+        checkboxes.forEach(function (cb) {
+          idsToDelete.push(cb.value);
+        });
+
+        if (idsToDelete.length === 0) {
+          alert('Pilih setidaknya 1 paket soal yang ingin dihapus dengan mencentang kotak.');
+          return;
+        }
+
+        if (!confirm('Apakah Anda yakin ingin menghapus ' + idsToDelete.length + ' paket soal yang dipilih dari katalog cloud?')) {
+          return;
+        }
+
+        var btn = document.getElementById('btn-delete-selected');
+        var originalHtml = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1.5"></i> Menghapus...';
+
+        try {
+          var res = await fetch('/api/delete', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
+            body: JSON.stringify({ ids: idsToDelete })
+          });
+
+          var result = await res.json();
+          if (!res.ok) {
+            throw new Error(result.error || result.message || 'Gagal menghapus');
+          }
+
+          alert('✅ ' + (result.message || 'Berhasil menghapus paket soal yang dipilih!'));
+          clearAllSelections();
+          loadCatalog();
+        } catch (e) {
+          alert('❌ Gagal menghapus: ' + e.message);
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = originalHtml;
+        }
+      }
+
+      async function deleteCatalogItem(itemId) {
+        if (!confirm('Apakah Anda yakin ingin menghapus paket soal [' + itemId + '] dari katalog cloud?')) {
+          return;
+        }
+
+        try {
+          var res = await fetch('/api/delete', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
+            body: JSON.stringify({ ids: [itemId] })
+          });
+
+          var result = await res.json();
+          if (!res.ok) {
+            throw new Error(result.error || result.message || 'Gagal menghapus');
+          }
+
+          alert('✅ Paket soal [' + itemId + '] berhasil dihapus dari katalog!');
+          clearAllSelections();
+          loadCatalog();
+        } catch (e) {
+          alert('❌ Gagal menghapus: ' + e.message);
+        }
+      }
+
+      function readFileAsBase64(file) {
+        return new Promise(function (resolve, reject) {
+          var reader = new FileReader();
+          reader.onload = function () {
+            var base64 = reader.result.split(',')[1];
+            resolve(base64);
+          };
+          reader.onerror = reject;
+          reader.readAsDataURL(file);
+        });
+      }
+
+      // Load Version Info
+      fetch('updates/version.json')
+        .then(function (res) { return res.json(); })
+        .then(function (data) {
+          document.getElementById('stat-version').innerText = 'v' + data.version;
+          document.getElementById('stat-build').innerText = 'Build: ' + data.build;
+          document.getElementById('stat-date').innerText = data.release_date || '-';
+          document.getElementById('release-title').innerText = data.name || 'Pembaruan Sistem';
+
+          var list = document.getElementById('changelog-list');
+          list.innerHTML = '';
+          if (data.changelog && data.changelog.length > 0) {
+            data.changelog.forEach(function (item) {
+              var li = document.createElement('li');
+              li.className = 'flex items-start space-x-2';
+              li.innerHTML = '<span class="text-blue-400 mr-1.5 font-bold">&#8226;</span><span>' + item + '</span>';
+              list.appendChild(li);
+            });
+          }
+        })
+        .catch(function (err) {
+          document.getElementById('stat-version').innerText = 'v2.24.0';
+        });
+
+      // Load Catalog Info
+      function loadCatalog() {
+        fetch('bank_soal/catalog.json?t=' + Date.now())
+          .then(function (res) { return res.json(); })
+          .then(function (data) {
+            catalogData = data || [];
+            document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
+            renderItems();
+          })
+          .catch(function (err) {
+            document.getElementById('catalog-table-body').innerHTML =
+              '<tr><td colspan="6" class="p-6 text-red-400 text-center text-xs">Gagal memuat katalog soal.</td></tr>';
+          });
+      }
+
+      function getItemFormat(item) {
+        if (item.format) return item.format.toLowerCase();
+        var p = (item.file_path || item.file_url || '').toLowerCase();
+        return p.endsWith('.xml') ? 'xml' : 'mbz';
+      }
+
+      function renderItems() {
+        var tbody = document.getElementById('catalog-table-body');
+        var emptyState = document.getElementById('catalog-empty-state');
+        var formatFilter = document.getElementById('filter-format').value.toLowerCase();
+        var jenjangFilter = document.getElementById('filter-jenjang').value.toUpperCase();
+        var searchFilter = document.getElementById('filter-search').value.toLowerCase();
+
+        var filtered = catalogData.filter(function (item) {
+          var itFormat = getItemFormat(item);
+          if (formatFilter && itFormat !== formatFilter) return false;
+          if (jenjangFilter && item.jenjang && item.jenjang.toUpperCase() !== jenjangFilter) return false;
+          if (searchFilter) {
+            var compactCode = generateCompactCode(item).toLowerCase();
+            var text = ((item.judul || '') + ' ' + (item.deskripsi || '') + ' ' + (item.mapel || '') + ' ' + compactCode).toLowerCase();
+            if (text.indexOf(searchFilter) === -1) return false;
+          }
+          return true;
+        });
+
+        // Clear selections when list changes
+        clearAllSelections();
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = '';
+          emptyState.classList.remove('hidden');
+          return;
+        }
+
+        emptyState.classList.add('hidden');
+        tbody.innerHTML = '';
+
+        filtered.forEach(function (item) {
+          var format = getItemFormat(item);
+          var isXml = (format === 'xml');
+          var compactCode = generateCompactCode(item);
+
+          var formatBadge = isXml
+            ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 whitespace-nowrap">📜 XML</span>'
+            : '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-500/10 text-blue-400 border border-blue-500/20 whitespace-nowrap">📦 MBZ</span>';
+
+          var jenjangBadge = '<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-300 border border-slate-700/60 whitespace-nowrap">' + (item.jenjang || 'UMUM') + ' • Kls ' + (item.kelas || '-') + '</span>';
+
+          var tr = document.createElement('tr');
+          tr.className = 'hover:bg-slate-800/40 transition group';
+
+          var html = '<td class="py-2.5 px-3 text-center">';
+          html += '<input type="checkbox" class="catalog-check w-4 h-4 rounded border-slate-700 bg-slate-950 text-blue-600 focus:ring-0 cursor-pointer" value="' + escapeHtml(item.id) + '" onchange="updateSelectedCount()">';
+          html += '</td>';
+
+          // Format Kode (KELAS_MAPEL_SEMESTER_TYPE)
+          html += '<td class="py-2.5 px-3 whitespace-nowrap">';
+          html += '<div class="flex items-center space-x-2">';
+          html += '<code class="px-2 py-1 bg-slate-950 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-bold rounded tracking-wide">' + compactCode + '</code>';
+          html += jenjangBadge;
+          html += '</div>';
+          html += '</td>';
+
+          // Judul & Path Berkas
+          html += '<td class="py-2.5 px-3">';
+          html += '<div class="font-bold text-white text-xs leading-snug">' + escapeHtml(item.judul) + '</div>';
+          html += '<div class="text-[10px] text-slate-500 font-mono truncate max-w-xs mt-0.5">' + escapeHtml(item.file_path || item.file_url || item.id) + '</div>';
+          html += '</td>';
+
+          // Format
+          html += '<td class="py-2.5 px-3 text-center whitespace-nowrap">' + formatBadge + '</td>';
+
+          // Ukuran File
+          html += '<td class="py-2.5 px-3 text-center whitespace-nowrap text-slate-400 font-mono text-xs">' + (item.ukuran_mb || '0.05') + ' MB</td>';
+
+          // Aksi (Unduh & Hapus)
+          html += '<td class="py-2.5 px-3 text-center whitespace-nowrap">';
+          html += '<div class="flex items-center justify-center space-x-1.5">';
+          html += '<a href="' + escapeHtml(item.file_path || item.file_url || '#') + '" download class="px-2.5 py-1 bg-blue-600 hover:bg-blue-500 text-white rounded text-xs font-bold inline-flex items-center space-x-1 transition shadow-sm" title="Unduh Berkas">';
+          html += '<i class="fas fa-download text-[10px]"></i><span>Unduh</span>';
+          html += '</a>';
+          html += '<button type="button" onclick="deleteCatalogItem(\'' + escapeHtml(item.id) + '\')" class="p-1.5 text-slate-500 hover:text-red-400 hover:bg-red-500/10 rounded transition cursor-pointer" title="Hapus dari katalog">';
+          html += '<i class="fas fa-trash-alt text-xs"></i>';
+          html += '</button>';
+          html += '</div>';
+          html += '</td>';
+
+          tr.innerHTML = html;
+          tbody.appendChild(tr);
+        });
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        checkAuthSession();
       });
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-      checkAuthSession();
-    });
-  </script>
+    </script>
   </div>
 </body>
+
 </html>
