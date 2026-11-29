@@ -1,5 +1,23 @@
 [
   {
+    "id": "SMP8-PLSV-KELAS-8-MOODLE",
+    "judul": "Kelas 8 - PLSV Moodle - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "8",
+    "mapel": "PLSV Moodle",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 25,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas8/PLSV_Kelas_8_Moodle.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PLSV_Kelas_8_Moodle.xml",
+    "ukuran_mb": 0.03,
+    "tanggal_rilis": "2026-11-29",
+    "author": "Tim Asesmen Nusantara"
+  },
+  {
     "id": "SMP7-BIN-KELAS-7-PSAS-GANJIL-2026-2027-ESSAY",
     "judul": "Kelas 7 - Bahasa Indonesia - Semester Ganjil (Essay)",
     "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
