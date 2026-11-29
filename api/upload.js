@@ -116,10 +116,10 @@ module.exports = async function handler(req, res) {
         throw new Error(`Gagal mengunggah berkas ${it.filename}: ${errData.message || putRes.statusText}`);
       }
 
-      // Compute metadata
-      const mapelCode = (it.mapel || 'MAP').toUpperCase().replace(/[^A-Z]/g, '').substring(0, 3) || 'MAP';
+      // ID Unik berbasis file path dan format agar tidak menimpa soal lain
       const isXml = it.filename.toLowerCase().endsWith('.xml') || it.format === 'xml';
-      const itemId = it.id || `${(it.jenjang || 'SMP').toUpperCase()}${cleanKelas}-${mapelCode}-${isXml ? 'XML' : Date.now().toString().slice(-4)}-${i + 1}`;
+      const safeFileCode = safeName.replace(/\.(xml|mbz)$/i, '').replace(/[^a-zA-Z0-9]/g, '-').toUpperCase();
+      const itemId = it.id || `${(it.jenjang || 'SMP').toUpperCase()}${cleanKelas}-${safeFileCode}`;
 
       const entry = {
         id: itemId,
@@ -144,64 +144,79 @@ module.exports = async function handler(req, res) {
       newCatalogEntries.push(entry);
     }
 
-    // Now update bank_soal/catalog.json atomically
+    // Now update bank_soal/catalog.json atomically with retry loop against sha conflicts
     if (newCatalogEntries.length > 0) {
-      const catRes = await fetch(
-        `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json?ref=${REPO_BRANCH}`,
-        {
-          headers: {
-            'Authorization': `token ${token}`,
-            'Accept': 'application/vnd.github.v3+json',
-            'User-Agent': 'CBTAdmin-Update-Serverless'
+      let updateCatalogSuccess = false;
+      let lastCatalogError = null;
+
+      for (let attempt = 0; attempt < 3; attempt++) {
+        const catRes = await fetch(
+          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json?ref=${REPO_BRANCH}&t=${Date.now()}`,
+          {
+            headers: {
+              'Authorization': `token ${token}`,
+              'Accept': 'application/vnd.github.v3+json',
+              'User-Agent': 'CBTAdmin-Update-Serverless'
+            }
+          }
+        );
+
+        let existingItems = [];
+        let catSha = null;
+
+        if (catRes.ok) {
+          const catData = await catRes.json();
+          catSha = catData.sha;
+          const decoded = Buffer.from(catData.content.replace(/\s/g, ''), 'base64').toString('utf8');
+          try {
+            existingItems = JSON.parse(decoded);
+          } catch (e) {
+            existingItems = [];
           }
         }
-      );
 
-      let existingItems = [];
-      let catSha = null;
+        // Merge new entries, replacing duplicates by ID or file_path
+        const newIds = new Set(newCatalogEntries.map(e => e.id));
+        const newPaths = new Set(newCatalogEntries.map(e => e.file_path));
+        const filteredExisting = existingItems.filter(item => !newIds.has(item.id) && !newPaths.has(item.file_path));
+        const finalCatalog = [...newCatalogEntries, ...filteredExisting];
 
-      if (catRes.ok) {
-        const catData = await catRes.json();
-        catSha = catData.sha;
-        const decoded = Buffer.from(catData.content.replace(/\s/g, ''), 'base64').toString('utf8');
-        try {
-          existingItems = JSON.parse(decoded);
-        } catch (e) {
-          existingItems = [];
+        const updatedBase64 = Buffer.from(JSON.stringify(finalCatalog, null, 2), 'utf8').toString('base64');
+
+        const savePayload = {
+          message: `Tambah ${newCatalogEntries.length} paket soal ke catalog.json via Vercel Serverless API`,
+          content: updatedBase64,
+          branch: REPO_BRANCH
+        };
+        if (catSha) savePayload.sha = catSha;
+
+        const saveRes = await fetch(
+          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json`,
+          {
+            method: 'PUT',
+            headers: {
+              'Authorization': `token ${token}`,
+              'Content-Type': 'application/json',
+              'Accept': 'application/vnd.github.v3+json',
+              'User-Agent': 'CBTAdmin-Update-Serverless'
+            },
+            body: JSON.stringify(savePayload)
+          }
+        );
+
+        if (saveRes.ok) {
+          updateCatalogSuccess = true;
+          break;
+        } else {
+          const errJson = await saveRes.json().catch(() => ({}));
+          lastCatalogError = errJson.message || saveRes.statusText;
+          // Tunggu 500ms lalu coba lagi (mengatasi konflik concurrent commit)
+          await new Promise(r => setTimeout(r, 500));
         }
       }
 
-      // Merge new entries, replacing duplicates by ID
-      const newIds = new Set(newCatalogEntries.map(e => e.id));
-      const filteredExisting = existingItems.filter(item => !newIds.has(item.id));
-      const finalCatalog = [...newCatalogEntries, ...filteredExisting];
-
-      const updatedBase64 = Buffer.from(JSON.stringify(finalCatalog, null, 2), 'utf8').toString('base64');
-
-      const savePayload = {
-        message: `Tambah ${newCatalogEntries.length} paket soal ke catalog.json via Vercel Serverless API`,
-        content: updatedBase64,
-        branch: REPO_BRANCH
-      };
-      if (catSha) savePayload.sha = catSha;
-
-      const saveRes = await fetch(
-        `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json`,
-        {
-          method: 'PUT',
-          headers: {
-            'Authorization': `token ${token}`,
-            'Content-Type': 'application/json',
-            'Accept': 'application/vnd.github.v3+json',
-            'User-Agent': 'CBTAdmin-Update-Serverless'
-          },
-          body: JSON.stringify(savePayload)
-        }
-      );
-
-      if (!saveRes.ok) {
-        const errJson = await saveRes.json().catch(() => ({}));
-        throw new Error(`Gagal memperbarui catalog.json di GitHub: ${errJson.message || saveRes.statusText}`);
+      if (!updateCatalogSuccess) {
+        throw new Error(`Gagal memperbarui catalog.json di GitHub: ${lastCatalogError}`);
       }
     }
 

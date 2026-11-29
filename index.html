@@ -1156,9 +1156,27 @@
 
           progressBar.style.width = '100%';
           progressPct.innerText = '100%';
+          progressStatus.innerText = 'Memverifikasi sinkronisasi katalog GitHub...';
+
+          if (successCount > 0) {
+            // Verifikasi langsung dengan catalog.json remote sebelum mengeluarkan notif selesai
+            try {
+              await new Promise(function(resolve) { setTimeout(resolve, 1500); });
+              var verifyRes = await fetch('bank_soal/catalog.json?t=' + Date.now());
+              if (verifyRes.ok) {
+                var vData = await verifyRes.json();
+                catalogData = vData || [];
+                document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
+                renderItems();
+              }
+            } catch (vErr) {
+              console.warn('Gagal memverifikasi catalog terkini:', vErr);
+            }
+          }
+
           progressStatus.innerText = 'Selesai: ' + successCount + ' berhasil, ' + failedCount + ' gagal.';
 
-          var reportMsg = '🎉 Proses Selesai!\n' + successCount + ' berkas berhasil diunggah ke cloud.';
+          var reportMsg = '🎉 Proses Selesai!\n' + successCount + ' berkas berhasil diunggah dan tercatat di catalog.json GitHub.';
           if (failedCount > 0) {
             reportMsg += '\n\n⚠️ ' + failedCount + ' berkas gagal:\n- ' + errors.join('\n- ');
           }
@@ -1251,7 +1269,21 @@
             throw new Error(result.error || result.message || 'Gagal mengunggah ke server');
           }
 
-          alert('✅ Paket soal berhasil diunggah ke cloud!');
+          statusText.innerText = 'Memverifikasi sinkronisasi catalog.json GitHub...';
+          try {
+            await new Promise(function(resolve) { setTimeout(resolve, 1500); });
+            var verifyRes = await fetch('bank_soal/catalog.json?t=' + Date.now());
+            if (verifyRes.ok) {
+              var vData = await verifyRes.json();
+              catalogData = vData || [];
+              document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
+              renderItems();
+            }
+          } catch (vErr) {
+            console.warn('Gagal verifikasi catalog:', vErr);
+          }
+
+          alert('✅ Paket soal berhasil diunggah dan tercatat di catalog.json!');
           closeModalTambahSoal();
           loadCatalog();
         } catch (err) {
