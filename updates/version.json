@@ -1,15 +1,14 @@
 {
-  "version": "2.27.0",
-  "build": 2026112905,
+  "version": "2.27.1",
+  "build": 2026112906,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.27.0 (Perbaikan Impor Bank Soal XML & Selektor Kuis Lintas Mapel)",
+  "name": "CBT Admin Nusantara v2.27.1 (Perbaikan Kompatibilitas Parser Moodle XML)",
   "changelog": [
-    "Perbaikan Kritis Impor XML: Memperbaiki kendala fatal saat impor Bank Soal XML dari Cloud dan impor XML mandiri dengan penanganan native Moodle XML engine & parsing JSON aman",
-    "Tampilkan Seluruh Kuis: Opsi 'Tambahkan ke Kuis yang Sudah Ada' kini menampilkan seluruh kuis dari semua mata pelajaran secara terorganisir per kelompok kursus (optgroup)",
-    "Penyelarasan Kursus Otomatis: Saat kuis dipilih dari dropdown, kursus tujuan otomatis tersinkronisasi ke mata pelajaran pemilik kuis tersebut",
-    "Pilihan Filter Kuis: Opsi centang 'Tampilkan kuis dari semua mata pelajaran' aktif secara default untuk mempermudah pencarian kuis",
-    "Penanganan Respon Aman: Proteksi error server Moodle agar pesan kegagalan tampil jelas dan tidak lagi muncul 'SyntaxError: Unexpected token <'"
+    "Perbaikan Kompatibilitas Moodle XML: Mengatasi error 'Call to undefined method qformat_xml::setContext()' dengan penanganan kompatibilitas method_exists lintas versi Moodle (setContexts / context)",
+    "Perekaman Butir Soal Akurat: Menggunakan pelacakan ID butir soal pasca-impor berbasis database untuk memastikan semua soal masuk ke kuis tanpa bergantung pada get_questions()",
+    "Toleransi Kesalahan Slot Kuis: Memproteksi penambahan butir soal ke slot kuis dengan penanganan error mandiri per butir soal",
+    "Selektor Kuis Lintas Mapel: Menampilkan semua kuis di seluruh mata pelajaran dikelompokkan dengan rapi per kursus (optgroup) dan sinkronisasi otomatis"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
