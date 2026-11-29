@@ -1,15 +1,13 @@
 {
-  "version": "2.28.3",
-  "build": 2026112912,
+  "version": "2.28.4",
+  "build": 2026112913,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.28.3 (Sakelar ON/OFF Notifikasi & Auto-Fix Updater)",
+  "name": "CBT Admin Nusantara v2.28.4 (Fix Sakelar Notifikasi Pelanggaran & Dynamic Sidebar)",
   "changelog": [
-    "Tombol Sakelar Notifikasi Pelanggaran Admin: Menyediakan tombol ON / OFF instan di Pengaturan Ujian (quiz_config.php) untuk mematikan atau mengaktifkan popup dan audio pelanggaran siswa ke layar proktor/admin",
-    "Perbaikan Tampilan Versi Sidebar: Label versi di bawah tombol Logout CBT Admin kini dinamis membaca versi riil sistem (tidak tertahan di v2.19)",
-    "Peningkatan Kehandalan OTA Updater: Deteksi dan penanganan izin berkas web server Linux (www-data) serta penyediaan skrip CLI update mandiri",
-    "Sinkronisasi Status Notifikasi Real-time: Perubahan status sakelar langsung diterapkan secara instan tanpa perlu reload halaman",
-    "Pertahankan Halaman Bank Soal Cloud: Tetap berada di halaman cloud_bank.php setelah memasang paket soal"
+    "Perbaikan Penuh Tombol Sakelar Notifikasi: Memperbaiki aksi AJAX PARAM_ALPHANUMEXT di release_token.php sehingga tombol ON / OFF aktif sempurna",
+    "Versi Dinamis Sidebar: Menghilangkan teks v2.19 lama di bawah tombol Logout CBT Admin dan menampilkan versi riil sistem",
+    "Peningkatan Ketahanan OTA Updater: Optimalisasi proses penulisan berkas dan mitigasi batasan izin sistem operasi"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
