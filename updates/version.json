@@ -1,12 +1,12 @@
 {
-  "version": "2.28.1",
-  "build": 2026112910,
+  "version": "2.28.2",
+  "build": 2026112911,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.28.1 (Preservasi Hierarki Kategori Soal XML Moodle)",
+  "name": "CBT Admin Nusantara v2.28.2 (Tetap di Bank Soal Cloud setelah Pasang Soal)",
   "changelog": [
-    "Preservasi Kategori XML Moodle: Mengaktifkan catfromfile dan contextfromfile sehingga seluruh kategori dan subkategori butir soal XML (seperti Pilihan Ganda, PG Kompleks, Benar-Salah, Essay) otomatis terbuat dan muncul utuh di Moodle",
-    "Hierarki Konteks Question Bank: Menerapkan question_edit_contexts untuk mengenali token $course$, $category$, dan struktur bertingkat bank soal",
+    "Pertahankan Halaman Bank Soal Cloud: Setelah berhasil memasang soal via Cloud atau mengunggah XML lokal, halaman tidak lagi dialihkan ke status_peserta.php melainkan tetap berada di cloud_bank.php",
+    "Preservasi Kategori XML Moodle: Mengaktifkan catfromfile dan contextfromfile sehingga seluruh kategori dan subkategori butir soal XML otomatis terbuat utuh",
     "Upgrade Database Otomatis: Menyelesaikan migrasi skema database di latar belakang tanpa mengarahkan admin ke layar konfirmasi Moodle"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
