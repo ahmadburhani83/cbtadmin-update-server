@@ -1,14 +1,13 @@
 {
-  "version": "2.27.1",
-  "build": 2026112906,
+  "version": "2.27.2",
+  "build": 2026112907,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.27.1 (Perbaikan Kompatibilitas Parser Moodle XML)",
+  "name": "CBT Admin Nusantara v2.27.2 (Peredam Output HTML & Filter Kuis Spesifik Kursus)",
   "changelog": [
-    "Perbaikan Kompatibilitas Moodle XML: Mengatasi error 'Call to undefined method qformat_xml::setContext()' dengan penanganan kompatibilitas method_exists lintas versi Moodle (setContexts / context)",
-    "Perekaman Butir Soal Akurat: Menggunakan pelacakan ID butir soal pasca-impor berbasis database untuk memastikan semua soal masuk ke kuis tanpa bergantung pada get_questions()",
-    "Toleransi Kesalahan Slot Kuis: Memproteksi penambahan butir soal ke slot kuis dengan penanganan error mandiri per butir soal",
-    "Selektor Kuis Lintas Mapel: Menampilkan semua kuis di seluruh mata pelajaran dikelompokkan dengan rapi per kursus (optgroup) dan sinkronisasi otomatis"
+    "Peredaman Output HTML Moodle: Menambahkan isolasi output buffer (ob_start / ob_end_clean) untuk meredam notifikasi HTML bawaan Moodle seperti 'Parsing questions from import file' agar respon API tetap berupa JSON murni",
+    "Pilihan Kuis Spesifik Kursus: Mengembalikan dropdown 'Tambahkan ke Kuis yang Sudah Ada' agar hanya menampilkan daftar kuis yang ada di dalam kursus yang dipilih saja",
+    "Pembaruan Dinamis Kuis: Daftar kuis otomatis dimuat ulang sesuai kursus yang aktif dipilih pada pilihan nomor 1"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
