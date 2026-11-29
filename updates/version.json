@@ -1,13 +1,13 @@
 {
-  "version": "2.27.3",
-  "build": 2026112908,
+  "version": "2.28.0",
+  "build": 2026112909,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.27.3 (Perbaikan Sintaksis Handler Cloud Bank)",
+  "name": "CBT Admin Nusantara v2.28.0 (Upgrade Database Otomatis Tanpa Layar Konfirmasi)",
   "changelog": [
-    "Perbaikan Kritis HTTP 500: Menghapus duplikasi blok kurung tutup sintaks pada handler upload_local_xml di cloud_bank.php",
-    "Peredaman Output HTML: Isolasi ob_start & ob_end_clean untuk memastikan respon AJAX bersih 100% JSON",
-    "Filter Kuis Spesifik Kursus: Menampilkan daftar kuis hanya untuk kursus yang dipilih"
+    "Upgrade Database Otomatis (Zero-Click Database Upgrade): Saat klik 'Terapkan Pembaruan Sekarang', seluruh migrasi skema database Moodle untuk local_cbtadmin dan tema blue_boost langsung diselesaikan otomatis di latar belakang",
+    "Bypass Layar /admin/index.php: Memperbarui hash versi komponen (allversionshash) dan cache Moodle secara instan, sehingga admin tidak akan lagi diarahkan ke layar 'Upgrading to new version' atau 'Upgrade Moodle database now'",
+    "Auto-Heal Upgrade Tertunda: Setiap halaman CBT Admin secara proaktif mendeteksi dan menyelesaikan upgrade plugin yang tertunda tanpa gangguan bagi pengguna"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
