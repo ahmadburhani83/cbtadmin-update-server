@@ -974,73 +974,108 @@
       btnCancel.disabled = true;
 
       var total = bulkParsedItems.length;
-      var preparedItems = [];
+      var successCount = 0;
+      var failedCount = 0;
+      var errors = [];
 
       try {
         for (var i = 0; i < total; i++) {
           var item = bulkParsedItems[i];
           var fileObj = item.fileRef;
           var statusCell = document.getElementById('bulk-status-' + i);
+
           if (statusCell) {
-            statusCell.innerHTML = '<span class="text-blue-400 font-bold text-[10px]"><i class="fas fa-spinner fa-spin mr-1"></i>Proses...</span>';
+            statusCell.innerHTML = '<span class="text-blue-400 font-bold text-[10px]"><i class="fas fa-spinner fa-spin mr-1"></i>Mengunggah...</span>';
           }
 
-          var pct = Math.round(((i + 1) / (total * 2)) * 100);
+          var pct = Math.round((i / total) * 100);
           progressBar.style.width = pct + '%';
           progressPct.innerText = pct + '%';
-          progressStatus.innerText = 'Mempersiapkan (' + (i + 1) + '/' + total + '): ' + item.filename;
+          progressStatus.innerText = 'Mengunggah (' + (i + 1) + '/' + total + '): ' + item.filename;
 
-          var base64 = await readFileAsBase64(fileObj);
-          preparedItems.push({
-            filename: item.filename,
-            content: base64,
-            judul: item.judul,
-            jenjang: item.jenjang,
-            kelas: item.kelas,
-            mapel: item.mapel,
-            format: item.format,
-            semester: item.semester,
-            typeSoal: item.typeSoal,
-            tipe: item.typeSoal || (item.format === 'xml' ? 'Objektif' : 'Pilihan Ganda'),
-            jumlah_soal: parseInt(item.jumlah_soal) || 40,
-            waktu_menit: parseInt(item.waktu_menit) || 90,
-            sekolah: globalSekolah,
-            author: globalAuthor,
-            ukuran_mb: parseFloat((fileObj.size / (1024 * 1024)).toFixed(2)) || 0.05
-          });
-        }
+          // Batas ukuran serverless Vercel: 4.5 MB body (file biner maksimal ~3.2 MB karena Base64 expand 33%)
+          if (fileObj.size > 3.2 * 1024 * 1024) {
+            var errMsg = 'Ukuran berkas (' + (fileObj.size / (1024 * 1024)).toFixed(1) + ' MB) melebihi batas 3.2 MB per berkas Vercel Serverless';
+            if (statusCell) {
+              statusCell.innerHTML = '<span class="text-rose-400 font-bold text-[10px]" title="' + errMsg + '">❌ Terlalu besar</span>';
+            }
+            errors.push(item.filename + ': ' + errMsg);
+            failedCount++;
+            continue;
+          }
 
-        progressStatus.innerText = 'Mengunggah seluruh paket ke server cloud...';
-        progressBar.style.width = '75%';
-        progressPct.innerText = '75%';
+          try {
+            var base64 = await readFileAsBase64(fileObj);
 
-        var res = await fetch('/api/upload', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getStoredAuthToken() },
-          body: JSON.stringify({
-            items: preparedItems,
-            globalSekolah: globalSekolah,
-            globalAuthor: globalAuthor
-          })
-        });
+            var payload = {
+              filename: item.filename,
+              content: base64,
+              judul: item.judul,
+              jenjang: item.jenjang,
+              kelas: item.kelas,
+              mapel: item.mapel,
+              format: item.format,
+              semester: item.semester,
+              typeSoal: item.typeSoal,
+              tipe: item.typeSoal || (item.format === 'xml' ? 'Objektif' : 'Pilihan Ganda'),
+              jumlah_soal: parseInt(item.jumlah_soal) || 40,
+              waktu_menit: parseInt(item.waktu_menit) || 90,
+              sekolah: globalSekolah,
+              author: globalAuthor,
+              ukuran_mb: parseFloat((fileObj.size / (1024 * 1024)).toFixed(2)) || 0.05
+            };
 
-        var data = await res.json();
-        if (!res.ok) {
-          throw new Error(data.error || data.message || 'Gagal mengunggah berkas ke server');
+            var res = await fetch('/api/upload', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'Authorization': 'Bearer ' + getStoredAuthToken()
+              },
+              body: JSON.stringify(payload)
+            });
+
+            var text = await res.text();
+            var data;
+            try {
+              data = JSON.parse(text);
+            } catch (e) {
+              if (res.status === 413) {
+                throw new Error('Ukuran berkas melebihi kuota request serverless Vercel (4.5 MB)');
+              }
+              throw new Error('Respon server tidak valid (' + res.status + '): ' + text.substring(0, 100));
+            }
+
+            if (!res.ok) {
+              throw new Error(data.error || data.message || 'Gagal mengunggah berkas');
+            }
+
+            if (statusCell) {
+              statusCell.innerHTML = '<span class="text-emerald-400 font-bold text-[10px]">✅ Berhasil</span>';
+            }
+            successCount++;
+          } catch (fileErr) {
+            if (statusCell) {
+              statusCell.innerHTML = '<span class="text-rose-400 font-bold text-[10px]" title="' + fileErr.message + '">❌ Gagal</span>';
+            }
+            errors.push(item.filename + ': ' + fileErr.message);
+            failedCount++;
+          }
         }
 
         progressBar.style.width = '100%';
         progressPct.innerText = '100%';
-        progressStatus.innerText = 'Selesai!';
+        progressStatus.innerText = 'Selesai: ' + successCount + ' berhasil, ' + failedCount + ' gagal.';
 
-        for (var k = 0; k < total; k++) {
-          var sc = document.getElementById('bulk-status-' + k);
-          if (sc) sc.innerHTML = '<span class="text-emerald-400 font-bold text-[10px]">✅ Berhasil</span>';
+        var reportMsg = '🎉 Proses Selesai!\n' + successCount + ' berkas berhasil diunggah ke cloud.';
+        if (failedCount > 0) {
+          reportMsg += '\n\n⚠️ ' + failedCount + ' berkas gagal:\n- ' + errors.join('\n- ');
         }
+        alert(reportMsg);
 
-        alert('🎉 Selesai!\n' + (data.message || 'Semua berkas berhasil diunggah ke cloud!'));
-        closeModalBulkUpload();
-        loadCatalog();
+        if (successCount > 0) {
+          closeModalBulkUpload();
+          loadCatalog();
+        }
       } catch (err) {
         alert('❌ Terjadi kesalahan saat upload bulk:\n' + err.message);
       } finally {
@@ -1061,6 +1096,13 @@
         return;
       }
       var file = fileInp.files[0];
+
+      // Batas ukuran per berkas untuk Vercel Serverless
+      if (file.size > 3.2 * 1024 * 1024) {
+        alert('❌ Ukuran berkas (' + (file.size / (1024 * 1024)).toFixed(1) + ' MB) melebihi batas maksimal serverless Vercel (~3.2 MB per berkas).\nSilakan perkecil atau kompres berkas soal.');
+        return;
+      }
+
       var judul = document.getElementById('soal-judul').value.trim();
       var jenjang = document.getElementById('soal-jenjang').value;
       var kelas = document.getElementById('soal-kelas').value;
@@ -1102,7 +1144,17 @@
           })
         });
 
-        var result = await res.json();
+        var text = await res.text();
+        var result;
+        try {
+          result = JSON.parse(text);
+        } catch (e) {
+          if (res.status === 413) {
+            throw new Error('Ukuran berkas melebihi batas serverless Vercel (4.5 MB)');
+          }
+          throw new Error('Respon server tidak valid (' + res.status + '): ' + text.substring(0, 100));
+        }
+
         if (!res.ok) {
           throw new Error(result.error || result.message || 'Gagal mengunggah ke server');
         }
