@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "SMP9-BIN-XML-1",
+    "judul": "Kelas 9 - BIN Ganjil 2027 Objektif - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "9",
+    "mapel": "BIN Ganjil 2027 Objektif",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 8,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "ukuran_mb": 2.47,
+    "tanggal_rilis": "2026-11-29",
+    "author": "Tim Asesmen Nusantara"
+  }
+]
