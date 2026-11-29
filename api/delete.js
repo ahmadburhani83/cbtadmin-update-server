@@ -74,42 +74,128 @@ module.exports = async function handler(req, res) {
     const decoded = Buffer.from(catData.content.replace(/\s/g, ''), 'base64').toString('utf8');
     const existingItems = JSON.parse(decoded);
 
-    // 2. Filter out items
+    // 2. Identify items to delete & gather their physical file paths
+    const itemsToDelete = existingItems.filter(item => deleteSet.has(item.id));
     const remaining = existingItems.filter(item => !deleteSet.has(item.id));
-    const deletedCount = existingItems.length - remaining.length;
+    const deletedCount = itemsToDelete.length;
 
-    // 3. Commit updated catalog.json
-    const updatedBase64 = Buffer.from(JSON.stringify(remaining, null, 2), 'utf8').toString('base64');
+    // 3. Delete physical files from GitHub repository
+    const deletedFiles = [];
+    for (const item of itemsToDelete) {
+      if (item.file_path) {
+        try {
+          // Get the current sha of the file to delete
+          const fileRes = await fetch(
+            `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${item.file_path}?ref=${REPO_BRANCH}`,
+            {
+              headers: {
+                'Authorization': `token ${token}`,
+                'Accept': 'application/vnd.github.v3+json',
+                'User-Agent': 'CBTAdmin-Update-Serverless'
+              }
+            }
+          );
 
-    const saveRes = await fetch(
-      `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json`,
-      {
-        method: 'PUT',
-        headers: {
-          'Authorization': `token ${token}`,
-          'Content-Type': 'application/json',
-          'Accept': 'application/vnd.github.v3+json',
-          'User-Agent': 'CBTAdmin-Update-Serverless'
-        },
-        body: JSON.stringify({
-          message: `Hapus ${deletedCount} paket soal dari catalog.json via Vercel Serverless API`,
-          content: updatedBase64,
-          sha: catData.sha,
-          branch: REPO_BRANCH
-        })
+          if (fileRes.ok) {
+            const fileData = await fileRes.json();
+            if (fileData.sha) {
+              const delRes = await fetch(
+                `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${item.file_path}`,
+                {
+                  method: 'DELETE',
+                  headers: {
+                    'Authorization': `token ${token}`,
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/vnd.github.v3+json',
+                    'User-Agent': 'CBTAdmin-Update-Serverless'
+                  },
+                  body: JSON.stringify({
+                    message: `Hapus berkas fisik soal: ${item.file_path} via Vercel Serverless API`,
+                    sha: fileData.sha,
+                    branch: REPO_BRANCH
+                  })
+                }
+              );
+              if (delRes.ok) {
+                deletedFiles.push(item.file_path);
+              }
+            }
+          }
+        } catch (errDel) {
+          console.warn(`Gagal menghapus file fisik ${item.file_path}:`, errDel);
+        }
       }
-    );
+    }
 
-    if (!saveRes.ok) {
-      const errData = await saveRes.json().catch(() => ({}));
-      throw new Error(`Gagal menyimpan perubahan ke GitHub: ${errData.message || saveRes.statusText}`);
+    // 4. Commit updated catalog.json with retry loop
+    let catUpdated = false;
+    let lastCatErr = null;
+
+    for (let attempt = 0; attempt < 3; attempt++) {
+      // Re-fetch catalog to ensure fresh SHA
+      let currentCatSha = catData.sha;
+      if (attempt > 0) {
+        const freshCatRes = await fetch(
+          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json?ref=${REPO_BRANCH}&t=${Date.now()}`,
+          {
+            headers: {
+              'Authorization': `token ${token}`,
+              'Accept': 'application/vnd.github.v3+json',
+              'User-Agent': 'CBTAdmin-Update-Serverless'
+            }
+          }
+        );
+        if (freshCatRes.ok) {
+          const freshData = await freshCatRes.json();
+          currentCatSha = freshData.sha;
+          const curItems = JSON.parse(Buffer.from(freshData.content.replace(/\s/g, ''), 'base64').toString('utf8'));
+          const freshRemaining = curItems.filter(item => !deleteSet.has(item.id));
+          remaining.length = 0;
+          remaining.push(...freshRemaining);
+        }
+      }
+
+      const updatedBase64 = Buffer.from(JSON.stringify(remaining, null, 2), 'utf8').toString('base64');
+
+      const saveRes = await fetch(
+        `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json`,
+        {
+          method: 'PUT',
+          headers: {
+            'Authorization': `token ${token}`,
+            'Content-Type': 'application/json',
+            'Accept': 'application/vnd.github.v3+json',
+            'User-Agent': 'CBTAdmin-Update-Serverless'
+          },
+          body: JSON.stringify({
+            message: `Hapus ${deletedCount} paket soal dari catalog.json via Vercel Serverless API`,
+            content: updatedBase64,
+            sha: currentCatSha,
+            branch: REPO_BRANCH
+          })
+        }
+      );
+
+      if (saveRes.ok) {
+        catUpdated = true;
+        break;
+      } else {
+        const errData = await saveRes.json().catch(() => ({}));
+        lastCatErr = errData.message || saveRes.statusText;
+        await new Promise(r => setTimeout(r, 600));
+      }
+    }
+
+    if (!catUpdated) {
+      throw new Error(`Gagal menyimpan perubahan catalog.json ke GitHub: ${lastCatErr}`);
     }
 
     return res.status(200).json({
       success: true,
       deletedCount: deletedCount,
+      deletedFiles: deletedFiles,
       remainingCount: remaining.length,
-      message: `Berhasil menghapus ${deletedCount} paket soal dari katalog cloud.`
+      message: `Berhasil menghapus ${deletedCount} paket soal beserta berkas fisik di GitHub!`
     });
 
   } catch (error) {
