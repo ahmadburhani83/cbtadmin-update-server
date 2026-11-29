@@ -1,13 +1,13 @@
 {
-  "version": "2.27.2",
-  "build": 2026112907,
+  "version": "2.27.3",
+  "build": 2026112908,
   "theme_build": 2026112406,
   "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.27.2 (Peredam Output HTML & Filter Kuis Spesifik Kursus)",
+  "name": "CBT Admin Nusantara v2.27.3 (Perbaikan Sintaksis Handler Cloud Bank)",
   "changelog": [
-    "Peredaman Output HTML Moodle: Menambahkan isolasi output buffer (ob_start / ob_end_clean) untuk meredam notifikasi HTML bawaan Moodle seperti 'Parsing questions from import file' agar respon API tetap berupa JSON murni",
-    "Pilihan Kuis Spesifik Kursus: Mengembalikan dropdown 'Tambahkan ke Kuis yang Sudah Ada' agar hanya menampilkan daftar kuis yang ada di dalam kursus yang dipilih saja",
-    "Pembaruan Dinamis Kuis: Daftar kuis otomatis dimuat ulang sesuai kursus yang aktif dipilih pada pilihan nomor 1"
+    "Perbaikan Kritis HTTP 500: Menghapus duplikasi blok kurung tutup sintaks pada handler upload_local_xml di cloud_bank.php",
+    "Peredaman Output HTML: Isolasi ob_start & ob_end_clean untuk memastikan respon AJAX bersih 100% JSON",
+    "Filter Kuis Spesifik Kursus: Menampilkan daftar kuis hanya untuk kursus yang dipilih"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
