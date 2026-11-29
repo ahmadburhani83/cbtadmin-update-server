@@ -252,24 +252,6 @@
     "author": "Tim Asesmen Nusantara"
   },
   {
-    "id": "SMP9-BIN-KELAS-9-SAS-GANJIL-2026-2027-LENGKAP",
-    "judul": "Kelas 9 - Bahasa Indonesia - Semester Ganjil (Lengkap (PG & Essay))",
-    "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
-    "jenjang": "SMP",
-    "kelas": "9",
-    "mapel": "Bahasa Indonesia",
-    "format": "xml",
-    "sekolah": "ALL",
-    "jumlah_soal": 5,
-    "waktu_menit": 90,
-    "tipe": "Lengkap (PG & Essay)",
-    "file_path": "bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Lengkap.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Lengkap.xml",
-    "ukuran_mb": 2.47,
-    "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
-  },
-  {
     "id": "SMP9-BIN-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
     "judul": "Kelas 9 - Bahasa Indonesia - Semester Ganjil (Objektif (PG))",
     "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
