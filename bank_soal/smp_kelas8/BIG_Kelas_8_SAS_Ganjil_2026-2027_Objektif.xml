@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Inggris/Kelas_8/Pilihan Ganda</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the main idea of the text above?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The architectural history of King Hayam Wuruk at Bajang Ratu Temple</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>SMP Merdeka&#x27;s participation in a cultural parade celebrating Independence Day in Trowulan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A music competition between middle schools across Mojokerto</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>A waste management recycling project organized by the local government</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 2</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>How long did the carnival parade last, and how far the distance covered by the participants?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>3 hours and a distance of 3.0 kilometers</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>4 hours and a distance of 3.5 kilometers</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>5 hours and a distance of 4.0 kilometers</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2 hours and a distance of 2.5 kilometers</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on the numerical data in paragraph 3, how many students successfully completed the parade route?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>45 students</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>573 students</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>675 students</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>100 students</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the main function of the words &#x27;First&#x27;, &#x27;Next&#x27;, and &#x27;Finally&#x27; in paragraph 2?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>To show cause and effect relationships between two events</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>To describe the physical characteristics of Majapahit costumes</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>To indicate the chronological sequence of events during the parade</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>To compare the scores of different participating schools</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&#x27;SMP Merdeka sent a group of 45 students...&#x27; What is the base verb (Verb 1) of the underlined past verb &#x27;sent&#x27;?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Send</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sended</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sending</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sends</p><p>TEXT 2</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Why did the monkey and the rabbit refuse Ello&#x27;s friendship request at first?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Because Ello was too slow and lazy to travel through Pacet forest</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Because Ello&#x27;s large body size was not suitable for their daily habits and spaces</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Because Ello was rude and aggressive towards other forest creatures</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Because Ello did not belong to the pine forest community of Mojokerto</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which paragraph represents the &#x27;Orientation&#x27; of the narrative text above?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Paragraph 1, which introduces Ello, the setting in Pacet forest, and his quest for friends</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Paragraph 2, which describes the tiger attacking the forest animals</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Paragraph 3, which details Ello kicking the tiger away</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Paragraph 3, which highlights the moral lesson about true friendship</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on the numeracy details in Paragraph 2, how many animals had the tiger killed before Ello confronted him?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2 animals</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>4 animals</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>6 animals</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>25 animals</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 9</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which option best describes Ello&#x27;s character and emotional changes throughout the story?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Arrogant, cruel, and selfish</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Sad at first, but brave, helpful, and kind-hearted</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lazy, fearful, and quiet</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Greedy, foolish, and angry</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the main &#x27;Complication&#x27; in this narrative story?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ello lost his way while traveling to Trowulan Museum</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ello refused to talk to any animals in Pacet forest</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The rabbit stole food from the monkey&#x27;s tree house</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A fierce tiger attacked animals in the forest and threatened their lives</p><p>TEXT 3</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the primary purpose of the procedure poster posted by OSIS SMP Merdeka?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>To promote liquid soap products to students at school</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>To guide students on proper handwashing while conserving school water</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>To invite students to participate in an online gaming tournament</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>To report the school&#x27;s monthly utility bills to parents</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 12</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on the numerical data, how many liters of water were wasted daily before the poster campaign?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>120 liters</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>240 liters</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>360 liters</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1,200 liters</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 13</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Who is the main target audience for this procedural poster and social media post?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Professional plumbers in Mojokerto Regency</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tourists visiting historical sites in Trowulan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Environmental scientists across Indonesia</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Students and school community members of SMP Merdeka</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 14</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which comment from the Instagram post is classified as IRRELEVANT to the topic?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;Great tips! I will practice this at school.&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;Turning off the tap while soaping really saves a lot of water!&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>&#x27;Does anyone want to play Mobile Legends tonight?&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;Let&#x27;s save water together for a cleaner school environment!&#x27;</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 15</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is step 2 in the handwashing and water-saving procedure outlined in the text?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Turn on the tap briefly to rinse off soap bubbles</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Apply soap and scrub your hands thoroughly for 20 seconds</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dry your hands with a clean towel or cloth</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wet your hands and turn off the tap immediately</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Rina : &#x27;How _____ your study tour to Candi Bajang Ratu last Sunday, Doni?&#x27;<br/> Doni : &#x27;It _____ fantastic! We learned a lot about Majapahit history.&#x27;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>is / was</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>was / was</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>were / did</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>did / was</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 17</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which group contains ONLY the past form of irregular verbs?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Walked, Played, Cleaned, Cooked</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Went, Ate, Bought, Saw</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Visited, Joined, Participated, Studied</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Joined, Sang, Celebrated, Watched</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 18</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&#x27;We arrived at Trowulan Museum at 9:00 a.m. _____, we bought entrance tickets. _____, the tour guide explained the Majapahit artifacts.&#x27; Which pair of connectives best fits the sentences?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>First / Next</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Because / But</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Although / So</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Finally / Before</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 19</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In &#x27;The Ugly Duckling&#x27;, the young duckling felt _____ because the other animals teased him, but at the end, he turned into a _____ swan.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>happy / ugly</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>lonely / beautiful</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>brave / scared</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>excited / sad</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 20</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&#x27;There are many pieces plastic snack packaging scattered in our school yard after recess.&#x27;<br/>  What is the most appropriate opinion and solution for this issue?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;We should ignore the trash because it is not our responsibility.&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>&#x27;In my opinion, we should place separate trash bins and bring reusable lunch boxes.&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;I think plastic waste is harmless for our school plants.&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;We must close the school canteen permanently.&#x27;</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Inggris/Kelas_8/Pilihan Ganda Kompleks</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 21 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on Text 1 (Mojokerto Cultural Carnival at Trowulan), which statements are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>The parade route was 3.5 kilometers long, from Bajang Ratu Temple to Majapahit  Museum.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>SMP Merdeka won 1st prize with a perfect score of 100 points.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>The carnival was held in Pacet pine forest area.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>A delegation of 45 students represented SMP Merdeka in traditional Majapahit costumes.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 22 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Read the following sentences. Which sentences use the CORRECT Simple Past Tense structure?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>We swimmed in the pool near Pacet hot springs last Sunday.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Yesterday, my family visited Candi Brahu in Trowulan.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>The students joined the Independence Day games at school two days ago.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>She didn&#x27;t went to school yesterday because of fever.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 23 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on Text 2 (An Elephant and His Friends in the Forests of Pacet), which character traits accurately describe Ello the Elephant?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Brave and protective when smaller animals were threatened by the tiger.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Cowardly and ran away into the forest to hide.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Kind-hearted and willing to help others despite being rejected initially.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Cruel and arrogant towards the forest community.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 24 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on Text 3 (Green School Movement at SMP Merdeka), which of the following social media comments are RELEVANT to the post topic?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>&#x27;Does anyone have an extra English notebook I can borrow?</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>&#x27;I will always turn off the tap while scrubbing my hands with soap.&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>&#x27;What time does the volleyball match start this afternoon?&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>&#x27;This is a fantastic campaign to stop water waste in our school!&#x27;</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 25 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following components belong to the generic structure of a RECOUNT TEXT?</p><p>Instructions:</p><p>Determine whether the statements below are TRUE or FALSE based on your understanding of the text and English language concepts!</p><p>Answer the following questions correctly!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Orientation</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Series of Events</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Complication</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>Description</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Inggris/Kelas_8/Benar Salah</text>
+    </category>
+  </question>
+  <question type="truefalse">
+    <name><text>No 26 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a Recount Text, the &#x27;Orientation&#x27; section introduces who was involved, where the event took place, and when it happened.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 27 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on Text 3, turning off the water tap while soaping hands for 20 seconds is an effective way to save school water.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 28 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The past verbs &#x27;walked&#x27;, &#x27;played&#x27;, and &#x27;cleaned&#x27; are examples of Irregular Verbs because their base forms change completely.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 29 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An effective procedure poster must include a clear heading, step-by-step visual illustrations, and concise imperative verbs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 30 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In &#x27;The Ugly Duckling&#x27; story, the duckling turned into a beautiful swan because he did daily workouts at the gym.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+</quiz>
