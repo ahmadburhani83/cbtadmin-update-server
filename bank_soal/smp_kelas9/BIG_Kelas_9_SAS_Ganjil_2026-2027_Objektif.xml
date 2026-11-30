@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Inggris/Kelas_9/Pilihan Ganda</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the scientific name of the proboscis monkey?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Gorilla beringei</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pongo pygmaeus</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Nasalis larvatus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Rhinoplax vigil</p><p>The text</p><p>The Proboscis Monkey</p><p>The proboscis monkey is a unique animal that lives on the island of Borneo. In Indonesia, it is commonly called bekantan. Its scientific name is Nasalis larvatus.</p><p>The proboscis monkey has a long nose, especially the male. It has reddish-brown fur on its body and a white or gray face. It also has a long tail that helps it balance when moving among trees.</p><p>Proboscis monkeys usually live in mangrove forests, riverine forests, and swamp forests. They are good swimmers and can move quickly through the trees. However, their habitat is threatened by deforestation and human activities.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 2</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statement describes the physical characteristics of the proboscis monkey?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>It has a short nose and short tail</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>It has a long nose and a long tail</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>It has black fur and small ears</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>It has wings and a long beak.</p><p>The text</p><p>The Proboscis Monkey</p><p>The proboscis monkey is a unique animal that lives on the island of Borneo. In Indonesia, it is commonly called bekantan. Its scientific name is Nasalis larvatus.</p><p>The proboscis monkey has a long nose, especially the male. It has reddish-brown fur on its body and a white or gray face. It also has a long tail that helps it balance when moving among trees.</p><p>Proboscis monkeys usually live in mangrove forests, riverine forests, and swamp forests. They are good swimmers and can move quickly through the trees. However, their habitat is threatened by deforestation and human activities.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where do proboscis monkeys usually live?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>In deserts and grasslands</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>In mountains and dry forests</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>In mangrove, riverine, and swamp forests.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>In cities and agricultural areas.</p><p>The text</p><p>The Proboscis Monkey</p><p>The proboscis monkey is a unique animal that lives on the island of Borneo. In Indonesia, it is commonly called bekantan. Its scientific name is Nasalis larvatus.</p><p>The proboscis monkey has a long nose, especially the male. It has reddish-brown fur on its body and a white or gray face. It also has a long tail that helps it balance when moving among trees.</p><p>Proboscis monkeys usually live in mangrove forests, riverine forests, and swamp forests. They are good swimmers and can move quickly through the trees. However, their habitat is threatened by deforestation and human activities.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which phrase is the best noun group to describe the proboscis monkey?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Monkey long nose</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A unique Indonesian animal</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Animal uniquely Indonesia</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>An Indonesia unique</p><p>The text</p><p>Orangutans and Gorillas</p><p>Orangutans and gorillas are both great apes. Orangutans are native to Indonesia and Malaysia, while gorillas naturally live in Africa. Orangutans usually have reddish-brown hair, while gorillas generally have dark hair.</p><p>Both animals have strong arms and live mainly in forests. However, they have different lifestyles. Orangutans spend much of their time in trees, while gorillas usually spend more time on the ground. Orangutans are also generally more solitary, whereas gorillas often live in groups called troops.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is one similarity between orangutans and gorillas?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>They both live naturally in Africa.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>They both have strong arms and live mainly in forests.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>They both spend most of their time in trees.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>They both have reddish-brown hair.</p><p>The text</p><p>Orangutans and Gorillas</p><p>Orangutans and gorillas are both great apes. Orangutans are native to Indonesia and Malaysia, while gorillas naturally live in Africa. Orangutans usually have reddish-brown hair, while gorillas generally have dark hair.</p><p>Both animals have strong arms and live mainly in forests. However, they have different lifestyles. Orangutans spend much of their time in trees, while gorillas usually spend more time on the ground. Orangutans are also generally more solitary, whereas gorillas often live in groups called troops.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on the text, which statement correctly compares orangutans and gorillas?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Orangutans usually live in groups, while gorillas are solitary.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Orangutans live in Africa, while gorillas live in Indonesia.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Orangutans spend more time in trees, while gorillas spend more time on the ground.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Orangutans and gorillas have exactly the same lifestyle.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The orangutan uses ... long arms to move from one tree to another.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>His</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Its</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Their</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Our</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gorillas ... strong bodies and powerful arms.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Has</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Having</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Have</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Is</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 9</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Choose the correct passive voice sentence.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>People hunt the parrot illegally</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The parrot hunts people illegally</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>The parrot is hunted illegally.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>People are hunted by the parrot.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which verb correctly completes the sentence?</p><p>“Last holiday, my family and I ... Malang.”</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Visit</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Visits</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Visiting</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Visited</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which sentence is the correct negative form?</p><p>“I visited the museum.”</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>I did not visited the museum</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>I did not visit the museum</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>I do not visited the museum.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>I was not visit the museum.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 12</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Choose the correct sentence.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>While I was walk to school, it started to rain.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>While I was walking to school, it started to rain.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>While I was walk to school, it started to raining.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>While I walking to school, it starts to rain.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 13</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Choose the best connector.</p><p>“ ... we arrived at the hotel, we checked in at the reception desk.”</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Before</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>After</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>While</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Once</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 14</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Choose the best sentence.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>After we arrived at the airport, we collected our luggage.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>After we arrived at the airport, we collect our luggage.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>After we arrive at the airport, we collected our luggage.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>After we arriving at the airport, we collected our luggage.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 15</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Read the text below.</p><p>A Visit to a Traditional Market</p><p>Last Saturday, my mother and I went to a traditional market near our house. We wanted to buy some fresh vegetables and fruit.</p><p>When we arrived, the market was very crowded. We bought vegetables, fish, and some oranges. Then, we stopped at a small food stall and had breakfast.</p><p>We went home at around nine o&#x27;clock. I enjoyed the trip because I learned how to choose fresh vegetables.</p><p>Which paragraph is the orientation of the text?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Paragraph 1</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Paragraph 2</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Paragraph 3</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>All paragraphs</p><p>Read the story below.</p><p>The Magic Door</p><p>One evening, Lina was walking through an old forest. Suddenly, she found a mysterious golden door between two large trees.</p><p>She opened the door and entered a magical kingdom. There, she met a small dragon. The dragon told her that the kingdom was in danger because a dark wizard had stolen the magic crystal.</p><p>Lina and the dragon searched for the crystal. Finally, they found it in the wizard&#x27;s castle and returned it to the kingdom.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which event happened first?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lina returned the magic crystal</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lina found the magic crystal</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Lina found a mysterious golden door.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lina met the dark wizard.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 17</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Read the text below.</p><p>A young prince named Arman lived in a magical kingdom. One day, a giant bird stole the kingdom&#x27;s golden crown. Arman wanted to get the crown back. He followed the bird to a dark mountain. With the help of a magical horse, he reached the bird&#x27;s nest and recovered the crown. He then returned it to the king.</p><p>What was the main problem in the story?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Arman lost his magical horse</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>A giant bird stole the kingdom&#x27;s golden crown</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Arman could not find the dark mountain.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The king refused to help Arman.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 18</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Read the text below.</p><p>Once upon a time, a girl named Mira lived in a small village near an enchanted forest. One day, she entered the forest and found a magical stone.</p><p>Suddenly, a giant wolf appeared and chased Mira. She ran as fast as she could, but the wolf followed her everywhere.</p><p>Fortunately, Mira found a magic tree. The tree gave her a magic shield. With the shield, she protected herself and escaped from the wolf.</p><p>Which paragraph contains the complication?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The first paragraph</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>The second paragraph</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The third paragraph.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The first and third paragraphs.</p><p>Read the story below.</p><p>The Little Wizard</p><p>Leo was a young wizard who lived in a peaceful village. Although he was still young, he wanted to help people with his magic.</p><p>One day, a terrible storm came to the village. Strong winds damaged many houses, and the villagers were frightened. Leo used his magic to protect the houses and stop the strong wind.</p><p>After the storm ended, the villagers thanked Leo for helping them. Leo realized that magic was not only about power but also about helping others.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 19</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What can we infer about Leo from the story?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>He was selfish and did not care about others</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>He was afraid to use his magic</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>He wanted to destroy the village.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>He was young but willing to help the villagers.</p><p>Read the beginning of story.</p><p>The Lost Princess</p><p>Princess Elara lived in a beautiful kingdom surrounded by a magical forest. One morning, she went into the forest to pick some flowers. Unfortunately, she lost her way and could not find the road home.</p><p>She walked for several hours and finally saw a small cottage. An old woman lived there. The woman offered Elara some food and showed her a secret path leading back to the kingdom.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 20</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which ending is the most appropriate resolution for the story?</p><p>The text</p><p>The Javan Rhinoceros</p><p>The Javan rhinoceros, also called the Sunda rhinoceros, is one of the rarest large mammals in the world. Its scientific name is Rhinoceros sondaicus. It has a greyish skin with several folds around its neck, shoulders, and legs. An adult Javan rhinoceros can have a single horn on its nose. Unlike the male, the female usually has a smaller horn or sometimes no visible horn.</p><p>Javan rhinoceroses live in tropical rainforests, especially in areas with dense vegetation, mud wallows, and sources of water. They mainly eat leaves, young shoots, twigs, and fallen fruits. They use their strong lips to pull leaves and branches from plants.</p><p>Javan rhinoceroses are generally solitary animals. They spend much of their time looking for food and moving through the forest. Mud wallows are important because they help the animals cool their bodies and protect their skin.</p><p>The population of the Javan rhinoceros is seriously threatened by habitat loss and other human activities. Because of their very small population, they need strong protection and conservation efforts. Their natural habitat must be protected so that the species can survive in the future.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Elara decided to stay in the forest forever and never returned home.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Elara followed the secret path and finally returned safely to the kingdom.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Elara entered another forest and became lost again.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Elara destroyed the old woman&#x27;s cottage.</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Inggris/Kelas_9/Pilihan Ganda Kompleks</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 21 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which physical characteristics of the Javan rhinoceros are mentioned in the text?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>It has greyish skin with several folds</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>An adult can have a single horn on its nose</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>It has bright blue skin</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>It has two large horns on its head</p><p>The text</p><p>The Javan Rhinoceros</p><p>The Javan rhinoceros, also called the Sunda rhinoceros, is one of the rarest large mammals in the world. Its scientific name is Rhinoceros sondaicus. It has a greyish skin with several folds around its neck, shoulders, and legs. An adult Javan rhinoceros can have a single horn on its nose. Unlike the male, the female usually has a smaller horn or sometimes no visible horn.</p><p>Javan rhinoceroses live in tropical rainforests, especially in areas with dense vegetation, mud wallows, and sources of water. They mainly eat leaves, young shoots, twigs, and fallen fruits. They use their strong lips to pull leaves and branches from plants.</p><p>Javan rhinoceroses are generally solitary animals. They spend much of their time looking for food and moving through the forest. Mud wallows are important because they help the animals cool their bodies and protect their skin.</p><p>The population of the Javan rhinoceros is seriously threatened by habitat loss and other human activities. Because of their very small population, they need strong protection and conservation efforts. Their natural habitat must be protected so that the species can survive in the future.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 22 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which TWO phrases from the text are noun groups?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>“can survive”</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>“looking for”</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>“the rarest large mammals</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>“tropical rainforests”</p><p>The text</p><p>The Javan Rhinoceros</p><p>The Javan rhinoceros, also called the Sunda rhinoceros, is one of the rarest large mammals in the world. Its scientific name is Rhinoceros sondaicus. It has a greyish skin with several folds around its neck, shoulders, and legs. An adult Javan rhinoceros can have a single horn on its nose. Unlike the male, the female usually has a smaller horn or sometimes no visible horn.</p><p>Javan rhinoceroses live in tropical rainforests, especially in areas with dense vegetation, mud wallows, and sources of water. They mainly eat leaves, young shoots, twigs, and fallen fruits. They use their strong lips to pull leaves and branches from plants.</p><p>Javan rhinoceroses are generally solitary animals. They spend much of their time looking for food and moving through the forest. Mud wallows are important because they help the animals cool their bodies and protect their skin.</p><p>The population of the Javan rhinoceros is seriously threatened by habitat loss and other human activities. Because of their very small population, they need strong protection and conservation efforts. Their natural habitat must be protected so that the species can survive in the future.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 23 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statements correctly describe the threats and conservation of the Javan rhinoceros?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Habitat loss threatens the survival of the Javan rhinoceros.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Its natural habitat needs to be protected through conservation efforts.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>A large population makes the species difficult to protect.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>The animal is threatened because it eats too many plants.</p><p>The text</p><p>A Memorable Trip to Semarang</p><p>Last month, my classmates and I went to Semarang for a school trip. We left school early in the morning because our first destination was quite far away. Everyone was excited about the trip.</p><p>When we arrived at the first destination, our teacher gave us some instructions. While we were listening to our teacher, some students were taking pictures of the beautiful scenery. After the teacher finished explaining the activities, we explored the area in small groups.</p><p>At lunchtime, we ate together in a small restaurant. After lunch, we continued our journey to a nearby “Lawang Sewu” museum. Before we entered the museum, our teacher divided us into several groups. We learned many interesting things about local history.</p><p>On the way home, it suddenly started to rain. While the bus was moving slowly, we saw many people running to find shelter. Fortunately, the rain stopped before we arrived at school.</p><p>Although we were tired, we were very happy. The trip gave us a memorable experience, and I hope we can have another school trip next year.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 24 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statements describe the orientation of the text above?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>The students learned about local history in a museum.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>The rain stopped before they arrived at school.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>The writer went to Semarang with classmates.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>The trip happened last month.</p><p>A Memorable Trip to Semarang</p><p>Last month, my classmates and I went to Semarang for a school trip. We left school early in the morning because our first destination was quite far away. Everyone was excited about the trip.</p><p>When we arrived at the first destination, our teacher gave us some instructions. While we were listening to our teacher, some students were taking pictures of the beautiful scenery. After the teacher finished explaining the activities, we explored the area in small groups.</p><p>At lunchtime, we ate together in a small restaurant. After lunch, we continued our journey to a nearby “Lawang Sewu” museum. Before we entered the museum, our teacher divided us into several groups. We learned many interesting things about local history.</p><p>On the way home, it suddenly started to rain. While the bus was moving slowly, we saw many people running to find shelter. Fortunately, the rain stopped before we arrived at school.</p><p>Although we were tired, we were very happy. The trip gave us a memorable experience, and I hope we can have another school trip next year.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 25 (PG Kompleks)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which events happened after the students arrived at the first destination?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>The teacher gave them some instructions.</p>]]></text>
+    </answer>
+    <answer fraction="50.0" format="html">
+      <text><![CDATA[<p>Some students took pictures while listening to the teacher.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>They immediately went home.</p><p>Read the text carefully then decide whether the statements are “True” or “False”.</p><p>The text</p><p>Bekantan, or the long-nosed monkey, is a reddish-brown arboreal Old World monkey with an unusually large nose. Its scientific name is Nasalis larvatus. Bekantans are endemic to the Southeast Asian island of Borneo. Unfortunately, these reddish-brown primates are facing habitat loss due to massive deforestation and forest fires.</p>]]></text>
+    </answer>
+    <answer fraction="-50.0" format="html">
+      <text><![CDATA[<p>They entered the museum before lunch.</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Inggris/Kelas_9/Benar Salah</text>
+    </category>
+  </question>
+  <question type="truefalse">
+    <name><text>No 26 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The scientific name of Bekantan is Pongo pygmaeus.  “True” or “False”.</p><p>The text</p><p>Bekantan, or the long-nosed monkey, is a reddish-brown arboreal Old World monkey with an unusually large nose. Its scientific name is Nasalis larvatus. Bekantans are endemic to the Southeast Asian island of Borneo. Unfortunately, these reddish-brown primates are facing habitat loss due to massive deforestation and forest fires.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 27 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Massive deforestation is one of the main threats facing these reddish-brown primates.</p><p>“True” or “False”.</p><p>Read the the sentence below.</p><p>Gorilla and Orangutan are large primates. A gorilla have a larger and heavier body than an orangutan, but both of them share similar physical characteristics.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 28 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The sentence above uses the correct form of the verb &quot;have&quot;.    “True” or “False”.</p><p>Text for question number 29.</p><p>Last month, my family and I went to Pangandaran Beach. We departed early in the morning by car. When we arrived, the weather was sunny, and we played in the water all day long. We did not feel tired because we were so happy.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 29 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The writer and their family went to the beach by motorcycle last week.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 30 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Direct Question  : “Where is the magic fountain?&quot; asked the knight.</p><p>Indirect Question  : The knight asked where the magic fountain was.</p><p>The Indirect Question above is correctly formed from its Direct Question.</p><p>D. Answer the following questions correctly!</p><p>The text</p><p>An Unforgettable Camping Trip</p><p>Last month, my class went on an outdoor adventure trip to Mount Bromo. We arrived at the campsite late in the afternoon and immediately pitched our tents before darkness fell.</p><p>While we were preparing dinner over a small campfire, a sudden heavy rain started to fall. Everyone panicked and ran to take shelter in the main wooden hall. Unfortunately, I realized that my backpack was still outside near the fire. As soon as the rain stopped, I rushed back to get my bag, but my clothes and sleeping bag were already soaked. Despite the cold night and wet gear, my friends shared their spare blankets with me, and we spent the rest of the night drinking hot chocolate and telling scary stories.</p><p>It was a challenging night, but I learned the importance of teamwork and friendship. It became one of the most memorable journeys of my middle school years.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>false</text>
+    </answer>
+  </question>
+</quiz>
