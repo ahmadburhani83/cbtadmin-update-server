@@ -1,13 +1,14 @@
 {
-  "version": "2.28.4",
-  "build": 2026112913,
+  "version": "2.28.5",
+  "build": 2026113001,
   "theme_build": 2026112406,
-  "release_date": "2026-11-29",
-  "name": "CBT Admin Nusantara v2.28.4 (Fix Sakelar Notifikasi Pelanggaran & Dynamic Sidebar)",
+  "release_date": "2026-11-30",
+  "name": "CBT Admin Nusantara v2.28.5 (All-in-One Auto-Installer Bundle)",
   "changelog": [
-    "Perbaikan Penuh Tombol Sakelar Notifikasi: Memperbaiki aksi AJAX PARAM_ALPHANUMEXT di release_token.php sehingga tombol ON / OFF aktif sempurna",
-    "Versi Dinamis Sidebar: Menghilangkan teks v2.19 lama di bawah tombol Logout CBT Admin dan menampilkan versi riil sistem",
-    "Peningkatan Ketahanan OTA Updater: Optimalisasi proses penulisan berkas dan mitigasi batasan izin sistem operasi"
+    "Bundle Otomatis Tema blue_boost: Cukup pasang 1 file ZIP cbtadmin, tema blue_boost akan otomatis terpasang dan aktif di Moodle",
+    "Inisialisasi Lingkungan Otomatis: Pendaftaran aturan sudoers dan izin Linux (chown/chmod) secara otomatis tanpa setting manual",
+    "Konfigurasi Otomatis GitHub Cloud: Default repo langsung aktif sehingga pembaruan sistem langsung siap digunakan",
+    "Kompatibilitas Universal Moodle: blue_boost mendukung Moodle 3.5 hingga 4.x tanpa kendala dependensi"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
