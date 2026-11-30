@@ -1,16 +1,16 @@
 {
-  "version": "2.29.0",
-  "build": 2026120101,
+  "version": "2.30.0",
+  "build": 2026120102,
   "theme_build": 2026112406,
   "release_date": "2026-12-01",
-  "name": "CBT Admin Nusantara v2.29.0 (Pratinjau Soal Cloud XML)",
+  "name": "CBT Admin Nusantara v2.30.0 (Fitur Edit Soal di Pratinjau XML)",
   "changelog": [
-    "Pratinjau Soal XML Interaktif: Tombol Pratinjau untuk melihat seluruh butir soal XML sebelum dipasang ke Moodle",
-    "Dukungan Semua Tipe Soal: Parsing otomatis Pilihan Ganda, Benar/Salah, Uraian/Esai, Menjodohkan, Isian Angka, dan Jawaban Pendek",
-    "Render Gambar Base64 Mandiri: Gambar dan diagram di dalam soal tampil langsung secara visual tanpa perlu ekstraksi ke server",
-    "Toggle Kunci Jawaban: Dilengkapi tombol sembunyikan/tampilkan kunci jawaban dan pedoman penskoran/bobot nilai",
-    "Pasang Cepat Langsung dari Modal: Tombol aksi langsung dari modal pratinjau untuk memasang paket soal ke course yang dipilih",
-    "Real-Time GitHub API Sync: Tetap menggunakan Contents API resmi untuk bypass cache CDN seketika"
+    "Edit Soal Langsung di Pratinjau: Setiap butir soal XML dapat diedit langsung judulnya, bobot skornya, teks pertanyaannya, dan pilihan jawabannya sebelum dipasang ke Moodle",
+    "Pengubah Kunci Jawaban Interaktif: Tombol radio fleksibel untuk memindahkan atau menentukan opsi kunci jawaban benar (100%)",
+    "Tambah & Hapus Opsi Jawaban: Fleksibilitas menambah opsi baru (E, F, dll) atau menghapus opsi yang tidak diinginkan",
+    "Hapus Butir Soal: Tombol hapus butir soal individual langsung dari modal pratinjau lengkap dengan penomoran ulang otomatis",
+    "Generator Moodle XML Otomatis: Hasil editan otomatis dikonversi kembali ke format standar Moodle XML saat dipasang ke kuis/course",
+    "Unduh XML Hasil Edit: Tombol unduh berkas XML yang telah diedit langsung ke komputer sebagai arsip lokal"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
