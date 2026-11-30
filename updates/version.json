@@ -1,13 +1,13 @@
 {
-  "version": "2.28.7",
-  "build": 2026113003,
+  "version": "2.28.8",
+  "build": 2026113004,
   "theme_build": 2026112406,
   "release_date": "2026-11-30",
-  "name": "CBT Admin Nusantara v2.28.7 (Uji Coba Pembaruan 1-Klik Browser & Izin www-data)",
+  "name": "CBT Admin Nusantara v2.28.8 (Perbaikan Validasi Pembaruan Otomatis)",
   "changelog": [
-    "Uji Coba Pembaruan 1-Klik Browser: Menguji pembaruan sistem langsung via browser setelah penyesuaian hak akses www-data",
-    "Filter Kategori Course: Dropdown filter kategori pada modal pasang soal XML/MBZ dan upload soal mandiri",
-    "Bundle Otomatis Tema blue_boost: Installer otomatis yang mendeteksi dan mengaktifkan tema secara instan"
+    "Perbaikan Deteksi Validasi Berkas: Mengatasi bug pembacaan version.php yang sebelumnya selalu menghasilkan peringatan Permission Denied palsu",
+    "Pembaruan 1-Klik Browser 100% Akurat: Memastikan hasil eksekusi pembaruan terbaca sukses secara nyata",
+    "Filter Kategori Course: Dropdown filter kategori pada modal pasang bank soal XML dan MBZ"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
