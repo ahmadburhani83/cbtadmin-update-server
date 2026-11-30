@@ -1,13 +1,14 @@
 {
-  "version": "2.28.8",
-  "build": 2026113004,
+  "version": "2.28.9",
+  "build": 2026113005,
   "theme_build": 2026112406,
   "release_date": "2026-11-30",
-  "name": "CBT Admin Nusantara v2.28.8 (Perbaikan Validasi Pembaruan Otomatis)",
+  "name": "CBT Admin Nusantara v2.28.9 (Sinkronisasi Bank Soal Cloud Real-Time)",
   "changelog": [
-    "Perbaikan Deteksi Validasi Berkas: Mengatasi bug pembacaan version.php yang sebelumnya selalu menghasilkan peringatan Permission Denied palsu",
-    "Pembaruan 1-Klik Browser 100% Akurat: Memastikan hasil eksekusi pembaruan terbaca sukses secara nyata",
-    "Filter Kategori Course: Dropdown filter kategori pada modal pasang bank soal XML dan MBZ"
+    "Bank Soal Cloud Real-Time: Sinkronisasi katalog langsung via GitHub Contents API tanpa jeda CDN cache (0 detik)",
+    "Anti-Cache HTTP & Tombol Refresh: Memastikan soal yang baru diunggah di Vercel langsung terbaca seketika di CBT Klien",
+    "Filter Kategori Course: Dropdown pemilihan kategori course pada modal pasang bank soal XML dan MBZ",
+    "Perbaikan Validasi Pembaruan: Pengecekan build berkas akurat langsung dari disk"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
