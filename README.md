@@ -40,5 +40,17 @@ cbtadmin-update-server/
      curl -sSL https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/update_cbt.sh -o /root/update_cbt.sh && chmod +x /root/update_cbt.sh && /root/update_cbt.sh --online
      ```
 
+## 🔐 Konfigurasi Hak Akses Web Server (`www-data`) untuk Pembaruan 1-Klik Browser
+
+Agar fitur tombol **"⚡ Terapkan Pembaruan Sekarang"** di browser dapat mengunduh dan menimpa berkas secara mandiri tanpa terhalang *Permission Denied*, jalankan perintah ini **1 kali saja** di terminal server Linux:
+
+```bash
+sudo chown -R www-data:www-data /home/ujian/www/moodle/local/cbtadmin /home/ujian/www/moodle/theme/blue_boost && sudo chmod -R 775 /home/ujian/www/moodle/local/cbtadmin /home/ujian/www/moodle/theme/blue_boost && echo "www-data ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/cbtadmin && sudo chmod 0440 /etc/sudoers.d/cbtadmin
+```
+
+> **Catatan Penting:** 
+> - Perintah di atas menyerahkan izin kepemilikan folder plugin kepada user web server (`www-data`).
+> - Cukup dijalankan **satu kali saja seumur hidup**. Pembaruan versi selanjutnya di masa depan langsung cukup mengklik tombol di browser tanpa perlu membuka terminal lagi.
+
 ---
 *(c) 2026 Asesmen Nusantara - CBT Admin Platform*

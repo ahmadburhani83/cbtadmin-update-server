@@ -1,13 +1,13 @@
 {
-  "version": "2.28.6",
-  "build": 2026113002,
+  "version": "2.28.7",
+  "build": 2026113003,
   "theme_build": 2026112406,
   "release_date": "2026-11-30",
-  "name": "CBT Admin Nusantara v2.28.6 (Filter Kategori Course pada Pasang Soal)",
+  "name": "CBT Admin Nusantara v2.28.7 (Uji Coba Pembaruan 1-Klik Browser & Izin www-data)",
   "changelog": [
-    "Fitur Filter Kategori Course: Memudahkan pemilihan kursus tujuan dengan dropdown filter kategori di modal pasang bank soal XML dan MBZ",
-    "Pencarian Kursus Lebih Cepat: Menampilkan jumlah kursus per kategori dan nama kategori di samping nama kursus",
-    "Bundle Otomatis Tema blue_boost: Sekali pasang langsung mengaktifkan cbtadmin dan tema blue_boost secara otomatis"
+    "Uji Coba Pembaruan 1-Klik Browser: Menguji pembaruan sistem langsung via browser setelah penyesuaian hak akses www-data",
+    "Filter Kategori Course: Dropdown filter kategori pada modal pasang soal XML/MBZ dan upload soal mandiri",
+    "Bundle Otomatis Tema blue_boost: Installer otomatis yang mendeteksi dan mengaktifkan tema secara instan"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
