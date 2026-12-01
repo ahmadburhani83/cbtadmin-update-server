@@ -1,5 +1,23 @@
 [
   {
+    "id": "SMP9-IPS-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
+    "judul": "Kelas 9 - IPS Ganjil 2027 Essay - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "9",
+    "mapel": "IPS Ganjil 2027 Essay",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 5,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas9/IPS_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/IPS_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "ukuran_mb": 0.01,
+    "tanggal_rilis": "2026-12-01",
+    "author": "Tim Asesmen Nusantara"
+  },
+  {
     "id": "SMP8-IPS-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
     "judul": "Kelas 8 - IPS Ganjil 2027 Objektif - Ganjil - Objektif",
     "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
