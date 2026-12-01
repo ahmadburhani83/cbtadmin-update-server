@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/IPS/Kelas_7/Pilihan Ganda</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 01</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Keluarga Pak Rudi berencana membeli rumah. Mereka memilih perumahan yang dekat dengan sekolah anak, pasar, rumah sakit, dan memiliki akses jalan yang mudah. Meskipun terdapat perumahan lain yang lebih murah, lokasi tersebut lebih jauh dari berbagai fasilitas.</p><p>Pertimbangan utama keluarga Pak Rudi dalam memilih tempat tinggal adalah ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kondisi sosial masyarakat</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Keindahan Pemandangan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Aksesibilitas terhadap fasilitas dan transportasi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kesamaan pekerjaaan masyarakat setempat</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 02</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Mengetahui lokasi suatu wilayah sangat diperlukan ketika pemerintah akan membangun jalan, sekolah, rumah sakit, dan fasilitas umum lainnya. Informasi lokasi membantu menentukan pembangunan agar sesuai dengan kondisi dan kebutuhan wilayah.</p><p>Mengapa informasi lokasi penting dalam perencanaan pembangunan?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Untuk membandingkan harga tanah sebelum membangun Gedung di wilayah tersebut</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Untuk membantu menentukan pembangunan yang tepat sesuai kondisi wilayah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Supaya lebih mudah membuat peta dalam proses pembangunan gedung</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Untuk membantu mengetahui kebiasaan masyarakat setempat dalam kehidupan sehari – hari</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 03</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Daerah pesisir di Provinsi Lampung menghasilkan banyak ikan laut segar, sementara daerah pegunungan di Jawa Tengah menghasilkan sayur-mayur dalam jumlah besar. Kedua daerah ini melakukan pertukaran hasil produksi melalui jalur darat dan laut untuk memenuhi kebutuhan masing-masing. Interaksi antara Lampung dan Jawa Tengah tersebut terjadi karena ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kesamaan budaya dan Bahasa</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Perbedaan hasil produksi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Keinginan untuk melakukan pariwisata</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Letak geografis yang sama</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 04</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Kenampakan alam seperti Laut biasanya dimanfaatkan masyarakat untuk kegiatan ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Penangkapan ikan laut</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Perdagangan hasil tani</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pertanian dan perkebunan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menanam sawit</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 05</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Kota besar seperti Surabaya, Jakarta, dan Bandung mempunyai pencemaran udara yang cukup tinggi karena aktivitas penduduknya yang cukup banyak menggunakan kendaraan bermotor. Sebaliknya di pedesaan pencemarannya rendah karena aktivitas penduduknya yang cenderung sedikit menggunakan kendaraan bermotor dalam aktivitas sehari-harinya. Kesimpulan berdasarkan ilustrasi diatas adalah…</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kota kota metropolitan mempunyai sumbangan yang kecil terhadap pencemaran udara dibandingkan pedesaan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>kota kota metropolitan mempunyai sumbangan yang besar terhadap pencemaran udara dibandingkan pedesaan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kota kota metropolitan mempunyai sumbangan yang sama dengan pencemaran udara yang terjadi di pedesaan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kota kota metropolitan mempunyai sumbangan yang cukup terhadap pencemaran udara yang terjadi di pedesaan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 06</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan keterangan berikut:</p><p>1) Menjual produk dibawah harga pasar.</p><p>2) Membeli bahan baku langsung dari pemasok utama.</p><p>3) Memilih lokasi usaha yang strategis</p><p>4) Mengadakan promosi pada awal usaha</p><p>5) Menggunakan bahan baku dengan harga murah tanpa memperhatikan kualitas</p><p>Perilaku produsen ditunjukkan oleh angka….</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1), 2), dan 4)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1), 3), dan 5)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>2), 3), dan 4)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2), 4) dan 5)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 07</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bu Dillah bekerja sebagai petani sayur. Setiap pagi ia memanen hasil kebunnya, lalu menjualnya ke pasar agar bisa dibeli masyarakat. Kegiatan ekonomi yang dilakukan Bu Dillah adalah …</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Konsumsi</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Produksi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Distribusi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Investasi</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 08</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan gambar di bawah ini:</p><p><img src="@@PLUGINFILE@@/ips7_q8_stem_1.jpeg" alt="ips7_q8_stem_1.jpeg" style="max-width:100%;height:auto;" /></p><p>Berdasarkan gambar diatas pelaku kegiatan ekonomi tersebut adalah…</p>]]></text>
+      <file name="ips7_q8_stem_1.jpeg" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Petani</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pedagang</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Produsen</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Nelayan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 09</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Andi diajarkan oleh orang tuanganya tentang perbuatan – perbuatan yang baik dalam masyarakat sejak ia kecil. Proses sosialisasi yang terjadi pada Andi tersebut adalah proses sosialisasi….</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Sosialisasi Primer</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sosialisasi Skunder</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sosialisasi Tersier</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sosialisasi internal</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Rafi membutuhkan buku pelajaran. Ia menemukan buku yang sama di Toko X seharga Rp75.000 dan di Toko Y seharga Rp65.000. Rafi memilih membeli buku di Toko Y. Tindakan Rafi menunjukkan ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengutamakan kebutuhan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Menerapkan Prinsip ekonomi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menghindari Kegiatan ekonomi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengutamakan keinginan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Indonesia terletak pada 6<sup>0</sup> LU – 11<sup>0</sup>LS dan 95<sup>0</sup> BT – 141<sup>0</sup> BT. Kesimpulan yang dapat diambil dari pernyataan tersebut adalah …</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Letak bujur menyebabkan Indonesia mengalami iklim tropis</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Letak lintang mempengaruhi luas wilayah Indonesia</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Letak bujur mengakibatkan Indonesia memiliki 3 zona waktu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Letak lintang Indonesia berpotensi mengalami gempa</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 12</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Di sebuah situs sejarah ditemukan prasasti yang dibuat pada masa kerajaan. Isi prasasti memberikan informasi mengenai kehidupan masyarakat pada masa tersebut. Berdasarkan bentuknya, prasasti termasuk ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Sumber benda</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sumber lisan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sumber tulisan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sumber skunder</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 13</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Di perkotaan, udara terasa semakin panas akibat banyaknya kendaraan bermotor dan berkurangnya pohon di pinggir jalan. Untuk mengurangi dampak tersebut, pemerintah kota mengadakan program “Satu Rumah Satu Pohon” agar masyarakat menanam pohon di halaman rumah masing-masing. Tujuan utama program “Satu Rumah Satu Pohon” adalah…</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menambah jumlah kendaraan bermotor</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengurangi jumlah penduduk kota</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Meningkatkan kualitas udara dan lingkungan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mengurangi biaya pembangunan jalan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 14</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Rani ingin mengetahui jarak antara Kota A dan Kota B. Ia melihat sebuah peta dengan skala 1: 250.000. Pada peta tersebut, jarak Kota A dan Kota B adalah 6 cm. Rani lalu menghitung jarak sebenarnya dengan menggunakan skala pada peta. Manfaat penggunaan skala pada peta adalah.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menentukan arah mata angin</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mengukur jarak sebenarnya di lapangan berdasarkan jarak pada peta</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menentukan tinggi rendahnya suatu wilayah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menunjukkan bentuk permukaan bumi yang nyata</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 15</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan kondisi lingkungan berikut! Sebuah desa memiliki sungai, sawah, jembatan, sekolah, dan pasar. Sungai dan sawah menjadi bagian penting bagi kehidupan masyarakat, sedangkan jembatan, sekolah, dan pasar dibangun untuk memenuhi kebutuhan warga.</p><p>Yang termasuk lingkungan buatan adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sungai dan sawah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sawah dan hutan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Jembatan dan pasar</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sungai dan hutan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Setiap daerah memiliki cerita tentang peristiwa yang terjadi pada masa lalu. Cerita tersebut dapat berupa perjuangan tokoh, perkembangan suatu daerah, maupun perubahan kehidupan masyarakat. Peristiwa masa lalu tersebut dipelajari untuk memahami kehidupan manusia dari waktu ke waktu.</p><p>Berdasarkan narasi tersebut, sejarah dapat diartikan sebagai ilmu yang mempelajari ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kehidupan manusia pada masa yang akan dating</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>peristiwa kehidupan manusia pada masa lampau</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>keadaan alam yang terjadi pada masa sekarang</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>perkembangan teknologi pada masa yang akan datang</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 17</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Kecamatan Sukamaju memiliki wilayah yang relatif datar dan mudah dijangkau kendaraan. Banyak penduduk membuka sawah, pasar, toko, dan berbagai usaha jasa di wilayah tersebut.</p><p>Jika kamu tinggal di wilayah tersebut, kegiatan ekonomi yang sesuai dengan kondisi alam dan wilayahnya adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>mengembangkan pertanian dan perdagangan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengembangkan perkebunan teh di lereng curam</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengembangkan penangkapan ikan di laut</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengembangkan peternakan rusa di pegunungan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 18</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suatu daerah memiliki hutan, sungai, dan lahan pertanian yang menjadi sumber kehidupan masyarakat. Namun, sebagian masyarakat mulai menebang pohon secara berlebihan sehingga menyebabkan erosi dan berkurangnya kualitas lingkungan.</p><p>Jika kamu menjadi bagian dari masyarakat tersebut, tindakan yang tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>meningkatkan penebangan pohon untuk mendapatkan keuntungan lebih besar</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>memanfaatkan sumber daya alam dengan memperhatikan kelestarian lingkunga</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menghentikan seluruh kegiatan ekonomi masyaraka</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengubah seluruh hutan menjadi lahan pertanian</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 19</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dahulu masyarakat menggunakan surat untuk menyampaikan berita kepada keluarga yang tinggal jauh. Seiring perkembangan zaman, masyarakat menggunakan telepon, kemudian telepon pintar dan aplikasi pesan untuk berkomunikasi. Ilustrasi tersebut menunjukkan bahwa dalam sejarah terdapat konsep ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>ruang</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>waktu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>manusia</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>tempat</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 20</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan kegiatan berikut!</p><p>(1) Pak Hasan menanam padi di sawah.</p><p>(2) Bu Sari membeli beras untuk kebutuhan keluarga.</p><p>(3) Pak Deni mengangkut beras dari gudang ke pasar.</p><p>(4) Bu Lina mengolah beras menjadi nasi untuk dijual di warung.</p><p>Pasangan kegiatan yang menunjukkan distribusi dan konsumsi secara berurutan adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>(1) dan (2)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>(2) dan (3)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>(3) dan (2)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>(4) dan (1)</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/IPS/Kelas_7/Pilihan Ganda Kompleks</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 21 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bukit merupakan bentang alam yang berbentuk menyerupai gunung, bukit memiliki permukaan tanah lebih tinggi daripada permukaan tanah di sekitarnya. Ketinggian bukit mencapai 200-300 meter di atas permukaan air laut (m dpl). Kegiatan ekonomi masyarakat yang sesuai di bukit atau perbukitan adalah….</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Pertanian</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Perdagangan</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Pariwisata</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Jasa</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 22 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Proses perkembangan bumi sebagai pembabakan sejarah berdasarkan ilmu geologi dibagi ke dalam 4 zaman, antara lain, zaman Arkeozoikum, zaman Paleozoikum, Zaman mesozoikum, dan zaman Neozoikum. Pada zaman hidup baru/Neozoikum dapat dibedakan menjadi 2 yaitu :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Primer</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Skunder</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Tersier</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Kuartier</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 23 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Berdasarkan letak geografisnya Indonesia terletak diantara dua benua yaitu benua Asia dan Australia dan diapit dua samudera yaitu samudera hindia dan Pasifik. Dampak</p><p>Positif dari pernyataan tersebut adalah…</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Indonesia menjadi jalur perdagangan Internasional</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Memiliki kebudayaan yang beragam</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Memiliki musim hujan dan kemarau</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Memiliki tiga zona waktu</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 24 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Lembaga Pendidikan memiliki fungsi sebagai agen sosialisai. Dari pernyataan terebut dpat disimpulkan jika Lembaga Pendidikan bertugas …</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Mengurangi pengawasan orang tua terhadap anak</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Mempertahankan system kelas sosial dalam masyarakat</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Mengajarkan nilai dan norma sosial kepada peserta didik</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Mengembangkan keterampilan peserta didik sesuai bakatnya</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 25 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pada tahun 2022, Indonesia mengalami kelangkaan minyak goreng. Hal ini disebabkan oleh meningkatnya harga minyak sawit di pasar internasional, tingginya permintaan dalam negeri, dan adanya penimbunan oleh oknum tertentu. Akibatnya, harga minyak goreng naik tajam, bahkan masyarakat kesulitan mendapatkannya. Pemerintah kemudian menetapkan kebijakan harga eceran tertinggi (HET), melakukan operasi pasar, dan mengawasi distribusi agar kebutuhan masyarakat terpenuhi. Berdasarkan wacana di atas, faktor penyebab kelangkaan minyak goreng di Indonesia adalah….</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Meningkatnya harga minyak sawit di pasar internasional</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Permintaan minyak goreng dalam negeri yang rendah</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Penimbunan oleh oknum tertentu</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Berkurangnya produksi minyak goreng di luar negeri</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/IPS/Kelas_7/Benar Salah</text>
+    </category>
+  </question>
+  <question type="truefalse">
+    <name><text>No 26 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam kehidupan sehari-hari, manusia memiliki berbagai kebutuhan, yaitu segala sesuatu yang diperlukan untuk mempertahankan kehidupan dan mencapai kesejahteraan. Namun, manusia sering menghadapi kelangkaan karena sumber daya atau alat pemuas kebutuhan memiliki keterbatasan. Selain itu, pemanfaatan sumber daya alam yang tidak bijaksana dapat menimbulkan berbagai masalah lingkungan. Misalnya, penebangan hutan secara sembarangan dapat meningkatkan risiko terjadinya banjir dan tanah longsor, sedangkan penggunaan pestisida secara berlebihan dapat mencemari tanah dan sumber air di sekitar lahan pertanian. Di wilayah pesisir, masyarakat juga memiliki berbagai pilihan pekerjaan sesuai dengan kondisi lingkungan dan sumber daya yang tersedia, sehingga masyarakat pesisir tidak hanya dapat bekerja sebagai nelayan, tetapi juga dapat mengembangkan usaha seperti tambak, perdagangan, pariwisata, dan pengolahan hasil laut. Kebutuhan adalah segala sesuatu yang diperlukan manusia untuk mempertahankan kehidupan dan mencapai kesejahteraan.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 27 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam kehidupan sehari-hari, manusia memiliki berbagai kebutuhan, yaitu segala sesuatu yang diperlukan untuk mempertahankan kehidupan dan mencapai kesejahteraan. Namun, manusia sering menghadapi kelangkaan karena sumber daya atau alat pemuas kebutuhan memiliki keterbatasan. Selain itu, pemanfaatan sumber daya alam yang tidak bijaksana dapat menimbulkan berbagai masalah lingkungan. Misalnya, penebangan hutan secara sembarangan dapat meningkatkan risiko terjadinya banjir dan tanah longsor, sedangkan penggunaan pestisida secara berlebihan dapat mencemari tanah dan sumber air di sekitar lahan pertanian. Di wilayah pesisir, masyarakat juga memiliki berbagai pilihan pekerjaan sesuai dengan kondisi lingkungan dan sumber daya yang tersedia, sehingga masyarakat pesisir tidak hanya dapat bekerja sebagai nelayan, tetapi juga dapat mengembangkan usaha seperti tambak, perdagangan, pariwisata, dan pengolahan hasil laut. Kelangkaan terjadi ketika kebutuhan manusia terbatas, sedangkan alat pemuas kebutuhan tidak terbatas</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 28 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam kehidupan sehari-hari, manusia memiliki berbagai kebutuhan, yaitu segala sesuatu yang diperlukan untuk mempertahankan kehidupan dan mencapai kesejahteraan. Namun, manusia sering menghadapi kelangkaan karena sumber daya atau alat pemuas kebutuhan memiliki keterbatasan. Selain itu, pemanfaatan sumber daya alam yang tidak bijaksana dapat menimbulkan berbagai masalah lingkungan. Misalnya, penebangan hutan secara sembarangan dapat meningkatkan risiko terjadinya banjir dan tanah longsor, sedangkan penggunaan pestisida secara berlebihan dapat mencemari tanah dan sumber air di sekitar lahan pertanian. Di wilayah pesisir, masyarakat juga memiliki berbagai pilihan pekerjaan sesuai dengan kondisi lingkungan dan sumber daya yang tersedia, sehingga masyarakat pesisir tidak hanya dapat bekerja sebagai nelayan, tetapi juga dapat mengembangkan usaha seperti tambak, perdagangan, pariwisata, dan pengolahan hasil laut. Penebangan hutan secara sembarangan dapat meningkatkan risiko banjir dan tanah longsor.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 29 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam kehidupan sehari-hari, manusia memiliki berbagai kebutuhan, yaitu segala sesuatu yang diperlukan untuk mempertahankan kehidupan dan mencapai kesejahteraan. Namun, manusia sering menghadapi kelangkaan karena sumber daya atau alat pemuas kebutuhan memiliki keterbatasan. Selain itu, pemanfaatan sumber daya alam yang tidak bijaksana dapat menimbulkan berbagai masalah lingkungan. Misalnya, penebangan hutan secara sembarangan dapat meningkatkan risiko terjadinya banjir dan tanah longsor, sedangkan penggunaan pestisida secara berlebihan dapat mencemari tanah dan sumber air di sekitar lahan pertanian. Di wilayah pesisir, masyarakat juga memiliki berbagai pilihan pekerjaan sesuai dengan kondisi lingkungan dan sumber daya yang tersedia, sehingga masyarakat pesisir tidak hanya dapat bekerja sebagai nelayan, tetapi juga dapat mengembangkan usaha seperti tambak, perdagangan, pariwisata, dan pengolahan hasil laut. Penggunaan pestisida secara berlebihan dapat mencemari tanah dan sumber air di sekitar lahan pertanian.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 30 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam kehidupan sehari-hari, manusia memiliki berbagai kebutuhan, yaitu segala sesuatu yang diperlukan untuk mempertahankan kehidupan dan mencapai kesejahteraan. Namun, manusia sering menghadapi kelangkaan karena sumber daya atau alat pemuas kebutuhan memiliki keterbatasan. Selain itu, pemanfaatan sumber daya alam yang tidak bijaksana dapat menimbulkan berbagai masalah lingkungan. Misalnya, penebangan hutan secara sembarangan dapat meningkatkan risiko terjadinya banjir dan tanah longsor, sedangkan penggunaan pestisida secara berlebihan dapat mencemari tanah dan sumber air di sekitar lahan pertanian. Di wilayah pesisir, masyarakat juga memiliki berbagai pilihan pekerjaan sesuai dengan kondisi lingkungan dan sumber daya yang tersedia, sehingga masyarakat pesisir tidak hanya dapat bekerja sebagai nelayan, tetapi juga dapat mengembangkan usaha seperti tambak, perdagangan, pariwisata, dan pengolahan hasil laut. Masyarakat pesisir hanya dapat bekerja sebagai nelayan karena kondisi geografis wilayahnya.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+</quiz>
