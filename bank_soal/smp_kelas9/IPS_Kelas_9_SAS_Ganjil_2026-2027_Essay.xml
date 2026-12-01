@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/IPS/Kelas_9/Uraian Essay</text>
+    </category>
+  </question>
+  <question type="essay">
+    <name><text>No 01 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah teks berikut!</p><p>Dahulu masyarakat banyak berbelanja di pasar atau toko secara langsung. Saat ini, masyarakat dapat membeli berbagai kebutuhan melalui toko daring menggunakan telepon pintar. Perubahan tersebut membuat kegiatan jual beli menjadi lebih cepat dan praktis. Namun, masyarakat juga perlu menyesuaikan diri dengan cara pembayaran digital dan menjaga keamanan data pribadi.</p><p>Berdasarkan teks tersebut, identifikasilah bentuk bentuk perubahan sosial yang terjadi !</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>Bentuk-bentuk perubahan sosial yang terjadi berdasarkan teks tersebut adalah:<br/>Perubahan pola kegiatan ekonomi, dari berbelanja secara langsung di pasar atau toko menjadi berbelanja melalui toko daring.<br/>Perubahan pola interaksi dan transaksi, dari transaksi tatap muka menjadi transaksi secara digital.<br/>Perubahan penggunaan teknologi, masyarakat mulai memanfaatkan telepon pintar dan platform toko daring untuk memenuhi kebutuhan.<br/>Perubahan sistem pembayaran, dari pembayaran tunai menjadi pembayaran digital.<br/>Perubahan perilaku masyarakat, yaitu masyarakat perlu beradaptasi dengan teknologi serta meningkatkan kesadaran untuk menjaga keamanan data pribadi.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 02 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>bacalah teks berikut !</p><p>Perkembangan internet dan teknologi membuat masyarakat semakin mudah berkomunikasi dan memperoleh informasi dari berbagai negara. Produk luar negeri juga semakin mudah ditemukan di Indonesia. Di sisi lain, masyarakat dapat mempromosikan produk lokal melalui media sosial dan menjangkau konsumen dari berbagai daerah bahkan negara. Kondisi tersebut menunjukkan bahwa globalisasi memberikan peluang sekaligus tantangan bagi masyarakat.</p><p>Berdasarkan teks tersebut, sebutkan peluang yang dapat dimanfaatkan masyarakat Indonesia dari adanya globalisasi!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>Peluang yang dapat dimanfaatkan masyarakat Indonesia dari adanya globalisasi adalah memanfaatkan internet dan media sosial untuk mempromosikan serta menjual produk lokal ke konsumen dari berbagai daerah bahkan negara lain, sehingga pasar dan pendapatan masyarakat dapat meningkat.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 03 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah teks berikut !</p><p>Di sebuah desa, masyarakat memiliki tradisi gotong royong membersihkan lingkungan. Kegiatan ini mengajarkan nilai kerja sama, kepedulian, dan tanggung jawab bersama.</p><p>Namun, partisipasi generasi muda mulai berkurang karena kesibukan dan lebih banyak menghabiskan waktu dengan teknologi. Tokoh masyarakat kemudian mengajak pemuda memanfaatkan media sosial untuk menginformasikan kegiatan dan membuat gotong royong lebih menarik.</p><p>Berdasarkan teks tersebut, apakah gotong royong termasuk kearifan lokal? Mengapa dan jelaskan nilai-nilai yang terkandung di dalamnya!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>Ya, gotong royong termasuk kearifan lokal karena merupakan kebiasaan yang berkembang dan diwariskan dalam kehidupan masyarakat serta mencerminkan nilai-nilai budaya yang dijunjung oleh masyarakat.<br/>Nilai-nilai yang terkandung dalam gotong royong antara lain:<br/>Kerja sama, yaitu bekerja bersama untuk mencapai tujuan yang bermanfaat bagi masyarakat.<br/>Kepedulian, yaitu menunjukkan perhatian terhadap lingkungan dan kepentingan bersama.<br/>Tanggung jawab, yaitu kesadaran untuk ikut menjaga kebersihan dan kenyamanan lingkungan.<br/>Kebersamaan, yaitu mempererat hubungan dan solidaritas antaranggota masyarakat.<br/>Saling membantu, yaitu memberikan bantuan kepada orang lain tanpa mengutamakan kepentingan pribadi.<br/>Pemanfaatan media sosial dalam kegiatan tersebut merupakan upaya melestarikan kearifan lokal dengan menyesuaikannya dengan perkembangan teknologi dan kehidupan generasi muda.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 04 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Saat ini masyarakat semakin sering menggunakan e-wallet, mobile banking, dan QRIS untuk melakukan pembayaran. Transaksi menjadi lebih cepat dan praktis, tetapi pengguna juga harus berhati-hati terhadap penipuan digital dan kebocoran data pribadi. Analisislah dua keuntungan dan dua risiko penggunaan transaksi digital bagi masyarakat. Jelaskan pula tindakan yang dapat dilakukan agar transaksi digital tetap aman!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>Keuntungan transaksi digital antara lain:<br/>Transaksi lebih cepat dan praktis karena tidak perlu membawa uang tunai.<br/>Transaksi dapat dilakukan kapan saja dan di mana saja.<br/>Risikonya antara lain:<br/>Terjadinya penipuan melalui tautan atau akun palsu.<br/>Data pribadi atau informasi akun dapat disalahgunakan.<br/>Untuk menjaga keamanan, masyarakat perlu menggunakan PIN yang kuat, tidak membagikan    kode OTP, memeriksa kebenaran penerima sebelum membayar, dan tidak sembarangan membuka tautan yang mencurigakan.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 05 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Rina memiliki uang tabungan sebesar Rp10.000.000. Ia ingin menyimpan uang tersebut dengan aman sekaligus memperoleh keuntungan. Temannya menyarankan menyimpan uang di bank, sedangkan temannya yang lain menyarankan berinvestasi melalui lembaga keuangan nonbank.</p><p>Jika kamu berada dalam posisi Rina, faktor apa saja yang perlu dipertimbangkan sebelum menentukan pilihan lembaga keuangan? Jelaskan alasanmu!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>Beberapa faktor yang perlu dipertimbangkan antara lain:<br/>Tujuan penggunaan uang.<br/>Tingkat risiko.<br/>Jangka waktu penyimpanan atau investasi.<br/>Besarnya keuntungan yang diharapkan.<br/>Keamanan dana.<br/>Kemudahan melakukan transaksi atau pencairan dana.<br/>Jika dana diperlukan dalam waktu dekat dan mengutamakan keamanan serta kemudahan pencairan, tabungan bank dapat dipertimbangkan. Jika untuk tujuan jangka panjang dan siap menghadapi risiko, produk investasi dapat dipertimbangkan.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>
