@@ -1,5 +1,23 @@
 [
   {
+    "id": "SMP7-IPA-KELAS-7-ASAS-GANJIL-2026-2027-OBJEKTIF",
+    "judul": "Kelas 7 - IPA ASAS Ganjil 2027 Objektif - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "7",
+    "mapel": "IPA ASAS Ganjil 2027 Objektif",
+    "format": "xml",
+    "sekolah": "DARUL DAKWAH",
+    "jumlah_soal": 2,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas7/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "ukuran_mb": 0.31,
+    "tanggal_rilis": "2026-12-02",
+    "author": "DARUL DAKWAH"
+  },
+  {
     "id": "SMP7-IPA-KELAS-7-ASAS-GANJIL-2026-2027-ESSAY",
     "judul": "Kelas 7 - IPA ASAS Ganjil 2027 Essay - Ganjil - Objektif",
     "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
