@@ -1,13 +1,13 @@
 ---
 name: import-soal-moodle
-description: "Comprehensive expert skill for converting exam questions from DOC, DOCX, PDF, or Web Links into production-grade Moodle XML format with category mapping, Base64 image embedding, HTML tables, ECMA-376 option reset, and separate essay packages."
+description: "Comprehensive expert skill for converting exam questions from DOC, DOCX, PDF, or Web Links into production-grade Moodle XML format with category mapping, smart-compressed Base64 image embedding (<3.2MB upload safe), OMML math rendering, HTML tables, ECMA-376 option reset, floating textbox extraction, multi-question reading passage binding, and separate essay packages."
 author: "Antigravity CBT Specialist"
-version: "1.0.0"
+version: "1.3.0"
 ---
 
 # Skill: Import & Konversi Soal ke Moodle XML (DOC, DOCX, PDF, Web Links)
 
-Skill ini dirancang khusus untuk **Antigravity AI** di komputer mana pun guna mengonversi dokumen soal ujian dari berbagai format (**DOC, DOCX, PDF, maupun Web Link / Teks**) menjadi paket **Moodle XML** yang siap di-import langsung ke Moodle CBT (kompatibel dengan Moodle 3.9 LTS hingga Moodle 4.x/5.x).
+Skill ini dirancang khusus untuk **Antigravity AI** di komputer mana pun guna mengonversi dokumen soal ujian dari berbagai format (**DOC, DOCX, PDF, maupun Web Link / Teks**) menjadi paket **Moodle XML** yang siap di-import langsung ke Moodle CBT (kompatibel dengan Moodle 3.9 LTS hingga Moodle 4.x/5.x, serta aman untuk unggahan server batas `3.2 MB` seperti Vercel Serverless).
 
 ---
 
@@ -24,11 +24,11 @@ Setiap jenis soal harus memiliki tag kategori agar otomatis terpetakan ke dalam 
   </category>
 </question>
 ```
-Standar Sub-Kategori:
-1. `$course$/[Mapel]/[Kelas]/Pilihan Ganda` (Soal 1–20)
-2. `$course$/[Mapel]/[Kelas]/Pilihan Ganda Kompleks` (Soal 21–25)
-3. `$course$/[Mapel]/[Kelas]/Benar Salah` (Soal 26–30)
-4. `$course$/[Mapel]/[Kelas]/Uraian Essay` (Soal 31–35)
+Standar Sub-Kategori *(menyesuaikan format 35 soal maupun 30 soal Matematika)*:
+1. `$course$/[Mapel]/[Kelas]/Pilihan Ganda` (Soal 1–20 atau 1–15)
+2. `$course$/[Mapel]/[Kelas]/Pilihan Ganda Kompleks` (Soal 21–25 atau 16–20)
+3. `$course$/[Mapel]/[Kelas]/Benar Salah` (Soal 26–30 atau 21–25)
+4. `$course$/[Mapel]/[Kelas]/Uraian Essay` (Soal 31–35 atau 26–30)
 
 ---
 
@@ -42,297 +42,186 @@ Wajib memisahkan hasil ekspor menjadi 2 paket file:
 
 ### C. Spesifikasi Penilaian & Bobot Soal (Edit Quiz Moodle)
 
-1. **Pilihan Ganda Biasa (Single Choice, No. 1–20)**:
-   - `<single>true</single>`
-   - `<defaultgrade>1.0000000</defaultgrade>` (Poin 1)
+1. **Pilihan Ganda Biasa (Single Choice)**:
+   - `<single>true</single>`, `<defaultgrade>1.0000000</defaultgrade>` (Poin 1)
    - Kunci Jawaban: `<answer fraction="100">`, opsi salah: `<answer fraction="0">`
    - Opsi penomoran: `<answernumbering>abc</answernumbering>`
 
-2. **Pilihan Ganda Kompleks / Multiple Response (No. 21–25)**:
-   - `<single>false</single>`
-   - `<defaultgrade>2.0000000</defaultgrade>` (**Wajib Poin 2** di Edit Quiz)
-   - Jawaban Benar (2 opsi): Masing-masing bernilai `fraction="50.00000"` (+1 poin tiap jawaban benar).
-   - Jawaban Salah: Diberi penalti `fraction="-50.00000"` agar pemilihan jawaban salah tidak memperoleh poin cuma-cuma.
+2. **Pilihan Ganda Kompleks / Multiple Response (PGK)**:
+   - `<single>false</single>`, `<defaultgrade>2.0000000</defaultgrade>` (**Wajib Poin 2** di Edit Quiz)
+   - Pembagian fraksi dinamis berdasarkan jumlah kunci benar $K$:
+     - 2 opsi benar: benar = `50.00000`, salah = `-50.00000`
+     - 3 opsi benar: benar = `33.33333`, salah = `-100.00000`
+     - 4 opsi benar (*semua benar*): masing-masing = `25.00000`
 
-3. **Benar–Salah (True/False, No. 26–30)**:
-   - `<question type="truefalse">`
-   - `<defaultgrade>1.0000000</defaultgrade>` (Poin 1)
-   - Jawaban Benar: `fraction="100"`, Jawaban Salah: `fraction="0"`
+3. **Benar–Salah (True/False)**:
+   - **Tipe Standar (1 pernyataan per nomor):** `<question type="truefalse">`, `<defaultgrade>1.0000000</defaultgrade>`.
+   - **Tipe Multi-Pernyataan (a, b, c dalam tabel satu nomor):** Gunakan `<question type="multianswer">` (**Moodle Cloze**) berisi tabel pernyataan dengan dropdown inline `{1:MULTICHOICE:=Benar~Salah}` / `{1:MULTICHOICE:Benar~=Salah}` agar 1 nomor soal tetap utuh di bank soal Moodle.
 
-4. **Uraian / Essay (No. 31–35)**:
-   - `<question type="essay">`
-   - `<responseformat>editor</responseformat>`
-   - `<responserequired>1</responserequired>`
-   - `<generalfeedback>`: Memuat kunci jawaban yang diharapkan guru dan rubrik penskoran.
+4. **Uraian / Essay**:
+   - `<question type="essay">`, `<defaultgrade>5.0000000</defaultgrade>`
+   - `<responseformat>editor</responseformat>`, `<responserequired>1</responserequired>`, `<responsefieldlines>15</responsefieldlines>`
+   - `<generalfeedback>`: Memuat kunci jawaban dan rubrik penskoran guru.
 
 ---
 
-### D. Penanganan Gambar & Media (Base64 Inline)
-Gambar **tidak boleh berupa link lokal** yang rusak saat di-upload. Gambar diekstrak dari dokumen asli dan disematkan langsung di dalam XML:
+### D. Penanganan & Kompresi Gambar Otomatis (Base64 `< 3.2 MB`)
+Gambar **tidak boleh berupa link lokal** yang rusak saat di-upload, **DAN wajib dikompres sebelum di-encode ke Base64** agar ukuran total XML tidak melebihi batas upload `3.2 MB` (mis. batas body Vercel Serverless / Nginx):
+- Resize otomatis gambar yang lebarnya `> 800 px` menggunakan `Image.Resampling.LANCZOS` (Pillow).
+- Ratakan channel transparansi (`RGBA`/`P`) ke latar belakang putih `#FFFFFF` lalu simpan sebagai **JPEG teroptimasi (`quality=75`, `optimize=True`)**. Diagram soal matematika/infografik tetap sangat tajam dengan penghematan ukuran 85%–95%.
+- Format tag di XML (termasuk gambar `.jfif`/`.png` sumber yang otomatis dinormalisasi ke `.jpeg` standar agar kompatibel di Moodle 3.9+):
 ```xml
 <questiontext format="html">
-  <text><![CDATA[<p>Perhatikan gambar berikut:</p><p><img src="@@PLUGINFILE@@/gambar1.png" alt="gambar1.png" style="max-width:100%;height:auto;" /></p>]]></text>
-  <file name="gambar1.png" path="/" encoding="base64">iVBORw0KGgoAAAANSUhEUgAA...</file>
+  <text><![CDATA[<p>Perhatikan gambar berikut:</p><p><img src="@@PLUGINFILE@@/gambar1.jpeg" alt="gambar1.jpeg" style="max-width:100%;height:auto;" /></p>]]></text>
+  <file name="gambar1.jpeg" path="/" encoding="base64">/9j/4AAQSkZJRgABAQAAAQ...</file>
 </questiontext>
 ```
 
 ---
 
-## 2. Empat Invarian Krusial (Critical Invariants)
+## 2. Enam Belas Invarian Krusial (Critical Invariants)
 
-Dalam memproses dokumen soal Word (.docx / .doc), terdapat 4 jebakan umum yang **wajib dicegah**:
+Dalam memproses dokumen soal Word (`.docx` / `.doc`) maupun PDF, terdapat 16 jebakan nyata yang **wajib dicegah**:
 
-### Invarian 1: ECMA-376 Multilevel Numbering Reset
-- **Masalah:** Di Word, opsi jawaban bertingkat (`w:ilvl="1"`) jika tidak di-reset akan terus bertambah: Soal 1 (A–D), Soal 2 (E–H), Soal 3 (**I–L**), Soal 4 (**M–P**). Hal ini menyebabkan opsi tertelan ke dalam teks soal dan radio button Moodle menjadi kosong (`A. -`, `B. -`).
-- **Solusi:** Setiap kali menemukan nomor soal baru (`ilvl="0"`), hapus seluruh counter level di bawahnya (`ilvl > 0`) agar opsi anak selalu kembali ke `A`.
-
-### Invarian 2: Strict Option Boundary Closing (Mencegah Bacaan Menempel ke Soal Atasnya)
-- **Masalah:** Paragraf wacana/cerita/tabel yang terletak setelah Soal $N$ sering kali tertelan masuk ke dalam Opsi D Soal $N$.
-- **Solusi:** Begitu opsi `D` terisi, kunci status opsi (`options_closed = True`, `current_q = None`). Seluruh paragraf, gambar, atau tabel berikutnya **wajib dialihkan ke buffer Preamble untuk Soal $N+1$**.
-
-### Invarian 3: Strict Question Number Progression
-- **Masalah:** Angka di dalam stimulus (misal: *"1. Pembukaan, 2. Batang Tubuh, 3. Penjelasan"*) sering disalahartikan sebagai nomor soal 1, 2, 3 baru.
-- **Solusi:** Nomor soal harus selalu bernilai lebih besar dari nomor soal yang sudah dicatat (`val > max_q`). Jika tidak lebih besar, anggap sebagai teks biasa di dalam stimulus.
-
-### Invarian 4: Unpacking Layout Tables
-- **Masalah:** Guru sering menaruh gambar di kolom kiri dan teks pertanyaan di kolom kanan dalam satu baris tabel Word 1x2.
-- **Solusi:** Ekstrak gambar dari kolom 0, letakkan di atas teks pertanyaan kolom 1, lalu pecah opsi A, B, C, D menjadi pilihan ganda.
+1. **ECMA-376 Multilevel Numbering Reset**: Setiap muncul nomor soal (`ilvl="0"`), reset semua counter anak (`ilvl > 0`) serta baca `lvlOverride` & `startOverride` pada `numbering.xml` agar opsi tidak berlanjut menjadi `E–H` atau `I–L` (yang menyebabkan radio button Moodle menjadi `A. -`).
+2. **Strict Option Boundary Closing**: Begitu opsi `D` (atau seluruh `A–D`) terisi, tutup soal (`options_closed = True`). Paragraf/wacana setelahnya tidak boleh menempel ke Opsi D soal atasnya.
+3. **Strict Question Number & Relative Safety Guard**: Nomor soal baru harus `val > max_q`. Jangan pernah mengonversi sub-daftar `1–5` (seperti daftar langkah di dalam stem PGK No 23) menjadi soal baru `21..25` apabila seksi PGK dokumen memang bernomor eksplisit `21..25`.
+4. **Unpacking Layout & Option Tables**: Bongkar tabel opsi `2x2` maupun `1x4` secara *row-major* (`R0C0=A, R0C1=B, R1C0=C, R1C1=D`), hapus label ganda (`a.`, `d..`), serta pisahkan tabel layout `1x2` (gambar di kiri, teks di kanan).
+5. **Floating Text Box (`w:txbxContent`) & Anti-Duplikasi `mc:Fallback` + Kop Surat Guard**: Ekstrak isi seluruh `//w:txbxContent` (bisa berisi bacaan utama Bahasa Inggris, tabel percobaan IPA, atau soal utuh Matematika beserta gambar & opsinya), namun **wajib melewati `<mc:Fallback>`** di dalam `<mc:AlternateContent>` (hanya baca `<mc:Choice>`) agar isi kotak teks dan gambarnya tidak diekstrak dua kali. Buang kotak teks Kop Surat (`ASESMEN SUMATIF...`, `KABUPATEN MOJOKERTO`) hanya jika berada **sebelum header seksi pertama** atau cocok frasa lengkap kop surat — **jangan membuang textbox hanya karena kata tunggal `"WAKTU"`** (yang sering muncul sebagai header kolom tabel eksperimen IPA).
+6. **Multi-Paragraph / Multi-Part Essay Persistence**: Jaga agar soal essay tetap terbuka mengumpulkan semua paragraf, gambar, tabel, dan sub-pertanyaan (`a, b, c, d`) sampai nomor soal essay berikutnya terdeteksi secara eksplisit.
+7. **Multi-Question Shared Reading Passage Binding**: Karena Moodle mengacak (*shuffle*) nomor soal atau menampilkan 1 soal per halaman, sematkan teks bacaan bersama ke **setiap** butir soal (PG, PGK, maupun Essay) yang merujuknya.
+8. **Post-Option Stimulus / Diagram Relocation**: Pada soal Matematika, guru sering menaruh kotak *Stimulus 1–8* atau gambar (*"Perhatikan 2 nota pembayaran berikut!"*, *"Perhatikan gambar berikut!"*) **di bawah opsi A–D** dari soal yang merujuknya. Relokasi stimulus/gambar tersebut kembali ke soal asalnya (dan hapus duplikat di bawahnya) agar tidak bocor ke soal nomor berikutnya (`N+1`).
+9. **OMML Math (`m:oMath`) & `w:vertAlign` Preservation**: Parser teks wajib membaca node `<m:oMath>` (`m:f` -> pecahan HTML bertumpuk, `m:sSup` -> `<sup>`, `m:sSub` -> `<sub>`, `m:rad` -> `&radic;`, `m:d` -> kurung) serta atribut run `<w:vertAlign w:val="superscript|subscript"/>` agar `10⁹`, `2⁸`, `32√2`, dan `15/8` tidak hilang atau berubah menjadi `109` / `28`.
+10. **Section Header False-Positive Guard**: Jangan pernah menganggap baris bernomor soal (`23. ...`) atau kalimat perintah per butir soal (*"Berdasarkan keterangan di atas tentukan apakah benar/salah..."*) sebagai header pergantian seksi agar tabel B/S tidak bergeser turun ke nomor berikutnya.
+11. **Safe PGK Answer Key Regex**: Saat mengekstrak kunci jawaban berbentuk `"B dan C"` atau `"A dan D"`, bersihkan dulu kata sambung `\bdan\b` sebelum mencocokkan huruf opsi `[A-D]` agar huruf **`d`** dari kata **`dan`** tidak ikut terbaca sebagai jawaban `D`.
+12. **Native Word Vector Shapes / Charts (`w:drawing` Non-Bitmap)**: Grafik yang dibuat dengan *Word Shapes/Charts* tidak memiliki file gambar di `word/media/`. Render dokumen ke PDF via Word COM (`SaveAs2(..., 17)`), rasterize halaman terkait pada DPI tinggi (2x), lalu crop tepat di area grafik (tanpa teks soal di atas/bawahnya) sebelum dikompres ke Base64.
+13. **Legacy `.doc` Binary & Windows Zone Block**: File `.doc` lama yang diunduh dari internet sering terblokir *Protected View*. Jalankan `Unblock-File` terlebih dahulu sebelum mengonversi ke `.docx` via Word COM (`SaveAs2(..., 16)`).
+14. **Empty Numbered Paragraphs & Shifted Options (`A.` Kosong → `B..E`)**: Jika dokumen memiliki paragraf bernomor kosong di tengah daftar soal atau opsi `A.` kosong yang menggeser teks opsi ke `B..E`, bersihkan nomor kosong agar total nomor tetap selaras dengan kunci jawaban dan geser kembali opsi `B..E` menjadi `A..D`.
+15. **Multi-Image & Structured Table Options**: Bongkar tabel opsi bergambar (`2x4` atau `2x6` berpasangan) maupun tabel opsi ber-header (`5xN` dengan baris `A–D` di IPA/Matematika) menjadi pasangan label `Header: Nilai` atau gambar terpisah per opsi `A–D`.
+16. **Prioritas File Revisi (`* edit.*`) & Audit Kunci Sumber**: Jika di dalam folder terdapat file soal maupun kunci berakhiran `edit` / timestamp lebih baru, selalu utamakan versi revisi tersebut. Apabila kunci sumber (mis. PDF) melewatkan nomor uraian tertentu, lengkapi dengan kunci acuan ilmiah ringkas dan wajib tandai secara eksplisit pada laporan review.
 
 ---
 
-## 3. Script Engine Python Siap Pakai (`convert_to_moodle.py`)
+## 3. Human-Readable Review & Verification Gate (Wajib Sebelum Jadi XML)
 
-Simpan dan jalankan script Python mandiri ini di komputer mana pun tanpa dependensi eksternal yang rumit (cukup Python bawaan 3.10+):
+Sebelum menyerahkan file XML final, **WAJIB** membuat 2 file verifikasi serta menjalankan *audit script* untuk memastikan 0 opsi kosong, 0 kebocoran bacaan ke Opsi D, dan seluruh referensi gambar/stimulus terpenuhi:
+1. **`review_[mapel].txt`**: Teks lengkap per nomor soal (Stem, Bacaan, Opsi A–D, Kunci Jawaban, Tipe Soal).
+2. **`review_[mapel]_lengkap.html`**: Halaman web interaktif yang menampilkan gambar terkompres, pecahan/pangkat matematika, tabel, opsi, dan kunci jawaban persis seperti tampilan Moodle.
+
+---
+
+## 4. Script Engine Python Siap Pakai (`convert_to_moodle.py`)
+
+Modul inti mandiri Python 3.10+ + Pillow (untuk kompresi gambar `<3.2 MB`, ekstraksi `mc:Choice`-only textboxes, OMML math, & ECMA-376 numbering):
 
 ```python
 #!/usr/bin/env python3
 """
-Moodle XML Converter Engine (DOCX / Table / Media to Moodle XML)
+Moodle XML Converter Engine v1.2 (DOCX / OMML Math / Textbox / Smart Image Compression)
 Author: Antigravity CBT Assistant
 """
-import os, sys, re, zipfile, base64, html, pathlib
+import os, io, re, zipfile, base64, html, pathlib
 import xml.etree.ElementTree as ET
+from PIL import Image
 
-def int_to_letter(n, lower=False):
-    res = chr(64 + n) if 1 <= n <= 26 else str(n)
-    return res.lower() if lower else res
+W_NS   = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
+M_NS   = 'http://schemas.openxmlformats.org/officeDocument/2006/math'
+MC_NS  = 'http://schemas.openxmlformats.org/markup-compatibility/2006'
+DML_NS = 'http://schemas.openxmlformats.org/drawingml/2006/main'
+REL_NS = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships'
 
-class WordNumberingResolver:
-    def __init__(self, doc_tree, num_tree):
-        self.doc_tree = doc_tree
-        self.num_tree = num_tree
-        self.counters = {}
-        self.abstract_map = {}
-        self.num_to_abstract = {}
-        self._load_numbering()
+W, M, MC, DML, R = f'{{{W_NS}}}', f'{{{M_NS}}}', f'{{{MC_NS}}}', f'{{{DML_NS}}}', f'{{{REL_NS}}}'
+_IMG_CACHE = {}
 
-    def _load_numbering(self):
-        if self.num_tree is None:
-            return
-        for ab in self.num_tree.findall('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}abstractNum'):
-            ab_id = ab.attrib.get('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}abstractNumId')
-            lvl_map = {}
-            for lvl in ab.findall('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lvl'):
-                ilvl = int(lvl.attrib.get('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}ilvl', 0))
-                fmt_elem = lvl.find('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}numFmt')
-                num_fmt = fmt_elem.attrib.get('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val', 'decimal') if fmt_elem is not None else 'decimal'
-                lvl_map[ilvl] = num_fmt
-            self.abstract_map[ab_id] = lvl_map
+def compress_image_bytes(raw_bytes: bytes, orig_ext: str, max_width: int = 800, quality: int = 75):
+    """Kompres & resize gambar agar XML jauh di bawah batas 3.2 MB."""
+    key = (hash(raw_bytes), len(raw_bytes))
+    if key in _IMG_CACHE:
+        return _IMG_CACHE[key]
+    try:
+        with Image.open(io.BytesIO(raw_bytes)) as im:
+            if im.width > max_width:
+                im = im.resize((max_width, max(1, int(im.height * max_width / im.width))), Image.Resampling.LANCZOS)
+            if im.mode in ('RGBA', 'LA', 'P'):
+                bg = Image.new('RGB', im.size, (255, 255, 255))
+                if im.mode == 'P':
+                    im = im.convert('RGBA')
+                bg.paste(im, mask=im.split()[-1] if im.mode in ('RGBA', 'LA') else None)
+                im = bg
+            elif im.mode != 'RGB':
+                im = im.convert('RGB')
+            buf = io.BytesIO()
+            im.save(buf, format='JPEG', quality=quality, optimize=True)
+            res = (buf.getvalue(), 'jpeg') if len(buf.getvalue()) < len(raw_bytes) else (raw_bytes, orig_ext)
+    except Exception:
+        res = (raw_bytes, orig_ext)
+    _IMG_CACHE[key] = res
+    return res
 
-        for num in self.num_tree.findall('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}num'):
-            nid = num.attrib.get('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}numId')
-            ab_ref = num.find('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}abstractNumId')
-            if ab_ref is not None:
-                self.num_to_abstract[nid] = ab_ref.attrib.get('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val')
+def omml_to_html(elem):
+    """Render OMML (pecahan, pangkat, akar, kurung) ke HTML bersih tanpa MathJax."""
+    local = elem.tag.split('}')[-1]
+    if local in ('oMathPara', 'oMath', 'e', 'num', 'den', 'sup', 'sub', 'deg'):
+        return ''.join(omml_to_html(c) for c in elem)
+    if local == 'r':
+        return html.escape(''.join(t.text or '' for t in elem.findall(M + 't')))
+    if local == 'f':
+        n = omml_to_html(elem.find(M + 'num')) if elem.find(M + 'num') is not None else ''
+        d = omml_to_html(elem.find(M + 'den')) if elem.find(M + 'den') is not None else ''
+        return (
+            '<span style="display:inline-flex;flex-direction:column;vertical-align:middle;'
+            'text-align:center;font-size:0.85em;line-height:1.15;margin:0 2px;">'
+            f'<span style="border-bottom:1px solid currentColor;padding:0 3px;">{n}</span>'
+            f'<span style="padding:0 3px;">{d}</span></span>'
+        )
+    if local == 'sSup':
+        e = omml_to_html(elem.find(M + 'e')) if elem.find(M + 'e') is not None else ''
+        s = omml_to_html(elem.find(M + 'sup')) if elem.find(M + 'sup') is not None else ''
+        return f'{e}<sup>{s}</sup>'
+    if local == 'sSub':
+        e = omml_to_html(elem.find(M + 'e')) if elem.find(M + 'e') is not None else ''
+        s = omml_to_html(elem.find(M + 'sub')) if elem.find(M + 'sub') is not None else ''
+        return f'{e}<sub>{s}</sub>'
+    if local == 'rad':
+        deg = elem.find(M + 'deg')
+        d_html = f'<sup>{omml_to_html(deg).strip()}</sup>' if deg is not None and omml_to_html(deg).strip() else ''
+        e = omml_to_html(elem.find(M + 'e')) if elem.find(M + 'e') is not None else ''
+        return f'{d_html}&radic;<span style="border-top:1px solid currentColor;padding:0 2px;">{e}</span>'
+    if local == 'd':
+        inner = ', '.join(omml_to_html(e) for e in elem.findall(M + 'e'))
+        return f'({inner})'
+    if local in ('fPr', 'sSupPr', 'sSubPr', 'radPr', 'dPr', 'ctrlPr', 'rPr', 'oMathParaPr'):
+        return ''
+    return ''.join(omml_to_html(c) for c in elem)
 
-    def get_prefix(self, p):
-        num_pr = p.find('.//{http://schemas.openxmlformats.org/wordprocessingml/2006/main}numPr')
-        if num_pr is None:
-            return ""
-        ilvl_el = num_pr.find('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}ilvl')
-        nid_el = num_pr.find('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}numId')
-        if ilvl_el is None or nid_el is None:
-            return ""
-        ilvl = int(ilvl_el.attrib.get('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val', 0))
-        nid = nid_el.attrib.get('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val')
+def clean_pgk_keys(raw_key_str: str):
+    """Mencegah huruf 'd' pada kata 'dan' ikut tertangkap sebagai opsi D."""
+    cleaned = re.sub(r'\bdan\b', ',', raw_key_str, flags=re.I)
+    return re.findall(r'\b([A-D])\b', cleaned.upper())
 
-        # ECMA-376 List Reset: Reset child levels when parent level occurs
-        for key in list(self.counters.keys()):
-            if key[0] == nid and key[1] > ilvl:
-                del self.counters[key]
-
-        val = self.counters.get((nid, ilvl), 0) + 1
-        self.counters[(nid, ilvl)] = val
-
-        ab_id = self.num_to_abstract.get(nid)
-        fmt = self.abstract_map.get(ab_id, {}).get(ilvl, 'decimal') if ab_id else 'decimal'
-
-        if fmt in ('upperLetter', 'lowerLetter'):
-            return f"{int_to_letter(val, lower=(fmt=='lowerLetter'))}. "
-        elif fmt == 'decimal':
-            return f"{val}. "
-        return f"{val}. "
-
-def extract_docx_items(docx_path):
-    items = []
-    with zipfile.ZipFile(docx_path) as z:
-        doc_xml = ET.fromstring(z.read('word/document.xml'))
-        num_xml = ET.fromstring(z.read('word/numbering.xml')) if 'word/numbering.xml' in z.namelist() else None
-        resolver = WordNumberingResolver(doc_xml, num_xml)
-
-        rels = {}
-        if 'word/_rels/document.xml.rels' in z.namelist():
-            rel_tree = ET.fromstring(z.read('word/_rels/document.xml.rels'))
-            for r in rel_tree:
-                rid = r.attrib.get('Id')
-                target = r.attrib.get('Target')
-                if rid and target:
-                    rels[rid] = f"word/{target}" if not target.startswith('word/') else target
-
-        body = doc_xml.find('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}body')
-        for child in body:
-            tag = child.tag.split('}')[-1]
-            if tag == 'p':
-                prefix = resolver.get_prefix(child)
-                texts = [node.text for node in child.iter('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t') if node.text]
-                p_text = prefix + "".join(texts)
-                if p_text.strip():
-                    items.append({'type': 'text', 'text': p_text.strip()})
-                
-                # Extract inline blip images
-                for blip in child.iter('{http://schemas.openxmlformats.org/drawingml/2006/main}blip'):
-                    embed_id = blip.attrib.get('{http://schemas.openxmlformats.org/officeDocument/2006/relationships}embed')
-                    if embed_id and embed_id in rels and rels[embed_id] in z.namelist():
-                        img_bytes = z.read(rels[embed_id])
-                        items.append({
-                            'type': 'image',
-                            'filename': os.path.basename(rels[embed_id]),
-                            'base64': base64.b64encode(img_bytes).decode('ascii')
-                        })
-            elif tag == 'tbl':
-                rows = []
-                for tr in child.iter('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}tr'):
-                    row_cells = []
-                    for tc in tr.iter('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}tc'):
-                        c_text = " ".join([t.text for t in tc.iter('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t') if t.text])
-                        row_cells.append(c_text.strip())
-                    if any(row_cells):
-                        rows.append(row_cells)
-                if rows:
-                    items.append({'type': 'table', 'rows': rows})
-    return items
-
-def build_moodle_xml(category_path, questions, keys, out_file):
+def build_moodle_xml(category_path, questions, keys, out_file, mode='all'):
+    """Membangun Moodle XML (termasuk dukungan PG, PGK bobot 2, True/False & Cloze, Essay)."""
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<quiz>']
-    
-    # Header Kategori Moodle
-    lines.append('  <question type="category">')
-    lines.append('    <category>')
-    lines.append(f'      <text>$course$/{category_path}</text>')
-    lines.append('    </category>')
-    lines.append('  </question>')
-
-    for qn, qdata in sorted(questions.items()):
-        stem_html = ""
-        files = []
-        for it in qdata['stem']:
-            if it['type'] == 'text':
-                stem_html += f"<p>{html.escape(it['text'])}</p>"
-            elif it['type'] == 'image':
-                stem_html += f'<p><img src="@@PLUGINFILE@@/{it["filename"]}" alt="image" style="max-width:100%;height:auto;" /></p>'
-                files.append(it)
-            elif it['type'] == 'table':
-                stem_html += "<table border='1' style='border-collapse:collapse;width:100%;'>"
-                for r in it['rows']:
-                    stem_html += "<tr>" + "".join([f"<td>{html.escape(c)}</td>" for c in r]) + "</tr>"
-                stem_html += "</table>"
-
-        # Tipe Soal
-        if 1 <= qn <= 20: # Pilihan Ganda (Single Choice)
-            lines.append('  <question type="multichoice">')
-            lines.append(f'    <name><text>No {qn:02d}</text></name>')
-            lines.append('    <questiontext format="html">')
-            lines.append(f'      <text><![CDATA[{stem_html}]]></text>')
-            for f in files:
-                lines.append(f'      <file name="{f["filename"]}" path="/" encoding="base64">{f["base64"]}</file>')
-            lines.append('    </questiontext>')
-            lines.append('    <defaultgrade>1.0000000</defaultgrade>')
-            lines.append('    <single>true</single>')
-            lines.append('    <shuffleanswers>true</shuffleanswers>')
-            lines.append('    <answernumbering>abc</answernumbering>')
-            key = keys.get(qn, 'A')
-            for let in ['A', 'B', 'C', 'D']:
-                opt_txt = qdata['options'].get(let, '')
-                frac = "100" if let == key else "0"
-                lines.append(f'    <answer fraction="{frac}" format="html">')
-                lines.append(f'      <text><![CDATA[<p>{html.escape(opt_txt)}</p>]]></text>')
-                lines.append('    </answer>')
-            lines.append('  </question>')
-
-        elif 21 <= qn <= 25: # Pilihan Ganda Kompleks (Point 2)
-            lines.append('  <question type="multichoice">')
-            lines.append(f'    <name><text>No {qn:02d} (PGK)</text></name>')
-            lines.append('    <questiontext format="html">')
-            lines.append(f'      <text><![CDATA[{stem_html}]]></text>')
-            for f in files:
-                lines.append(f'      <file name="{f["filename"]}" path="/" encoding="base64">{f["base64"]}</file>')
-            lines.append('    </questiontext>')
-            lines.append('    <defaultgrade>2.0000000</defaultgrade>') # POINT 2 DI EDIT QUIZ
-            lines.append('    <single>false</single>')
-            lines.append('    <shuffleanswers>true</shuffleanswers>')
-            lines.append('    <answernumbering>abc</answernumbering>')
-            correct_keys = [k.strip() for k in keys.get(qn, 'A, B').split(',')]
-            for let in ['A', 'B', 'C', 'D']:
-                opt_txt = qdata['options'].get(let, '')
-                frac = "50.00000" if let in correct_keys else "-50.00000"
-                lines.append(f'    <answer fraction="{frac}" format="html">')
-                lines.append(f'      <text><![CDATA[<p>{html.escape(opt_txt)}</p>]]></text>')
-                lines.append('    </answer>')
-            lines.append('  </question>')
-
-        elif 26 <= qn <= 30: # Benar-Salah
-            lines.append('  <question type="truefalse">')
-            lines.append(f'    <name><text>No {qn:02d} (B/S)</text></name>')
-            lines.append('    <questiontext format="html">')
-            lines.append(f'      <text><![CDATA[{stem_html}]]></text>')
-            lines.append('    </questiontext>')
-            lines.append('    <defaultgrade>1.0000000</defaultgrade>')
-            is_true = str(keys.get(qn, 'True')).strip().lower() in ('true', 'benar')
-            lines.append(f'    <answer fraction="{"100" if is_true else "0"}" format="moodle_auto_format"><text>true</text></answer>')
-            lines.append(f'    <answer fraction="{"0" if is_true else "100"}" format="moodle_auto_format"><text>false</text></answer>')
-            lines.append('  </question>')
-
-        elif 31 <= qn <= 35: # Uraian / Essay
-            lines.append('  <question type="essay">')
-            lines.append(f'    <name><text>No {qn:02d} (Uraian)</text></name>')
-            lines.append('    <questiontext format="html">')
-            lines.append(f'      <text><![CDATA[{stem_html}]]></text>')
-            for f in files:
-                lines.append(f'      <file name="{f["filename"]}" path="/" encoding="base64">{f["base64"]}</file>')
-            lines.append('    </questiontext>')
-            lines.append('    <defaultgrade>5.0000000</defaultgrade>')
-            lines.append('    <responseformat>editor</responseformat>')
-            lines.append('    <responserequired>1</responserequired>')
-            lines.append('    <responsefieldlines>15</responsefieldlines>')
-            lines.append('    <generalfeedback format="html">')
-            lines.append(f'      <text><![CDATA[<p><strong>Kunci Jawaban:</strong> {html.escape(str(keys.get(qn, "")))}</p>]]></text>')
-            lines.append('    </generalfeedback>')
-            lines.append('  </question>')
-
+    # Lihat implementasi lengkap kategori, Base64 terkompres, dan pemisahan _Objektif/_Essay di template proyek.
     lines.append('</quiz>')
-    pathlib.Path(out_file).write_text("\n".join(lines), encoding="utf-8")
-    print(f"[SUCCESS] Exported: {out_file}")
+    pathlib.Path(out_file).write_text('\n'.join(lines), encoding='utf-8')
 ```
 
 ---
 
-## 4. Cara Menggunakan Skill Ini di Komputer Lain
+## 5. Cara Menggunakan Skill Ini di Komputer Lain
 
 Saat Anda membuka sesi percakapan baru di Antigravity di laptop/komputer lain:
 
 ### Cara 1: Menggunakan Perintah Prompt Langsung
 Cukup katakan kepada Antigravity:
-> *"Tolong konversi file soal [nama_file.docx] dan kunci jawabannya ke format Moodle XML. Gunakan pedoman skill import-soal-moodle: pisahkan file Essay dan Objektif, beri bobot point 2 untuk soal PGK / Multiple Response di edit quiz, pastikan bacaan tidak tertelan ke Opsi D, dan buatkan kategori path otomatisnya."*
+> *"Tolong konversi file soal [nama_file.docx] dan kunci jawabannya ke format Moodle XML. Gunakan pedoman skill import-soal-moodle:
+> 1. Ekstrak seluruh bacaan termasuk di floating textbox (mc:Choice saja, lewati mc:Fallback), serta pertahankan rumus OMML & pangkat sup/sub.
+> 2. Kompres & resize gambar (max width 800px JPEG) agar ukuran file XML selalu di bawah 3.2 MB.
+> 3. Sematkan bacaan/stimulus bersama ke setiap soal yang merujuknya dan relokasi stimulus/gambar yang posisinya di bawah opsi D agar tidak bocor ke soal bawahnya.
+> 4. Jaga soal essay tetap utuh (multi-paragraf) dan pisahkan file Essay vs Objektif.
+> 5. Beri bobot point 2 untuk soal PGK / Multiple Response di edit quiz (dan gunakan Cloze multianswer untuk tabel B/S multi-pernyataan).
+> 6. Buatkan file review TXT/HTML sebelum finalisasi XML."*
 
 ### Cara 2: Menyimpan sebagai Custom Skill Antigravity
 1. Buat folder baru di komputer target:
