@@ -1,16 +1,13 @@
 {
-  "version": "2.30.0",
-  "build": 2026120102,
+  "version": "2.30.1",
+  "build": 2026120201,
   "theme_build": 2026112406,
-  "release_date": "2026-12-01",
-  "name": "CBT Admin Nusantara v2.30.0 (Fitur Edit Soal di Pratinjau XML)",
+  "release_date": "2026-12-02",
+  "name": "CBT Admin Nusantara v2.30.1 (Sinkronisasi Katalog Vercel & GitHub Real-Time)",
   "changelog": [
-    "Edit Soal Langsung di Pratinjau: Setiap butir soal XML dapat diedit langsung judulnya, bobot skornya, teks pertanyaannya, dan pilihan jawabannya sebelum dipasang ke Moodle",
-    "Pengubah Kunci Jawaban Interaktif: Tombol radio fleksibel untuk memindahkan atau menentukan opsi kunci jawaban benar (100%)",
-    "Tambah & Hapus Opsi Jawaban: Fleksibilitas menambah opsi baru (E, F, dll) atau menghapus opsi yang tidak diinginkan",
-    "Hapus Butir Soal: Tombol hapus butir soal individual langsung dari modal pratinjau lengkap dengan penomoran ulang otomatis",
-    "Generator Moodle XML Otomatis: Hasil editan otomatis dikonversi kembali ke format standar Moodle XML saat dipasang ke kuis/course",
-    "Unduh XML Hasil Edit: Tombol unduh berkas XML yang telah diedit langsung ke komputer sebagai arsip lokal"
+    "Prioritas Fallback Vercel Mirror: Jika GitHub API mencapai batas rate-limit, katalog soal otomatis diambil langsung dari Vercel tanpa jeda CDN cache",
+    "Sinkronisasi Katalog 52 Paket Soal: Seluruh paket soal terbaru (IPA, SBK, dll) disetel ke ALL agar langsung tampil di semua server CBT klien",
+    "Edit Soal Langsung di Pratinjau (v2.30.0): Edit judul, bobot, teks soal, pilihan jawaban, dan kunci jawaban langsung di modal pratinjau XML"
   ],
   "cbt_zip": "updates/cbtadmin.zip",
   "theme_zip": "updates/blue_boost.zip"
