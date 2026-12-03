@@ -1159,16 +1159,12 @@
           progressStatus.innerText = 'Memverifikasi sinkronisasi katalog GitHub...';
 
           if (successCount > 0) {
-            // Verifikasi langsung dengan catalog.json remote sebelum mengeluarkan notif selesai
             try {
               await new Promise(function(resolve) { setTimeout(resolve, 1500); });
-              var verifyRes = await fetch('bank_soal/catalog.json?t=' + Date.now());
-              if (verifyRes.ok) {
-                var vData = await verifyRes.json();
-                catalogData = vData || [];
-                document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
-                renderItems();
-              }
+              var vData = await fetchAllCatalogShards();
+              catalogData = vData || [];
+              document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
+              renderItems();
             } catch (vErr) {
               console.warn('Gagal memverifikasi catalog terkini:', vErr);
             }
@@ -1269,16 +1265,13 @@
             throw new Error(result.error || result.message || 'Gagal mengunggah ke server');
           }
 
-          statusText.innerText = 'Memverifikasi sinkronisasi catalog.json GitHub...';
+          statusText.innerText = 'Memverifikasi sinkronisasi katalog GitHub...';
           try {
             await new Promise(function(resolve) { setTimeout(resolve, 1500); });
-            var verifyRes = await fetch('bank_soal/catalog.json?t=' + Date.now());
-            if (verifyRes.ok) {
-              var vData = await verifyRes.json();
-              catalogData = vData || [];
-              document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
-              renderItems();
-            }
+            var vData = await fetchAllCatalogShards();
+            catalogData = vData || [];
+            document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';
+            renderItems();
           } catch (vErr) {
             console.warn('Gagal verifikasi catalog:', vErr);
           }
@@ -1474,10 +1467,30 @@
           document.getElementById('stat-version').innerText = 'v2.24.0';
         });
 
+      // Fetch sharded catalogs via index.json (with fallback to catalog.json)
+      async function fetchAllCatalogShards() {
+        var idxRes = await fetch('bank_soal/index.json?t=' + Date.now());
+        if (idxRes.ok) {
+          var idxData = await idxRes.json();
+          if (idxData && Array.isArray(idxData.shards) && idxData.shards.length > 0) {
+            var shardLists = await Promise.all(idxData.shards.map(function (s) {
+              return fetch(s.path + '?t=' + Date.now())
+                .then(function (r) { return r.ok ? r.json() : []; })
+                .catch(function () { return []; });
+            }));
+            return shardLists.reduce(function (acc, list) {
+              return acc.concat(Array.isArray(list) ? list : []);
+            }, []);
+          }
+        }
+        var fallbackRes = await fetch('bank_soal/catalog.json?t=' + Date.now());
+        if (!fallbackRes.ok) throw new Error('Gagal membaca katalog soal.');
+        return await fallbackRes.json();
+      }
+
       // Load Catalog Info
       function loadCatalog() {
-        fetch('bank_soal/catalog.json?t=' + Date.now())
-          .then(function (res) { return res.json(); })
+        fetchAllCatalogShards()
           .then(function (data) {
             catalogData = data || [];
             document.getElementById('stat-total-soal').innerText = catalogData.length + ' Paket Soal';

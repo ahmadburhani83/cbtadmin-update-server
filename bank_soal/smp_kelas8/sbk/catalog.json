@@ -1,0 +1,40 @@
+[
+  {
+    "id": "SMP8-SBK-KELAS-8-ASAS-GANJIL-2026-2027-OBJEKTIF",
+    "judul": "Kelas 8 - SBK ASAS Ganjil 2027 Objektif - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "8",
+    "mapel": "SBK ASAS Ganjil 2027 Objektif",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 1,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "ukuran_mb": 0.18,
+    "tanggal_rilis": "2026-12-02",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "sbk"
+  },
+  {
+    "id": "SMP8-SBK-KELAS-8-ASAS-GANJIL-2026-2027-ESSAY",
+    "judul": "Kelas 8 - SBK ASAS Ganjil 2027 Essay - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "8",
+    "mapel": "SBK ASAS Ganjil 2027 Essay",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 5,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "ukuran_mb": 0.05,
+    "tanggal_rilis": "2026-12-02",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "sbk"
+  }
+]

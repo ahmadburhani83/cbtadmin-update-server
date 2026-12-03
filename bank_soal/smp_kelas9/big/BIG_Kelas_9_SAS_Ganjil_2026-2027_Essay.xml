@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Inggris/Kelas_9/Uraian Essay</text>
+    </category>
+  </question>
+  <question type="essay">
+    <name><text>No 01 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Indirect Question  : The knight asked where the magic fountain was.</p><p>The Indirect Question above is correctly formed from its Direct Question.</p><p>D. Answer the following questions correctly!</p><p>The text</p><p>An Unforgettable Camping Trip</p><p>Last month, my class went on an outdoor adventure trip to Mount Bromo. We arrived at the campsite late in the afternoon and immediately pitched our tents before darkness fell.</p><p>While we were preparing dinner over a small campfire, a sudden heavy rain started to fall. Everyone panicked and ran to take shelter in the main wooden hall. Unfortunately, I realized that my backpack was still outside near the fire. As soon as the rain stopped, I rushed back to get my bag, but my clothes and sleeping bag were already soaked. Despite the cold night and wet gear, my friends shared their spare blankets with me, and we spent the rest of the night drinking hot chocolate and telling scary stories.</p><p>It was a challenging night, but I learned the importance of teamwork and friendship. It became one of the most memorable journeys of my middle school years.</p><p>“While we were preparing dinner over a small campfire, a sudden heavy rain started to fall.&quot;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Penskoran &amp; Kunci Jawaban:</strong></p><p>Ongoing action: we were preparing dinner. Interrupting action: a sudden heavy rain started to fall.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 02 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Identify which action was ongoing (in progress) and which action interrupted it.</p><p>The text</p><p>An Unforgettable Camping Trip</p><p>Last month, my class went on an outdoor adventure trip to Mount Bromo. We arrived at the campsite late in the afternoon and immediately pitched our tents before darkness fell.</p><p>While we were preparing dinner over a small campfire, a sudden heavy rain started to fall. Everyone panicked and ran to take shelter in the main wooden hall. Unfortunately, I realized that my backpack was still outside near the fire. As soon as the rain stopped, I rushed back to get my bag, but my clothes and sleeping bag were already soaked. Despite the cold night and wet gear, my friends shared their spare blankets with me, and we spent the rest of the night drinking hot chocolate and telling scary stories.</p><p>It was a challenging night, but I learned the importance of teamwork and friendship. It became one of the most memorable journeys of my middle school years.</p><p>Analyze the structure of the text by writing down which paragraphs belong to orientation, events, and re-orientation!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Penskoran &amp; Kunci Jawaban:</strong></p><p>Orientation (Paragraph 1): Characters (writer and classmates), time (last month), location (Mount Bromo), activity (camping). Events (Paragraph 2): Setting up tent, rain, running to wooden hall, soaked bag, sharing blankets. Re-orientation (Paragraph 3): Felt happy and learned togetherness.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 03 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The text</p><p>The Whispering Crystal</p><p>Long ago, in the hidden village of Eldoria, a young boy named Leo discovered an ancient blue crystal glowing under a giant oak tree. Suddenly, the crystal spoke to him in a soft voice, saying, &quot;Beware, Leo! The Dark Shadow is waking up, and only the Golden Feather can seal it away.&quot;</p><p>Deeply astonished, Leo asked the crystal, &quot;Where can I find the Golden Feather?&quot; The crystal advised him to climb the Mist Peak before sunrise. However, when Leo reached the mountain slope, a giant rock monster blocked his path and created a severe earthquake to stop him from climbing.</p><p>Seeing the monster&#x27;s anger, Leo realized that the creature was not evil; it was just in pain because a sharp iron spear was stuck in its right foot. Instead of attacking, Leo bravely approached the beast and pulled out the spear. Grateful for his help, the rock monster knelt down and gently carried Leo on its back straight to the summit of Mist Peak just as the sun began to rise.</p><p>How did Leo solve the problem, and what moral lesson can be learned from his action?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Penskoran &amp; Kunci Jawaban:</strong></p><p>Solution: Leo saw the monster in pain due to an iron spear in its leg and pulled it out. Moral lesson: Do not judge by appearance; empathy can turn enemies into friends.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 04 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The Seven-Day Journey</p><p>Last Monday, Aria entered a magical forest. She wanted to find the Crystal Moon. Her journey was planned for 7 days.</p><p>On the first day, she walked 12 kilometers. On the second day, she walked 8 kilometers. On the third day, she rested because she was tired. On the fourth day, she walked 10 kilometers. On the fifth day, she walked 6 kilometers. On the sixth day, she walked 9 kilometers, and on the seventh day, she walked another 9 kilometers. Finally, she arrived at the Crystal Moon.</p><p>How far did Aria walk in total? Explain your calculation!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Penskoran &amp; Kunci Jawaban:</strong></p><p>Total distance: 12 + 8 + 10 + 6 + 9 + 9 = 54 kilometers.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 05 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The Magic Bridge</p><p>Leo had to cross a magical bridge to save his sister. The bridge was 30 meters long. Leo used a magic stone that could reduce the length of the bridge by 10 meters.</p><p>After using the stone, Leo crossed the bridge by walking 4 meters every minute.</p><p>How many minutes did Leo need to cross it?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Penskoran &amp; Kunci Jawaban:</strong></p><p>Calculation: 30 - 10 = 20 meters; 20 / 4 = 5 minutes.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>

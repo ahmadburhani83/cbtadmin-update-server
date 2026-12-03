@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/PJOK/Kelas_9/Pilihan Ganda</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 01</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam permainan sepak bola, seorang pemain mengoper bola kepada teman yang berada dalam posisi bebas. Teknik tersebut bertujuan untuk ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menghentikan permainan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>mempertahankan penguasaan bola dan membangun serangan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>memperlambat gerakan teman</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menghalangi pergerakan lawan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 02</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Saat bola datang mendatar dengan kecepatan sedang, bagian kaki yang paling tepat digunakan untuk mengontrol bola adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>ujung kaki</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>tumit</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>kaki bagian dalam</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>lutut</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 03</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan situasi berikut!</p><p>Raka akan mengoper bola kepada temannya yang berada sekitar 8 meter di depannya. Ia ingin menghasilkan operan yang akurat dan mudah diterima.</p><p>Teknik yang paling tepat digunakan Raka adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menendang dengan ujung kaki</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>menggunakan kaki bagian dalam</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menggunakan tumit</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menggunakan telapak kaki</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 04</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gerakan membawa bola dengan sentuhan kaki secara terus-menerus sambil bergerak ke daerah lawan disebut ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>passing</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>shooting</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dribbling</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>heading</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 05</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pemain membawa bola dan melihat lawan berada tepat di depannya. Agar bola tetap dikuasai dan pemain dapat mencari ruang, tindakan yang tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menendang bola sekuat-kuatnya</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>menggiring bola dengan kontrol yang baik sambil mencari ruang</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>membiarkan bola keluar lapangan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>langsung melakukan lemparan ke dalam</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 06</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam melakukan heading, bagian kepala yang tepat digunakan untuk menyundul bola adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>bagian belakang kepala</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dahi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>ubun-ubun</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>belakang telinga</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 07</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pada saat melakukan lemparan ke dalam dalam permainan sepak bola, bola harus dilempar ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>dengan satu tangan dari samping</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dengan kedua tangan dari belakang kepala</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menggunakan kaki</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>dengan satu tangan dari bawah</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 08</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Seorang penjaga gawang melihat bola datang rendah menuju sisi kanan gawang. Tindakan yang tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>membelakangi bola</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>berusaha menangkap atau menghalau bola dengan teknik yang tepat</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>meninggalkan gawang</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>membiarkan bola masuk</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 09</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Passing bawah dalam permainan bola voli umumnya digunakan untuk ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>menerima bola atau servis lawan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>melakukan smash dari atas net</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>melakukan blok</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>melakukan pergantian pemain</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pada saat melakukan passing bawah, kedua lengan sebaiknya ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>ditekuk dan berjauhan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dirapatkan dan diluruskan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>diangkat di atas kepala</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>diletakkan di belakang badan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan situasi berikut!</p><p>Saat melakukan passing bawah, bola selalu memantul ke belakang sehingga tidak menuju teman yang dituju. Kemungkinan kesalahan yang dilakukan adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>posisi badan dan arah lengan kurang tepat</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kaki terlalu kuat</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>pandangan terlalu fokus pada teman</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kedua tangan terlalu dekat dengan badan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 12</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Passing atas biasanya digunakan ketika pemain ingin ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menerima bola dengan kaki</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>memberikan umpan kepada teman untuk melakukan serangan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>melakukan lemparan ke dalam</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menghentikan permainan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 13</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam melakukan servis bawah, bola dipukul dengan ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kepala</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kaki</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>tangan atau lengan bagian bawah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>siku bagian belakang</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 14</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Servis atas dilakukan dengan cara ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>memukul bola dari bawah tanpa melambungkan bola</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>melambungkan bola kemudian memukulnya dari atas</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menendang bola melewati net</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menggulirkan bola ke daerah lawan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 15</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tim A kesulitan menerima servis lawan yang datang cukup keras. Agar penerimaan servis lebih efektif, pemain sebaiknya ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>berdiri tegak tanpa bergerak</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>memperhatikan arah bola dan menyesuaikan posisi tubuh</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>membelakangi net</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menutup mata saat bola dating</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam permainan bola voli, kombinasi passing bawah dan passing atas diperlukan agar ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>pemain dapat menguasai dan mengarahkan bola sesuai kebutuhan permainan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>permainan menjadi lebih lambat</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>pemain tidak perlu bergerak</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>bola selalu keluar lapangan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 17</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam latihan sepak bola, kelompok A melakukan 20 kali passing. Sebanyak 16 passing berhasil diterima teman dengan baik. Persentase keberhasilan passing kelompok A adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>60%</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>70%</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>80%</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>90%</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 18</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sikap kuda-kuda dalam taekwondo berfungsi terutama untuk ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>memperindah gerakan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>menjaga keseimbangan dan kesiapan tubuh</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mempercepat kelelahan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengurangi konsentrasi</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 19</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Saat menghadapi serangan lawan, seorang pesilat taekwondo melakukan tangkisan untuk melindungi bagian tubuhnya. Hal utama yang harus diperhatikan adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>keseimbangan, ketepatan gerakan, dan posisi tubuh</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>memejamkan mata</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>membelakangi lawan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>bergerak tanpa arah</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 20</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sebelum melakukan aktivitas senam lantai, hal yang paling penting dilakukan adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>langsung melakukan gerakan sulit</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>melakukan pemanasan dan memastikan tempat aman</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>berlari tanpa aturan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mencoba gerakan tanpa pengawasan</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/PJOK/Kelas_9/Pilihan Ganda Kompleks</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 21 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan teknik-teknik berikut!</p><p>Dua teknik yang termasuk teknik dasar permainan sepak bola adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Servis atas</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Dribbling</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Blocking</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Passing</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 22 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perhatikan pernyataan berikut!</p><p>Dua pernyataan yang benar adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Passing bawah dapat digunakan untuk menerima servis lawan.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Passing atas dilakukan dengan menggunakan kaki.</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Passing atas dapat digunakan untuk memberikan umpan kepada teman.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Passing bawah hanya digunakan untuk melakukan smash.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 23 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam latihan taekwondo, seorang siswa mempelajari beberapa teknik dasar. Teknik yang termasuk dalam latihan tersebut adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Passing bawah</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Sikap kuda-kuda</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Servis bawah</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Tangkisan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 24 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sebelum melakukan aktivitas senam lantai, siswa harus memperhatikan keselamatan. Tindakan yang tepat adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Melakukan pemanasan sebelum latihan.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Langsung mencoba gerakan yang sulit.</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Memastikan matras dan tempat latihan dalam kondisi aman.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Melakukan gerakan tanpa memperhatikan kemampuan tubuh.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 25 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam sebuah permainan sepak bola, kerja sama tim sangat diperlukan. Perilaku yang menunjukkan kerja sama yang baik adalah ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Menggiring bola sendiri tanpa memperhatikan posisi teman.</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Berkomunikasi dengan teman satu tim selama permainan.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Mengabaikan strategi yang telah disepakati.</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Mengoper bola kepada teman yang berada pada posisi yang lebih menguntungkan.</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/PJOK/Kelas_9/Benar Salah</text>
+    </category>
+  </question>
+  <question type="truefalse">
+    <name><text>No 26 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Passing menggunakan kaki bagian dalam dapat membantu menghasilkan operan yang lebih terarah dalam sepak bola.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 27 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Passing bawah dalam bola voli hanya dapat digunakan untuk melakukan smash.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 28 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sikap kuda-kuda dalam taekwondo membantu menjaga keseimbangan tubuh.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 29 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Melakukan pemanasan sebelum senam lantai tidak diperlukan apabila gerakannya sederhana.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 30 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Kerja sama dan komunikasi dapat membantu meningkatkan efektivitas permainan sebuah tim.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+</quiz>

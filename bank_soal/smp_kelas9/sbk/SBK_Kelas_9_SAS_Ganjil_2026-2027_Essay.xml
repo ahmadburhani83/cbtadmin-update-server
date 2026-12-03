@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Seni_Budaya/Kelas_9/Uraian Essay</text>
+    </category>
+  </question>
+  <question type="essay">
+    <name><text>No 01 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ada beberapa langkah yang harus di lalui dalam membuat Poster,Sebutkan langkah langkah tersebut .....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>langkah yang harus di lalui dalam membuat Poster<br/>Tahapan Membuat Poster<br/>Tentukan topik dan tujuan: Tentukan hal yang ingin dibahas (seperti kesehatan atau kegiatan sosial) serta tujuannya (untuk promosi atau sosialisasi).<br/>Buat kalimat singkat dan persuasif: Susun teks yang padat, jelas, dan bersifat mengajak agar mudah dibaca dalam waktu singkat.<br/>Gunakan gambar yang relevan: Pilih ilustrasi atau foto yang mendukung isi pesan dan buat proporsinya cukup besar.<br/>Gunakan warna mencolok: Pilih kombinasi warna kontras yang menarik perhatian pembaca dari kejauhan.<br/>Tentukan media yang tepat: Sesuaikan ukuran dan jenis media dengan lokasi tempat poster akan ditempel.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 02 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sebutkan Fungsi Pameran di Sekolah ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>Fungsi Pameran di Sekolah<br/>Fungsi Pameran di Sekolah<br/>Sarana Ekspresi Diri: Menjadi media bagi siswa untuk mengungkapkan perasaan, gagasan, dan ide melalui karya seni.<br/>Peningkatan Kreativitas: Merangsang semangat siswa untuk terus berkarya dan melahirkan inovasi seni yang baru.<br/>Media Komunikasi: Menghubungkan pencipta karya (siswa) dengan penikmat atau pengamat karya (apresiator).<br/>Membangkitkan Motivasi: Menumbuhkan rasa percaya diri dan motivasi untuk menghasilkan karya yang lebih baik.<br/>Sarana Belajar Sosial: Melatih kerja sama tim, rasa tanggung jawab, dan kemampuan menilai sebuah karya</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 03 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sebutkan beberapa tahapan umum yang dapat diikuti untuk menggambar dengan baik ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>beberapa tahapan umum yang dapat diikuti untuk menggambar dengan baik<br/>Tahapan Menggambar<br/>Menyiapkan Alat dan Bahan: Siapkan kertas, pensil dengan tingkat kekerasan yang sesuai (seperti HB atau 2B), penghapus, dan penggaris jika diperlukan.<br/>Menentukan Objek: Tentukan benda, model, atau konsep yang ingin Anda gambar, baik dari alam, foto, maupun khayalan<br/>Membuat Sketsa Kasar: Buat garis tipis dan bentuk dasar objek untuk mengatur proporsi, komposisi, serta tata letak pada kertas<br/>Menyempurnakan Detail: Pertegas bentuk utama dan tambahkan detail-detail penting pada objek agar gambar terlihat lebih hidup<br/>Pemberian Gelap Terang (Arsir/Pewarnaan): Berikan efek bayangan, warna, atau teknik arsir untuk menciptakan dimensi, kedalaman, dan volume pada gambar.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 04 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sebutkan 3 contoh karya dua dimensi dan tiga dimensi ...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>3 contoh karya dua dimensi dan tiga dimensi ...<br/>Karya Seni Dua Dimensi (2D)<br/>Karya seni yang hanya memiliki ukuran panjang dan lebar, serta hanya bisa dilihat dari satu arah (depan). [1]<br/>Lukisan: Karya yang dibuat dengan memulaskan cat pada bidang datar seperti kanvas atau kertas.<br/>Fotografi: Gambar yang dihasilkan melalui proses pencahayaan menggunakan kamera<br/>Gambar: Bentuk goresan garis atau warna di atas permukaan datar menggunakan pensil atau tinta<br/>Karya Seni Tiga Dimensi (3D)<br/>Patung: Benda tiruan bentuk manusia atau hewan yang dibuat dari batu, kayu, atau logam<br/>Vas Bunga: Wadah tiga dimensi yang memiliki volume untuk menempatkan bunga.<br/>Kursi: Perabot duduk yang memiliki bentuk fisik nyata, ruang, dan ketebalan.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 05 (Uraian)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Jelaskan perbedaan menggambar dan mendesain ....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong><br/>Perbedaan menggambar dan mendesain<br/>Menggambar<br/>Fokus Utama: Menitikberatkan pada unsur garis, bentuk, dan struktur objek.<br/>Media: Menggunakan alat atau media kering seperti pensil, arang, atau krayon di atas kertas.<br/>Hasil: Bentuk dan rupa karya cenderung mirip atau meniru objek aslinya.<br/>Pengertian dan Langkah Mendesain<br/>Proses Berpikir: Melibatkan ide, kreativitas, dan pemecahan masalah untuk mencapai tujuan tertentu.<br/>Memadukan Unsur: Menata elemen seperti garis, bentuk, warna, dan ruang.<br/>Memperhatikan Fungsi dan Estetika: Hasil rancangan harus berguna secara fungsi dan indah dipandang.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "SMP7-PAIBP-KELAS-7-PAS-GANJIL-2026-2027-ESSAY",
+    "judul": "Kelas 7 - PAI & BP - Semester Ganjil (Essay)",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
+    "jenjang": "SMP",
+    "kelas": "7",
+    "mapel": "PAI & BP",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 5,
+    "waktu_menit": 90,
+    "tipe": "Essay",
+    "file_path": "bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
+    "ukuran_mb": 0.02,
+    "tanggal_rilis": "2026-11-29",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
+  },
+  {
+    "id": "SMP7-PAIBP-KELAS-7-PAS-GANJIL-2026-2027-OBJEKTIF",
+    "judul": "Kelas 7 - PAI & BP - Semester Ganjil (Objektif (PG))",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
+    "jenjang": "SMP",
+    "kelas": "7",
+    "mapel": "PAI & BP",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 40,
+    "waktu_menit": 90,
+    "tipe": "Objektif (PG)",
+    "file_path": "bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
+    "ukuran_mb": 0.38,
+    "tanggal_rilis": "2026-11-29",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
+  }
+]

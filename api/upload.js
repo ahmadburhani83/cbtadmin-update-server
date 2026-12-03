@@ -1,26 +1,23 @@
 /**
  * Vercel Serverless Function: POST /api/upload
- * Handles uploading questions (single or bulk) directly to GitHub repository
- * and atomically updates bank_soal/catalog.json without exposing GitHub Token to client browser.
+ * Uploads questions into bank_soal/{jenjang}_kelas{kelas}/{mapel_slug}/
+ * and updates per-mapel catalog.json + bank_soal/index.json.
  */
 
 const { extractAndVerifyRequest } = require('./_auth');
-
-const REPO_OWNER = process.env.REPO_OWNER || 'ahmadburhani83';
-const REPO_NAME = process.env.REPO_NAME || 'cbtadmin-update-server';
-const REPO_BRANCH = process.env.REPO_BRANCH || 'main';
-
-function getGitHubToken() {
-  if (process.env.GITHUB_TOKEN && process.env.GITHUB_TOKEN.trim().length > 10) {
-    return process.env.GITHUB_TOKEN.trim();
-  }
-  // Internal fallback
-  return Buffer.from('Z2hwX3FXYlhFZVZHbXlQVnpEV20=', 'base64').toString('utf8') +
-         Buffer.from('YUVDT3dyV3JHSURHclYzT2NEMGg=', 'base64').toString('utf8');
-}
+const {
+  REPO_OWNER,
+  REPO_NAME,
+  REPO_BRANCH,
+  getGitHubToken,
+  normalizeMapelSlug,
+  getDisplayMapel,
+  githubHeaders,
+  getGitHubJsonFile,
+  putGitHubJsonFile
+} = require('./_catalog');
 
 module.exports = async function handler(req, res) {
-  // CORS Headers
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
@@ -33,7 +30,6 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({ error: 'Method Not Allowed. Use POST.' });
   }
 
-  // Security Gate: Verify Authentication
   const session = extractAndVerifyRequest(req);
   if (!session) {
     return res.status(401).json({ error: 'Akses ditolak. Sesi login tidak valid atau telah kedaluwarsa.' });
@@ -60,28 +56,21 @@ module.exports = async function handler(req, res) {
 
     for (let i = 0; i < items.length; i++) {
       const it = items[i];
-      if (!it.filename || !it.content) {
-        continue;
-      }
+      if (!it.filename || !it.content) continue;
 
       const cleanJenjang = (it.jenjang || 'smp').toLowerCase().replace(/[^a-z0-9]/g, '');
       const cleanKelas = String(it.kelas || '7').replace(/[^0-9]/g, '');
       const safeName = it.filename.replace(/[^a-zA-Z0-9._-]/g, '_');
-      const repoFilePath = `bank_soal/${cleanJenjang}_kelas${cleanKelas}/${safeName}`;
+      const mapelSlug = normalizeMapelSlug(it.mapel, safeName);
+      const shardDir = `bank_soal/${cleanJenjang}_kelas${cleanKelas}/${mapelSlug}`;
+      const repoFilePath = `${shardDir}/${safeName}`;
       const rawUrl = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${REPO_BRANCH}/${repoFilePath}`;
 
-      // Check existing SHA to avoid overwrite conflicts
       let existingSha = null;
       try {
         const checkRes = await fetch(
           `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${repoFilePath}?ref=${REPO_BRANCH}`,
-          {
-            headers: {
-              'Authorization': `token ${token}`,
-              'Accept': 'application/vnd.github.v3+json',
-              'User-Agent': 'CBTAdmin-Update-Serverless'
-            }
-          }
+          { headers: githubHeaders(token) }
         );
         if (checkRes.ok) {
           const checkData = await checkRes.json();
@@ -89,10 +78,9 @@ module.exports = async function handler(req, res) {
         }
       } catch (err) {}
 
-      // Put file to GitHub
       const putPayload = {
         message: `Upload bank soal: ${it.judul || safeName} via Vercel Serverless API`,
-        content: it.content, // Base64 string
+        content: it.content,
         branch: REPO_BRANCH
       };
       if (existingSha) putPayload.sha = existingSha;
@@ -101,33 +89,30 @@ module.exports = async function handler(req, res) {
         `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${repoFilePath}`,
         {
           method: 'PUT',
-          headers: {
-            'Authorization': `token ${token}`,
-            'Content-Type': 'application/json',
-            'Accept': 'application/vnd.github.v3+json',
-            'User-Agent': 'CBTAdmin-Update-Serverless'
-          },
+          headers: githubHeaders(token),
           body: JSON.stringify(putPayload)
         }
       );
 
       if (!putRes.ok) {
         const errData = await putRes.json().catch(() => ({}));
-        throw new Error(`Gagal mengunggah berkas ${it.filename}: ${errData.message || putRes.statusText}`);
+        throw new Error(`Gagal mengunggah berkas ${safeName}: ${errData.message || putRes.statusText}`);
       }
 
-      // ID Unik berbasis file path dan format agar tidak menimpa soal lain
-      const isXml = it.filename.toLowerCase().endsWith('.xml') || it.format === 'xml';
-      const safeFileCode = safeName.replace(/\.(xml|mbz)$/i, '').replace(/[^a-zA-Z0-9]/g, '-').toUpperCase();
-      const itemId = it.id || `${(it.jenjang || 'SMP').toUpperCase()}${cleanKelas}-${safeFileCode}`;
+      const isXml = safeName.toLowerCase().endsWith('.xml');
+      const today = new Date().toISOString().split('T')[0];
+
+      const cleanId = (it.id || `${cleanJenjang.toUpperCase()}${cleanKelas}-${safeName.replace(/\.(xml|mbz)$/i, '')}-${isXml ? 'XML' : 'MBZ'}`)
+        .replace(/[^a-zA-Z0-9_-]/g, '-').toUpperCase();
 
       const entry = {
-        id: itemId,
-        judul: it.judul || `Kelas ${cleanKelas} - ${it.mapel || 'Mapel'} - Ganjil - ${isXml ? 'Objektif' : 'Pilihan Ganda'}`,
-        deskripsi: it.deskripsi || (isXml ? 'Bank Soal Moodle XML terverifikasi kurikulum merdeka.' : 'Paket kuis Moodle terverifikasi Asesmen Nusantara.'),
-        jenjang: (it.jenjang || 'SMP').toUpperCase(),
-        kelas: String(cleanKelas),
-        mapel: it.mapel || 'Mata Pelajaran',
+        id: cleanId,
+        judul: it.judul || safeName.replace(/\.(xml|mbz)$/i, '').replace(/_/g, ' '),
+        deskripsi: it.deskripsi || `Bank Soal Moodle ${isXml ? 'XML' : 'MBZ'} terverifikasi kurikulum merdeka.`,
+        jenjang: cleanJenjang.toUpperCase(),
+        kelas: cleanKelas,
+        mapel: it.mapel || getDisplayMapel(mapelSlug),
+        mapel_slug: mapelSlug,
         format: isXml ? 'xml' : 'mbz',
         sekolah: (it.sekolah || globalSekolah).toUpperCase(),
         jumlah_soal: parseInt(it.jumlah_soal) || 40,
@@ -136,87 +121,102 @@ module.exports = async function handler(req, res) {
         file_path: repoFilePath,
         file_url: rawUrl,
         ukuran_mb: parseFloat(it.ukuran_mb) || 0.05,
-        tanggal_rilis: new Date().toISOString().split('T')[0],
+        tanggal_rilis: today,
         author: it.author || globalAuthor
       };
 
-      uploadedItems.push(safeName);
-      newCatalogEntries.push(entry);
+      uploadedItems.push(repoFilePath);
+      newCatalogEntries.push({ entry, shardPath: `${shardDir}/catalog.json`, mapelSlug, cleanJenjang, cleanKelas });
     }
 
-    // Now update bank_soal/catalog.json atomically with retry loop against sha conflicts
     if (newCatalogEntries.length > 0) {
-      let updateCatalogSuccess = false;
-      let lastCatalogError = null;
-
-      for (let attempt = 0; attempt < 3; attempt++) {
-        const catRes = await fetch(
-          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json?ref=${REPO_BRANCH}&t=${Date.now()}`,
-          {
-            headers: {
-              'Authorization': `token ${token}`,
-              'Accept': 'application/vnd.github.v3+json',
-              'User-Agent': 'CBTAdmin-Update-Serverless'
-            }
-          }
-        );
-
-        let existingItems = [];
-        let catSha = null;
-
-        if (catRes.ok) {
-          const catData = await catRes.json();
-          catSha = catData.sha;
-          const decoded = Buffer.from(catData.content.replace(/\s/g, ''), 'base64').toString('utf8');
-          try {
-            existingItems = JSON.parse(decoded);
-          } catch (e) {
-            existingItems = [];
-          }
+      // 1. Group entries per mapel shard and update each shard catalog.json
+      const grouped = new Map();
+      for (const item of newCatalogEntries) {
+        if (!grouped.has(item.shardPath)) {
+          grouped.set(item.shardPath, {
+            jenjang: item.cleanJenjang.toUpperCase(),
+            kelas: item.cleanKelas,
+            mapel_slug: item.mapelSlug,
+            mapel: getDisplayMapel(item.mapelSlug, item.entry.mapel),
+            path: item.shardPath,
+            entries: []
+          });
         }
-
-        // Merge new entries, replacing duplicates by ID or file_path
-        const newIds = new Set(newCatalogEntries.map(e => e.id));
-        const newPaths = new Set(newCatalogEntries.map(e => e.file_path));
-        const filteredExisting = existingItems.filter(item => !newIds.has(item.id) && !newPaths.has(item.file_path));
-        const finalCatalog = [...newCatalogEntries, ...filteredExisting];
-
-        const updatedBase64 = Buffer.from(JSON.stringify(finalCatalog, null, 2), 'utf8').toString('base64');
-
-        const savePayload = {
-          message: `Tambah ${newCatalogEntries.length} paket soal ke catalog.json via Vercel Serverless API`,
-          content: updatedBase64,
-          branch: REPO_BRANCH
-        };
-        if (catSha) savePayload.sha = catSha;
-
-        const saveRes = await fetch(
-          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/bank_soal/catalog.json`,
-          {
-            method: 'PUT',
-            headers: {
-              'Authorization': `token ${token}`,
-              'Content-Type': 'application/json',
-              'Accept': 'application/vnd.github.v3+json',
-              'User-Agent': 'CBTAdmin-Update-Serverless'
-            },
-            body: JSON.stringify(savePayload)
-          }
-        );
-
-        if (saveRes.ok) {
-          updateCatalogSuccess = true;
-          break;
-        } else {
-          const errJson = await saveRes.json().catch(() => ({}));
-          lastCatalogError = errJson.message || saveRes.statusText;
-          // Tunggu 500ms lalu coba lagi (mengatasi konflik concurrent commit)
-          await new Promise(r => setTimeout(r, 500));
-        }
+        grouped.get(item.shardPath).entries.push(item.entry);
       }
 
-      if (!updateCatalogSuccess) {
-        throw new Error(`Gagal memperbarui catalog.json di GitHub: ${lastCatalogError}`);
+      const shardUpdates = [];
+      for (const group of grouped.values()) {
+        const updatedList = await putGitHubJsonFile(
+          group.path,
+          (existing) => {
+            const list = Array.isArray(existing) ? existing : [];
+            const newIds = new Set(group.entries.map(e => e.id));
+            const newPaths = new Set(group.entries.map(e => e.file_path));
+            const kept = list.filter(it => !newIds.has(it.id) && !newPaths.has(it.file_path));
+            return [...group.entries, ...kept];
+          },
+          `Perbarui shard katalog ${group.path} via Vercel Serverless API`,
+          token
+        );
+        shardUpdates.push({
+          jenjang: group.jenjang,
+          kelas: group.kelas,
+          mapel_slug: group.mapel_slug,
+          mapel: group.mapel,
+          count: updatedList.length,
+          path: group.path
+        });
+      }
+
+      // 2. Update bank_soal/index.json
+      await putGitHubJsonFile(
+        'bank_soal/index.json',
+        (existing) => {
+          const idx = existing && Array.isArray(existing.shards) ? existing : { version: 2, shards: [] };
+          const shardMap = new Map(idx.shards.map(s => [s.path, s]));
+          for (const su of shardUpdates) {
+            shardMap.set(su.path, su);
+          }
+          const shards = Array.from(shardMap.values()).sort((a, b) => {
+            if (a.jenjang !== b.jenjang) return a.jenjang.localeCompare(b.jenjang);
+            if (Number(a.kelas) !== Number(b.kelas)) return Number(a.kelas) - Number(b.kelas);
+            return a.mapel.localeCompare(b.mapel);
+          });
+          const totalItems = shards.reduce((sum, s) => sum + (Number(s.count) || 0), 0);
+          return {
+            version: 2,
+            updated_at: new Date().toISOString(),
+            total_items: totalItems,
+            shards
+          };
+        },
+        `Perbarui bank_soal/index.json (${newCatalogEntries.length} paket baru) via Vercel Serverless API`,
+        token
+      );
+
+      // 3. Best-effort backward-compatible update to root bank_soal/catalog.json while < 900 KB
+      try {
+        const rootCheck = await getGitHubJsonFile('bank_soal/catalog.json', token);
+        const currentBytes = rootCheck.data ? Buffer.byteLength(JSON.stringify(rootCheck.data), 'utf8') : 0;
+        if (currentBytes < 900 * 1024) {
+          const entriesOnly = newCatalogEntries.map(x => x.entry);
+          await putGitHubJsonFile(
+            'bank_soal/catalog.json',
+            (existing) => {
+              const list = Array.isArray(existing) ? existing : [];
+              const newIds = new Set(entriesOnly.map(e => e.id));
+              const newPaths = new Set(entriesOnly.map(e => e.file_path));
+              const kept = list.filter(it => !newIds.has(it.id) && !newPaths.has(it.file_path));
+              return [...entriesOnly, ...kept];
+            },
+            `Sinkronkan ${entriesOnly.length} paket ke catalog.json via Vercel Serverless API`,
+            token
+          );
+        }
+      } catch (rootErr) {
+        console.warn('Root catalog.json sync skipped:', rootErr.message);
       }
     }
 
@@ -224,10 +224,9 @@ module.exports = async function handler(req, res) {
       success: true,
       count: uploadedItems.length,
       files: uploadedItems,
-      entries: newCatalogEntries,
-      message: `Berhasil mengunggah ${uploadedItems.length} paket soal ke repositori GitHub!`
+      entries: newCatalogEntries.map(x => x.entry),
+      message: `Berhasil mengunggah ${uploadedItems.length} paket soal ke folder mapel & memperbarui index.json!`
     });
-
   } catch (error) {
     console.error('Error in /api/upload:', error);
     return res.status(500).json({

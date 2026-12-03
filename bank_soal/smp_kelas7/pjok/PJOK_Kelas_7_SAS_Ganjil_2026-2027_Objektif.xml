@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/PJOK/Kelas_7/Pilihan Ganda</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 01</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pada permainan sepak bola dikenal dengan istilah dribling yang berarti menggiring bola.Teknik dasar tersebut merupakan salah satu dasar dari permainan sepak bola yang wajib dikuasai oleh pemain sepak bola.jika permasalahannya pemain sepak bola operannya kepada teman sering terputus,maka bentuk latihan apa yang diterapkan oleh pemain agar mendapatkan hasil terbaik.....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>akurasi dribbling</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>akurasi passing</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>akurasi sprint</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>akurasi heading</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 02</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bentuk latihan yang tepat untuk melatih kecepatan lari pemain sepak bola adalah</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>lari sprint</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>lari estafet</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>lari jarak jauh</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>joging</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 03</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gambar disamping menunjukkan salah satu pemain sedang melakukan gerakan</p><p><img src="@@PLUGINFILE@@/pjok7_q3_stem_1.jpeg" alt="pjok7_q3_stem_1.jpeg" style="max-width:100%;height:auto;" /></p>]]></text>
+      <file name="pjok7_q3_stem_1.jpeg" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>control</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>jumping</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>passing</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>heading</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 04</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam permainan sepak bola antar kelas, Tim VII-A sering kehilangan bola. Pemain terlalu lama menggiring dan jarang mengoper. Saat diserang, semua pemain maju sehingga area pertahanan kosong. coach menyarankan menggunakan passing pendek, komunikasi, dan pembagian posisi yang baik. Penyebab utama Tim VII-A sering kehilangan bola adalah</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>terlalu banyak shooting</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dribling terlalu lama</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>jumlah pemain tidak sama</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>lapangan terlalu luas</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 05</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam permainan sepak bola dikenal istilah wasit sebagai pengadil dilapangan salah satunya adalah wasit garis,secara garis besar apa tugas wasit garis dalam permainan sepak bola kecuali</p><p><img src="@@PLUGINFILE@@/pjok7_q5_stem_1.jpeg" alt="pjok7_q5_stem_1.jpeg" style="max-width:100%;height:auto;" /></p>]]></text>
+      <file name="pjok7_q5_stem_1.jpeg" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>memutuskan pelanggaran posisi atau offside</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>memutuskan keluar masuknya bola</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>memberi masukan kepada wasit tengah terkait pengambilan keputusan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>memberi kartu kuning untuk pelanggaran ringan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 06</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Cermati kalimat berikut</p><p>1. tongkat pemukul	4.bendera kecil</p><p>2. tiang hinggap	5.shuthecock</p><p>3. bola	6.lapangan</p><p>Berikut adalah alat yang tidak dipergunakan dalam pertandingan kasti adalah</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1,2,5</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1,2,3</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2,3,4</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>1,3,6</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 07</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Induk permainan bola voli di Indonesia adalah</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>PERBASI</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>PBSI</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>PBVSI</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>PASI</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 08</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gambar disamping menunjukkan teknik dasar bola voly yaitu...</p><p><img src="@@PLUGINFILE@@/pjok7_q8_stem_1.jpeg" alt="pjok7_q8_stem_1.jpeg" style="max-width:100%;height:auto;" /></p>]]></text>
+      <file name="pjok7_q8_stem_1.jpeg" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>blocking</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>smash</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>serve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>passing</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 09</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Permainan bola basket adalah salah satu permainan bola besar yang dimana pada permainan tersebut membutuhkan kekompakan team untuk memainkannya.menurut kalian permulaan permainan bola basket diawali dengan dilakukannya</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>bola loncat</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>smash</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>serve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>blocking</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Teknik mengoper bola dari depan dada kepada rekan satu tim dengan dorongan lurus kedua tangan disebut....</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>chess pass</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>bounce pass</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>side pass</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>over head pass</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pada saat menggiring bola basket (dribbling), bagian tangan yang digunakan untuk menekan bola adalah.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>punggung tangan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>pergelangan tangan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>telapak tangan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>jari jari tangan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 12</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dani melakukan servis pendek backhand pada permainan bulutangkis, namun shuttlecock sering kali melambung terlalu tinggi di atas garis net sehingga mudah diserang lawan. Berdasarkan analisis mekanika gerak, penyesuaian yang harus dilakukan Dani adalah...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengayunkan raket dari atas dada tenaga penuh</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengeraskan pegangan raket pada posisi garis serve</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>mengurangi ayunan pergelangan tangan dan mengontrol dorongan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mendorong raket dari siku dan lengan secara kuat</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 13</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pukulan cepat, tajam, dan mendarat dekat net lawan yang dilakukan dengan sentuhan halus tanpa mengandalkan tenaga besar disebut...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>smash</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>drive</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dropshoot</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>lob</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 14</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pada sistem nilai rally point 21, jika pemain yang memegang servis memiliki angka ganjil (misalnya 7 poin), posisi tempat berdiri saat melalukan servis adalah di...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>sebelah kiri pemain</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>sebelah kanan pemain</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>bagian depan sisi lapangan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>bagian belakang sisi lapangan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 15</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pada pelaksanaan start jongkok untuk lari jarak pendek, posisi tubuh atlet ketika mendengar aba-aba &quot;Bersedia&quot; yang tepat adalah...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengayunkan lengan dengan kuat didepan dada dengan kuat</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mendorong kaki depan sejauh mungkin</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>menempelkan lutut kaki belakang pada tanah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mengangkat panggul keatas sampai lebih tinggi pantat</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Seorang pelari menempatkan lutut kaki belakang sejajar dengan tumit kaki depan saat berada di posisi start. Jenis start jongkok yang digunakan pelari tersebut adalah...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>medium start</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>standing start</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>serve start</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>long start</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 17</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Teknik memasuki garis finish yang paling efektif dan sesuai dengan standar perlombaan lari jarak pendek adalah...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>melompat tinggi tepat didepan garis finish</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>menoleh kesamping untuk melihat pelari lain</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>mencondongkan dada ke depan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>mempercepat ayunan tangan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 18</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Kemampuan tubuh untuk melakukan aktivitas sehari-hari tanpa mengalami kelelahan yang berlebihan dan masih memiliki cadangan tenaga dinamakan...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kesegaran rohani</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>kebugaran jasmani</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>ketahanan tubuh</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kesehatan jasmani</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 19</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dalam materi kebugaran jasmani ada seorang atlet A menempuh lari lurus 100 meter dalam 11 detik, sedangkan atlet B mampu berlari zig-zag melintasi rintangan dengan perubahan arah cepat tanpa kehilangan keseimbangan. Manakah pasangan komponen kebugaran yang paling dominan dari kedua atlet tersebut?…</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kecepatan reaksi pada atlet A dan daya ledak pada atlet B</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kekuatan maksimal pada atlet A dan keseimbangan statis pada atlet B</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>kecepatan linier pada atlet A dan kelincahan pada atlet B</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>daya tahan aerobik pada atlet A dan kelenturan pada atlet B</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 20</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Latihan berupa sit-up yang dilakukan secara teratur bertujuan utama untuk meningkatkan kekuatan dan daya tahan otot bagian...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dinding perut</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>lengan dan dada</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>punggung bawah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>tungkai dan betis</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/PJOK/Kelas_7/Pilihan Ganda Kompleks</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name><text>No 21 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Semua cabang olahraga pasti terdapat aturan permainan. Aturan dibuat dengan tujuan agar tidak terjadi kecurangan atau hal-hal yang tidak diinginkan ketika pertandingan berlangsung. Pemain dianggap melakukan pelanggaran dalam sepak bola apabila...</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>menciderai kaki lawan dengan</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>menendang bola dengan dua kaki</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>menendang bola dengan keras ke gawang lawan</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>menyentuh bola dengan tangan bagi libero</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 22 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Manakah dari pernyataan berikut yang **BENAR** mengenai teknik dasar *passing* bawah dalam permainan bola voli?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>sikap kedua kaki dibuka selebar bahu dengan lutut agak ditekuk</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>perkenaan bola tepat pada ujung jari-jari tangan yang direnggangkan</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>kedua lengan diluruskan ke depan bawah dan dirapatkan</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>perkenaan bola berada pada permukaan ujung lengan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 23 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Induk organisasi permainan sepak bola nasional maupun internasional yang kita ketahui adalah</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>PSSI</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>PASI</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>FIFA</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>PSBI</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 24 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Faktor yang mempengaruhi pertumbuhan jasmani dan pertumbuhan kecerdasan seseorang adalah</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>faktor usia dan faktor gizi</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Faktor pembawaan dan faktor luar</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>faktor jenis kelamin dan faktor kesehatan</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>faktor keturunan dan faktor luar</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>No 25 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Keselamatan dalam berolahraga adalah hal yang harus diperhatikan oleh siapapun. Oleh karena itu ada kegiatan yang tidak seharusnya dilakukan ketika melakukan olahraga renang. Hal-hal yang tidak seharusnya dilakukan untuk menghindari kecelakaan ketika berenang adalah…</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>mendorong teman dari pinggir kolam dengan tujuan bergurau</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>melakukan pemanasan yang cukup sebelum berenang</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Melakukan penyesuaian suhu tubuh sebelum berenang</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>berenang pada tempat yang dalam walaupun belum menguasai renang</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/PJOK/Kelas_7/Benar Salah</text>
+    </category>
+  </question>
+  <question type="truefalse">
+    <name><text>No 26 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Olahraga bulutangkis merupakan bentuk dari cabang olahraga atletik</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 27 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Induk internasional olah raga bola voly adalah FIFA.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 28 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Istirahat yang cukup tidak berpengaruh terhadap pertumbuhan remaja.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 29 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Fungsi p3k adalah menolong jiwa seseorang sebelum mendapat penanganan lebih lanjut dari dokter</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>No 30 (Benar-Salah)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Seorang atlit melakukan aktivitas atau rutinitas tanpa merasakan kelelehan berarti merupakan istilah dari sepak bola</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>1.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+</quiz>

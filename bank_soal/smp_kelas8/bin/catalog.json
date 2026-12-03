@@ -1,0 +1,40 @@
+[
+  {
+    "id": "SMP8-BIN-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
+    "judul": "Kelas 8 - Bahasa Indonesia - Semester Ganjil (Essay)",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
+    "jenjang": "SMP",
+    "kelas": "8",
+    "mapel": "Bahasa Indonesia",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 5,
+    "waktu_menit": 90,
+    "tipe": "Essay",
+    "file_path": "bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "ukuran_mb": 0.01,
+    "tanggal_rilis": "2026-11-29",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
+  },
+  {
+    "id": "SMP8-BIN-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
+    "judul": "Kelas 8 - Bahasa Indonesia - Semester Ganjil (Objektif (PG))",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
+    "jenjang": "SMP",
+    "kelas": "8",
+    "mapel": "Bahasa Indonesia",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 40,
+    "waktu_menit": 90,
+    "tipe": "Objektif (PG)",
+    "file_path": "bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "ukuran_mb": 2.4,
+    "tanggal_rilis": "2026-11-29",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
+  }
+]

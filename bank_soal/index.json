@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "updated_at": "2026-12-03T10:33:42.221Z",
+  "total_items": 64,
+  "shards": [
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "bin",
+      "mapel": "Bahasa Indonesia",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/bin/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "big",
+      "mapel": "Bahasa Inggris",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/big/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "inf",
+      "mapel": "Informatika",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/inf/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "ipa",
+      "mapel": "IPA",
+      "count": 3,
+      "path": "bank_soal/smp_kelas7/ipa/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "ips",
+      "mapel": "IPS",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/ips/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "mtk",
+      "mapel": "Matematika",
+      "count": 4,
+      "path": "bank_soal/smp_kelas7/mtk/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "paibp",
+      "mapel": "PAI & BP",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/paibp/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "pp",
+      "mapel": "Pendidikan Pancasila",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/pp/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "pjok",
+      "mapel": "PJOK",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/pjok/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "7",
+      "mapel_slug": "sbk",
+      "mapel": "Seni Budaya (SBK)",
+      "count": 2,
+      "path": "bank_soal/smp_kelas7/sbk/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "bin",
+      "mapel": "Bahasa Indonesia",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/bin/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "big",
+      "mapel": "Bahasa Inggris",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/big/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "inf",
+      "mapel": "Informatika",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/inf/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "ipa",
+      "mapel": "IPA",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/ipa/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "ips",
+      "mapel": "IPS",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/ips/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "mtk",
+      "mapel": "Matematika",
+      "count": 3,
+      "path": "bank_soal/smp_kelas8/mtk/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "paibp",
+      "mapel": "PAI & BP",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/paibp/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "pp",
+      "mapel": "Pendidikan Pancasila",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/pp/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "pjok",
+      "mapel": "PJOK",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/pjok/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "sbk",
+      "mapel": "Seni Budaya (SBK)",
+      "count": 2,
+      "path": "bank_soal/smp_kelas8/sbk/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "bin",
+      "mapel": "Bahasa Indonesia",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/bin/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "big",
+      "mapel": "Bahasa Inggris",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/big/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "inf",
+      "mapel": "Informatika",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/inf/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "ipa",
+      "mapel": "IPA",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/ipa/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "ips",
+      "mapel": "IPS",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/ips/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "mtk",
+      "mapel": "Matematika",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/mtk/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "paibp",
+      "mapel": "PAI & BP",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/paibp/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "pp",
+      "mapel": "Pendidikan Pancasila",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/pp/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "pjok",
+      "mapel": "PJOK",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/pjok/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "9",
+      "mapel_slug": "sbk",
+      "mapel": "Seni Budaya (SBK)",
+      "count": 2,
+      "path": "bank_soal/smp_kelas9/sbk/catalog.json"
+    }
+  ]
+}

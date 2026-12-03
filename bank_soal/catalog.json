@@ -11,11 +11,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/inf/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/inf/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.42,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "inf"
   },
   {
     "id": "SMP9-INFORMATIKA-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -29,11 +30,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/inf/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/inf/Informatika_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "inf"
   },
   {
     "id": "SMP8-INFORMATIKA-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -47,11 +49,12 @@
     "jumlah_soal": 13,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/inf/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/inf/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.48,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "inf"
   },
   {
     "id": "SMP8-INFORMATIKA-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -65,11 +68,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/inf/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/inf/Informatika_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.03,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "inf"
   },
   {
     "id": "SMP7-INFORMATIKA-KELAS-7-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -83,11 +87,12 @@
     "jumlah_soal": 25,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/inf/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/inf/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.03,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "inf"
   },
   {
     "id": "SMP7-INFORMATIKA-KELAS-7-SAS-GANJIL-2026-2027-ESSAY",
@@ -101,11 +106,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/inf/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/inf/Informatika_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "inf"
   },
   {
     "id": "SMP9-PJOK-KELAS-9-ASAS-GANJIL-2026-2027-OBJEKTIF",
@@ -119,11 +125,12 @@
     "jumlah_soal": 30,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/pjok/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/pjok/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.03,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pjok"
   },
   {
     "id": "SMP9-PJOK-KELAS-9-ASAS-GANJIL-2026-2027-ESSAY",
@@ -137,11 +144,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/pjok/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/pjok/PJOK_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pjok"
   },
   {
     "id": "SMP8-PJOK-KELAS-8-ASAS-GANJIL-2026-2027-OBJEKTIF",
@@ -155,11 +163,12 @@
     "jumlah_soal": 2,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/pjok/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/pjok/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.12,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pjok"
   },
   {
     "id": "SMP8-PJOK-KELAS-8-ASAS-GANJIL-2026-2027-ESSAY",
@@ -173,11 +182,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/pjok/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/pjok/PJOK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pjok"
   },
   {
     "id": "SMP7-PJOK-KELAS-7-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -191,11 +201,12 @@
     "jumlah_soal": 8,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/pjok/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/pjok/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.07,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pjok"
   },
   {
     "id": "SMP7-PJOK-KELAS-7-SAS-GANJIL-2026-2027-ESSAY",
@@ -209,11 +220,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/pjok/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/pjok/PJOK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.02,
     "tanggal_rilis": "2026-12-03",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pjok"
   },
   {
     "id": "SMP8-SBK-KELAS-8-ASAS-GANJIL-2026-2027-OBJEKTIF",
@@ -227,11 +239,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.18,
     "tanggal_rilis": "2026-12-02",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "sbk"
   },
   {
     "id": "SMP8-SBK-KELAS-8-ASAS-GANJIL-2026-2027-ESSAY",
@@ -245,11 +258,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/sbk/SBK_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-12-02",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "sbk"
   },
   {
     "id": "SMP9-SBK-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -263,11 +277,12 @@
     "jumlah_soal": 18,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/SBK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/SBK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/sbk/SBK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/sbk/SBK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.07,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "sbk"
   },
   {
     "id": "SMP9-SBK-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -281,11 +296,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/SBK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/SBK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/sbk/SBK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/sbk/SBK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "sbk"
   },
   {
     "id": "SMP7-SBK-KELAS-7-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -299,11 +315,12 @@
     "jumlah_soal": 6,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/SBK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/SBK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/sbk/SBK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/sbk/SBK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.12,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "sbk"
   },
   {
     "id": "SMP7-SBK-KELAS-7-SAS-GANJIL-2026-2027-ESSAY",
@@ -317,11 +334,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/SBK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/SBK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/sbk/SBK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/sbk/SBK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "sbk"
   },
   {
     "id": "SMP9-IPA-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -335,11 +353,12 @@
     "jumlah_soal": 8,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/IPA_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/IPA_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/ipa/IPA_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/ipa/IPA_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.33,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "ipa"
   },
   {
     "id": "SMP9-IPA-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -353,11 +372,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/IPA_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/IPA_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/ipa/IPA_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/ipa/IPA_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "ipa"
   },
   {
     "id": "SMP8-IPA-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -371,11 +391,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/IPA_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/IPA_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/ipa/IPA_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/ipa/IPA_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.16,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "ipa"
   },
   {
     "id": "SMP8-IPA-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -389,11 +410,12 @@
     "jumlah_soal": 3,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/IPA_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/IPA_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/ipa/IPA_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/ipa/IPA_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.19,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "ipa"
   },
   {
     "id": "SMP7-IPA-KELAS-7-ASAS-GANJIL-2026-2027-OBJEKTIF",
@@ -407,11 +429,12 @@
     "jumlah_soal": 2,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/ipa/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/ipa/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.31,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "ipa"
   },
   {
     "id": "SMP7-IPA-KELAS-7-ASAS-GANJIL-2026-2027-ESSAY",
@@ -425,11 +448,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/ipa/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/ipa/IPA_Kelas_7_ASAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.04,
     "tanggal_rilis": "2026-12-02",
-    "author": "DARUL DAKWAH"
+    "author": "DARUL DAKWAH",
+    "mapel_slug": "ipa"
   },
   {
     "id": "SMP9-IPS-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -443,11 +467,12 @@
     "jumlah_soal": 10,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/IPS_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/IPS_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/ips/IPS_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/ips/IPS_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.7,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
   },
   {
     "id": "SMP9-IPS-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -461,11 +486,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/IPS_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/IPS_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/ips/IPS_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/ips/IPS_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
   },
   {
     "id": "SMP8-IPS-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -479,11 +505,12 @@
     "jumlah_soal": 6,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/IPS_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/IPS_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/ips/IPS_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/ips/IPS_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.18,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
   },
   {
     "id": "SMP8-IPS-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -497,11 +524,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/IPS_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/IPS_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/ips/IPS_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/ips/IPS_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
   },
   {
     "id": "SMP7-IPS-KELAS-7-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -515,11 +543,12 @@
     "jumlah_soal": 30,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/IPS_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/IPS_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
   },
   {
     "id": "SMP7-IPS-KELAS-7-SAS-GANJIL-2026-2027-ESSAY",
@@ -533,11 +562,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/IPS_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/IPS_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.07,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
   },
   {
     "id": "SMP9-MTK-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -551,11 +581,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/MTK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/MTK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.47,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP9-MTK-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -569,11 +600,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/MTK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/MTK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.07,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP8-MTK-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -587,11 +619,12 @@
     "jumlah_soal": 6,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/MTK_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/MTK_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/mtk/MTK_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/mtk/MTK_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.37,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP8-MTK-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -605,11 +638,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/MTK_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/MTK_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/mtk/MTK_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/mtk/MTK_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.19,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP7-MTK-KELAS-7-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -623,11 +657,12 @@
     "jumlah_soal": 7,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/MTK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/MTK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/mtk/MTK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/mtk/MTK_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.2,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP7-MTK-KELAS-7-SAS-GANJIL-2026-2027-ESSAY",
@@ -641,11 +676,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/MTK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/MTK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/mtk/MTK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/mtk/MTK_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-12-01",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP7-BIG-KELAS-7-PAS-GANJIL-2026-2027-ESSAY",
@@ -659,11 +695,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/BIG_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/BIG_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/big/BIG_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/big/BIG_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.03,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "big"
   },
   {
     "id": "SMP8-BIG-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -677,11 +714,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/BIG_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/BIG_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/big/BIG_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/big/BIG_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.12,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "big"
   },
   {
     "id": "SMP8-BIG-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -695,11 +733,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/BIG_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/BIG_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/big/BIG_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/big/BIG_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "big"
   },
   {
     "id": "SMP8-PP-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -713,11 +752,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/PP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/pp/PP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/pp/PP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.37,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pp"
   },
   {
     "id": "SMP8-PP-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -731,11 +771,12 @@
     "jumlah_soal": 3,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/PP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/pp/PP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/pp/PP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.24,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pp"
   },
   {
     "id": "SMP9-PP-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -749,11 +790,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/PP_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/PP_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/pp/PP_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/pp/PP_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.47,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pp"
   },
   {
     "id": "SMP9-PP-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -767,11 +809,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/PP_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/PP_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/pp/PP_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/pp/PP_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pp"
   },
   {
     "id": "SMP7-PP-KELAS-7-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -785,11 +828,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/PP_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/PP_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/pp/PP_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/pp/PP_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.22,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pp"
   },
   {
     "id": "SMP7-PP-KELAS-7-SAS-GANJIL-2026-2027-ESSAY",
@@ -803,11 +847,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/PP_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/PP_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/pp/PP_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/pp/PP_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "pp"
   },
   {
     "id": "SMP9-BIG-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -821,11 +866,12 @@
     "jumlah_soal": 30,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/BIG_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/BIG_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/big/BIG_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/big/BIG_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.04,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "big"
   },
   {
     "id": "SMP9-BIG-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -839,11 +885,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas9/BIG_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/BIG_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/big/BIG_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/big/BIG_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "big"
   },
   {
     "id": "SMP7-BIG-KELAS-7-PAS-GANJIL-2026-2027-OBJEKTIF",
@@ -857,11 +904,12 @@
     "jumlah_soal": 1,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas7/BIG_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/BIG_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/big/BIG_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/big/BIG_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 3.12,
     "tanggal_rilis": "2026-11-30",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "big"
   },
   {
     "id": "SMP8-PLSV-KELAS-8-MOODLE",
@@ -875,11 +923,12 @@
     "jumlah_soal": 25,
     "waktu_menit": 90,
     "tipe": "Objektif",
-    "file_path": "bank_soal/smp_kelas8/PLSV_Kelas_8_Moodle.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PLSV_Kelas_8_Moodle.xml",
+    "file_path": "bank_soal/smp_kelas8/mtk/PLSV_Kelas_8_Moodle.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/mtk/PLSV_Kelas_8_Moodle.xml",
     "ukuran_mb": 0.03,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP7-BIN-KELAS-7-PSAS-GANJIL-2026-2027-ESSAY",
@@ -893,11 +942,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Essay",
-    "file_path": "bank_soal/smp_kelas7/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/bin/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/bin/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
   },
   {
     "id": "SMP7-BIN-KELAS-7-PSAS-GANJIL-2026-2027-OBJEKTIF",
@@ -911,11 +961,12 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Objektif (PG)",
-    "file_path": "bank_soal/smp_kelas7/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/bin/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/bin/BIN_Kelas_7_PSAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.92,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
   },
   {
     "id": "SMP7-CONTOH-IPA-8",
@@ -929,11 +980,12 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Pilihan Ganda",
-    "file_path": "bank_soal/smp_kelas7/contoh_ipa_8.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/contoh_ipa_8.xml",
+    "file_path": "bank_soal/smp_kelas7/ipa/contoh_ipa_8.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/ipa/contoh_ipa_8.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ipa"
   },
   {
     "id": "SMP7-CONTOH-MATEMATIKA-7",
@@ -947,14 +999,15 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Pilihan Ganda",
-    "file_path": "bank_soal/smp_kelas7/contoh_matematika_7.mbz",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/contoh_matematika_7.mbz",
+    "file_path": "bank_soal/smp_kelas7/mtk/contoh_matematika_7.mbz",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/mtk/contoh_matematika_7.mbz",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
-    "id": "SMP7-CONTOH-MATEMATIKA-7",
+    "id": "SMP7-CONTOH-MATEMATIKA-7-XML",
     "judul": "Kelas 7 - Matematika (Pilihan Ganda)",
     "deskripsi": "Bank Soal Moodle XML terverifikasi Kurikulum Merdeka.",
     "jenjang": "SMP",
@@ -965,11 +1018,12 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Pilihan Ganda",
-    "file_path": "bank_soal/smp_kelas7/contoh_matematika_7.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/contoh_matematika_7.xml",
+    "file_path": "bank_soal/smp_kelas7/mtk/contoh_matematika_7.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/mtk/contoh_matematika_7.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
   },
   {
     "id": "SMP7-PAIBP-KELAS-7-PAS-GANJIL-2026-2027-ESSAY",
@@ -983,11 +1037,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Essay",
-    "file_path": "bank_soal/smp_kelas7/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.02,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
   },
   {
     "id": "SMP7-PAIBP-KELAS-7-PAS-GANJIL-2026-2027-OBJEKTIF",
@@ -1001,11 +1056,12 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Objektif (PG)",
-    "file_path": "bank_soal/smp_kelas7/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/paibp/PAIBP_Kelas_7_PAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.38,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
   },
   {
     "id": "SMP8-BIN-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -1019,11 +1075,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Essay",
-    "file_path": "bank_soal/smp_kelas8/BIN_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/BIN_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
   },
   {
     "id": "SMP8-BIN-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -1037,11 +1094,12 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Objektif (PG)",
-    "file_path": "bank_soal/smp_kelas8/BIN_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/BIN_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/bin/BIN_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 2.4,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
   },
   {
     "id": "SMP8-PAIBP-KELAS-8-SAS-GANJIL-2026-2027-ESSAY",
@@ -1055,11 +1113,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Essay",
-    "file_path": "bank_soal/smp_kelas8/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas8/paibp/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/paibp/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
   },
   {
     "id": "SMP8-PAIBP-KELAS-8-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -1073,11 +1132,12 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Objektif (PG)",
-    "file_path": "bank_soal/smp_kelas8/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas8/paibp/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/paibp/PAIBP_Kelas_8_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.05,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
   },
   {
     "id": "SMP9-BIN-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
@@ -1091,11 +1151,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Essay",
-    "file_path": "bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/bin/BIN_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/bin/BIN_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
   },
   {
     "id": "SMP9-BIN-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
@@ -1109,11 +1170,12 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Objektif (PG)",
-    "file_path": "bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/BIN_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/bin/BIN_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/bin/BIN_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 2.47,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "bin"
   },
   {
     "id": "SMP9-PAIBP-KELAS-9-ASAS-GANJIL-2026-2027-ESSAY",
@@ -1127,11 +1189,12 @@
     "jumlah_soal": 5,
     "waktu_menit": 90,
     "tipe": "Essay",
-    "file_path": "bank_soal/smp_kelas9/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_path": "bank_soal/smp_kelas9/paibp/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/paibp/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Essay.xml",
     "ukuran_mb": 0.01,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
   },
   {
     "id": "SMP9-PAIBP-KELAS-9-ASAS-GANJIL-2026-2027-OBJEKTIF",
@@ -1145,10 +1208,11 @@
     "jumlah_soal": 40,
     "waktu_menit": 90,
     "tipe": "Objektif (PG)",
-    "file_path": "bank_soal/smp_kelas9/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
-    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_path": "bank_soal/smp_kelas9/paibp/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/paibp/PAIBP_Kelas_9_ASAS_Ganjil_2026-2027_Objektif.xml",
     "ukuran_mb": 0.18,
     "tanggal_rilis": "2026-11-29",
-    "author": "Tim Asesmen Nusantara"
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "paibp"
   }
 ]

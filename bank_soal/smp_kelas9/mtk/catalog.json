@@ -1,0 +1,40 @@
+[
+  {
+    "id": "SMP9-MTK-KELAS-9-SAS-GANJIL-2026-2027-OBJEKTIF",
+    "judul": "Kelas 9 - MTK Ganjil 2027 Objektif - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "9",
+    "mapel": "MTK Ganjil 2027 Objektif",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 5,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Objektif.xml",
+    "ukuran_mb": 0.47,
+    "tanggal_rilis": "2026-12-01",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
+  },
+  {
+    "id": "SMP9-MTK-KELAS-9-SAS-GANJIL-2026-2027-ESSAY",
+    "judul": "Kelas 9 - MTK Ganjil 2027 Essay - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "9",
+    "mapel": "MTK Ganjil 2027 Essay",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 5,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas9/mtk/MTK_Kelas_9_SAS_Ganjil_2026-2027_Essay.xml",
+    "ukuran_mb": 0.07,
+    "tanggal_rilis": "2026-12-01",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "mtk"
+  }
+]

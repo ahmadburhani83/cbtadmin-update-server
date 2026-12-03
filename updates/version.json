@@ -1,14 +1,15 @@
 {
-    "version":  "2.30.3",
-    "build":  2026120302,
-    "theme_build":  2026112406,
-    "release_date":  "2026-12-03",
-    "name":  "CBT Admin Nusantara v2.30.3 (Pengaturan Proctoring Ringkas \u0026 Modal)",
-    "changelog":  [
-                      "Tampilan Pengaturan Proctoring kini ringkas 1 baris dengan ikon status \u0026 modal popup saat tombol Atur diklik",
-                      "Menghilangkan keterangan teks panjang yang tidak perlu dan mengganti tombol toggle dengan ikon ringkas",
-                      "Termasuk tombol Reset Sesi (live_monitor.php) \u0026 Toggle Enable/Disable Hentikan Sesi dan Kunci Login (v2.30.2)"
-                  ],
-    "cbt_zip":  "updates/cbtadmin.zip",
-    "theme_zip":  "updates/blue_boost.zip"
+  "version": "2.31.0",
+  "build": 2026120301,
+  "theme_build": 2026112406,
+  "release_date": "2026-12-03",
+  "name": "CBT Admin Nusantara v2.31.0 (Katalog Terstruktur per Mapel & Pagination)",
+  "changelog": [
+    "Arsitektur Sharded Catalog per Mapel: Membaca bank_soal/index.json & katalog masing-masing folder mapel secara paralel sehingga aman untuk ribuan soal (>1 MB bebas limit GitHub API)",
+    "Pagination Tabel Bank Soal Cloud: Navigasi halaman (25 / 50 / 100 baris per halaman) agar halaman tetap ringan dan responsif",
+    "Prioritas Vercel Mirror: Membaca indeks dan shard langsung dari Vercel terlebih dahulu agar hemat kuota GitHub API dan bebas jeda cache CDN",
+    "Kompatibilitas Mundur Penuh: Tetap mendukung fallback ke bank_soal/catalog.json secara otomatis"
+  ],
+  "cbt_zip": "updates/cbtadmin.zip",
+  "theme_zip": "updates/blue_boost.zip"
 }

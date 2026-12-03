@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Bahasa_Indonesia/BIN_Kelas_7_PSAS_Ganjil_2026-2027/Essay</text>
+    </category>
+  </question>
+  <question type="essay">
+    <name><text>No 1 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Lengkapilah larik pantun yang masih rumpang. ! (Tema pantun nasihat hidup sehat.)</p><p>Jalan-jalan ke pasar malam,</p><p>Beli durian yang matang ranum,</p><p>….</p><p>….</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>(sesuai kebijaksanaan guru) Larik 1-2 sebagai sampiran (pengantar), larik 3-4 sebagai isi (nasihat)</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 2 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah teks cerita imajinasi berikut untuk Soal Nomor 32 dan 33!</p><p>Di sebuah desa kecil bernama Lumina, hidup seorang anak laki-laki bernama Arya yang memiliki</p><p>kemampuan melihat makhluk gaib. Suatu malam, Arya menemukan sebuah pintu ajaib di belakang</p><p>rumahnya yang membawanya ke dunia paralel bernama Eldoria. Di sana, pohon-pohon bisa berbicara,</p><p>sungai mengalir dengan air bercahaya, dan ada naga baik hati yang menjaga hutan. Arya bertemu dengan</p><p>seorang peri bernama Lira yang meminta bantuannya untuk mengalahkan penyihir jahat yang ingin</p><p>menghancurkan Eldoria. Dengan keberaniannya, Arya menggunakan imajinasinya untuk menciptakan</p><p>senjata cahaya dan berhasil menyelamatkan dunia itu. Setelah petualangan, Arya kembali ke desa Lumina</p><p>dengan pelajaran tentang pentingnya imajinasi.</p><p>Jelaskan unsur intrinsik dalam cerita imajinasi di atas, termasuk tema, tokoh, dan latar!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Tema: Pentingnya imajinasi dan keberanian dalam menghadapi tantangan. Tokoh: Arya (tokoh utama, anak laki-laki pemberani), Lira (peri, tokoh pendukung baik), penyihir jahat (tokoh antagonis), dan naga (tokoh pendukung). Latar: Desa Lumina (dunia nyata, waktu malam) dan Eldoria (dunia imajinasi, dengan elemen fantasi seperti pohon berbicara dan sungai bercahaya).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 3 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bacalah teks cerita imajinasi berikut untuk Soal Nomor 32 dan 33!</p><p>Di sebuah desa kecil bernama Lumina, hidup seorang anak laki-laki bernama Arya yang memiliki</p><p>kemampuan melihat makhluk gaib. Suatu malam, Arya menemukan sebuah pintu ajaib di belakang</p><p>rumahnya yang membawanya ke dunia paralel bernama Eldoria. Di sana, pohon-pohon bisa berbicara,</p><p>sungai mengalir dengan air bercahaya, dan ada naga baik hati yang menjaga hutan. Arya bertemu dengan</p><p>seorang peri bernama Lira yang meminta bantuannya untuk mengalahkan penyihir jahat yang ingin</p><p>menghancurkan Eldoria. Dengan keberaniannya, Arya menggunakan imajinasinya untuk menciptakan</p><p>senjata cahaya dan berhasil menyelamatkan dunia itu. Setelah petualangan, Arya kembali ke desa Lumina</p><p>dengan pelajaran tentang pentingnya imajinasi.</p><p>Buatlah akhir cerita alternatif untuk teks di atas sesuai dengan kreativitasmu! (maksimal 5 kalimat).</p><p>Bacalah teks deskripsi tersebut.</p><p>Pantai kuta adalah pantai yang terkenal di bali. pantai ini memiliki pasir putih yang lembut dan air</p><p>laut yang biru jernih. Banyak turis datang kesini untuk berjemur atau berenang. Ombaknya cukup besar,</p><p>jadi cocok untuk surfing. Selain itu, ada banyak penjual makanan dan souvenir di sekitar pantai.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Akhir alternatif: Setelah mengalahkan penyihir jahat, Arya memilih tinggal di Eldoria karena merasa lebih bahagia di dunia penuh keajaiban daripada di desa Lumina yang biasa. Ia menjadi penjaga hutan bersama Lira dan naga. Alasan perubahan: Untuk menekankan tema petualangan abadi dan pilihan hidup. Pengaruh terhadap pesan: Cerita menjadi lebih fokus pada pentingnya mengejar mimpi imajinatif, tapi bisa kehilangan pesan keseimbangan antara dunia nyata dan imajinasi.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 4 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suntinglah teks tersebut dengan memperbaiki kesalahan yang ada di dalamnya.</p><p>Bacalah teks prosedur berikut!</p><p>Cara Membuat Jus Alpukat</p><p>1) Siapkan alpukat matang, gula, air, dan es batu.</p><p>2) Belah alpukat menjadi dua bagian, buang bijinya, lalu  keruk dagingnya.</p><p>3) Masukkan daging alpukat ke dalam blender.</p><p>4) Tambahkan gula secukupnya dan air.</p><p>5) Blender hingga halus.</p><p>6) Tuang jus ke dalam gelas, lalu tambahkan es batu.</p><p>7) Jus alpukat siap disajikan.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Pantai Kuta adalah pantai yang terkenal di Bali. Pantai ini memiliki pasir putih yang lembut dan air laut yang biru jernih. Banyak turis datang ke sini untuk berjemur atau berenang. Ombaknya cukup besar, sehingga cocok untuk berselancar. Selain itu, ada banyak penjual makanan dan suvenir di sekitar pantai.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>No 5 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Analisislah kejelasan urutan langkah-langkah dalam teks prosedur di atas. Apakah ada langkah yang</p><p>kurang jelas atau tidak sesuai? Jika ada, jelaskan dan berikan saran perbaikan.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Pedoman Jawaban:</strong></p><p>Kelemahan 1: Langkah 4 tidak menyebutkan takaran air yang diperlukan, sehingga kurang jelas bagi pembaca pemula. Hal ini dapat menyebabkan jus terlalu encer atau kental.<br/>Kelemahan 2: Langkah 6 tidak menyebutkan apakah jus perlu diaduk setelah dituang ke gelas atau apakah es batu perlu diatur jumlahnya, yang dapat mempengaruhi hasil akhir.<br/>Saran perbaikan:<br/>Pada langkah 4, tambahkan keterangan takaran air, misalnya &quot;Tambahkan 200 ml air atau sesuai selera.&quot;<br/>Pada langkah 6, tambahkan keterangan seperti &quot;Tuang jus ke dalam gelas, tambahkan 2-3 es batu, lalu aduk rata sebelum disajikan.&quot;</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>

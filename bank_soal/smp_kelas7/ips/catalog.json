@@ -1,0 +1,40 @@
+[
+  {
+    "id": "SMP7-IPS-KELAS-7-SAS-GANJIL-2026-2027-OBJEKTIF",
+    "judul": "Kelas 7 - IPS Ganjil 2027 Objektif - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "7",
+    "mapel": "IPS Ganjil 2027 Objektif",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 30,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Objektif.xml",
+    "ukuran_mb": 0.05,
+    "tanggal_rilis": "2026-12-01",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
+  },
+  {
+    "id": "SMP7-IPS-KELAS-7-SAS-GANJIL-2026-2027-ESSAY",
+    "judul": "Kelas 7 - IPS Ganjil 2027 Essay - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "7",
+    "mapel": "IPS Ganjil 2027 Essay",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 1,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas7/ips/IPS_Kelas_7_SAS_Ganjil_2026-2027_Essay.xml",
+    "ukuran_mb": 0.07,
+    "tanggal_rilis": "2026-12-01",
+    "author": "Tim Asesmen Nusantara",
+    "mapel_slug": "ips"
+  }
+]
