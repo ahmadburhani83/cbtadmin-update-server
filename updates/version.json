@@ -1,13 +1,13 @@
 {
-    "version":  "2.30.2",
-    "build":  2026120301,
+    "version":  "2.30.3",
+    "build":  2026120302,
     "theme_build":  2026112406,
     "release_date":  "2026-12-03",
-    "name":  "CBT Admin Nusantara v2.30.2 (Reset Sesi \u0026 Toggle Hentikan Sesi / Kunci Login)",
+    "name":  "CBT Admin Nusantara v2.30.3 (Pengaturan Proctoring Ringkas \u0026 Modal)",
     "changelog":  [
-                      "Tombol Reset Sesi di Monitor Peserta (live_monitor.php): buka kembali sesi yang dihentikan/auto-submit, nol-kan pelanggaran, dan perpanjang timer jika habis",
-                      "Toggle Enable/Disable Fitur Hentikan Sesi \u0026 Fitur Kunci Login di Pengaturan Ujian (quiz_config.php)",
-                      "Sinkronisasi Katalog 52 Paket Soal \u0026 Fallback Vercel Mirror (v2.30.1)"
+                      "Tampilan Pengaturan Proctoring kini ringkas 1 baris dengan ikon status \u0026 modal popup saat tombol Atur diklik",
+                      "Menghilangkan keterangan teks panjang yang tidak perlu dan mengganti tombol toggle dengan ikon ringkas",
+                      "Termasuk tombol Reset Sesi (live_monitor.php) \u0026 Toggle Enable/Disable Hentikan Sesi dan Kunci Login (v2.30.2)"
                   ],
     "cbt_zip":  "updates/cbtadmin.zip",
     "theme_zip":  "updates/blue_boost.zip"
