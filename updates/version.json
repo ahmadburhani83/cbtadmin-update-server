@@ -1,14 +1,14 @@
 {
-  "version": "2.30.1",
-  "build": 2026120201,
-  "theme_build": 2026112406,
-  "release_date": "2026-12-02",
-  "name": "CBT Admin Nusantara v2.30.1 (Sinkronisasi Katalog Vercel & GitHub Real-Time)",
-  "changelog": [
-    "Prioritas Fallback Vercel Mirror: Jika GitHub API mencapai batas rate-limit, katalog soal otomatis diambil langsung dari Vercel tanpa jeda CDN cache",
-    "Sinkronisasi Katalog 52 Paket Soal: Seluruh paket soal terbaru (IPA, SBK, dll) disetel ke ALL agar langsung tampil di semua server CBT klien",
-    "Edit Soal Langsung di Pratinjau (v2.30.0): Edit judul, bobot, teks soal, pilihan jawaban, dan kunci jawaban langsung di modal pratinjau XML"
-  ],
-  "cbt_zip": "updates/cbtadmin.zip",
-  "theme_zip": "updates/blue_boost.zip"
+    "version":  "2.30.2",
+    "build":  2026120301,
+    "theme_build":  2026112406,
+    "release_date":  "2026-12-03",
+    "name":  "CBT Admin Nusantara v2.30.2 (Reset Sesi \u0026 Toggle Hentikan Sesi / Kunci Login)",
+    "changelog":  [
+                      "Tombol Reset Sesi di Monitor Peserta (live_monitor.php): buka kembali sesi yang dihentikan/auto-submit, nol-kan pelanggaran, dan perpanjang timer jika habis",
+                      "Toggle Enable/Disable Fitur Hentikan Sesi \u0026 Fitur Kunci Login di Pengaturan Ujian (quiz_config.php)",
+                      "Sinkronisasi Katalog 52 Paket Soal \u0026 Fallback Vercel Mirror (v2.30.1)"
+                  ],
+    "cbt_zip":  "updates/cbtadmin.zip",
+    "theme_zip":  "updates/blue_boost.zip"
 }
