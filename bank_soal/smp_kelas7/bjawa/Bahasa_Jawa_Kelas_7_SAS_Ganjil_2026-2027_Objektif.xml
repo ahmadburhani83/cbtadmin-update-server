@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_7/Pilihan Ganda</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 01 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki kanggo mangsuli pitakon</p><p>Pasar Beringharjo iku pasar tradisional sing dadi punjering ekonomi ing Kutha Ngayogyakarta. Pasar iki panggonane strategis amarga cedhak karo dalan Malioboro lan Keraton. Hawa ing njero pasar krasa regeng, akeh wong seliweran lan kebak swara wong dodol sing nawakake dagangane. Sing didol maneka warna, wiwit saka sandhangan bathik, jajanan pasar, nganti tekan jamu tradisional lan barang antik.</p><p>Apa gagasan utama saka wacan ing dhuwur?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pasar Beringharjo adol jamu tradisional.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pasar Beringharjo krasa regeng lan akeh wong seliweran.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pasar Beringharjo iku pasar tradisional sing dadi punjering ekonomi ing Ngayogyakarta.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pasar Beringharjo panggonane cedhak karo Keraton Ngayogyakarta.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 02 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki kanggo mangsuli pitakon</p><p>Pasar Beringharjo iku pasar tradisional sing dadi punjering ekonomi ing Kutha Ngayogyakarta. Pasar iki panggonane strategis amarga cedhak karo dalan Malioboro lan Keraton. Hawa ing njero pasar krasa regeng, akeh wong seliweran lan kebak swara wong dodol sing nawakake dagangane. Sing didol maneka warna, wiwit saka sandhangan bathik, jajanan pasar, nganti tekan jamu tradisional lan barang antik.</p><p>Ringkesan teks ing dhuwur nyritakake kahanan pasar kanthi rinci. Teks kasebut kalebu jinis teks...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Narasi</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Deskriptif</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Eksposisi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Argumentasi</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 03 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tembung &quot;sega&quot; yen diucapake, aksara swara &#x27;a&#x27; ing pungkasan tembung pamacane nggunakake titi swara...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>&#x27;a&#x27; jejeg</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;a&#x27; miring</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;e&#x27; pepet</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&#x27;o&#x27; jejeg</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 04 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&quot;Bapak mundhut sepedha anyar ing toko.&quot;<br/>Tembung &quot;sepedha&quot; ing ukara kasebut kalebu jinise tembung...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tembung Kahanan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tembung Kriya</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tembung Aran</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tembung Panggandheng</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 05 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Panganggone tembung kriya sing paling bener dumunung ing ukara...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Bocah kuwi pinter banget.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Adhiku lagi mangan gedhang goreng.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sepatune Budi wernane abang.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pasar iku rame yen esuk.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 06 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&quot;Simbah ngunjuk kopi ing ruwang tamu.&quot;<br/>Manut pola J-W-L-K, sing dadi Lesan ing ukara kasebut yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Simbah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ngunjuk</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Kopi</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ing ruwang tamu</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 07 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Susunan ukara ing ngisor iki sing trep karo pola K-J-W-L yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ing pasar, Erin mundhut janganan.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pak Tani macul sawah esuk mau.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lana nangis ing kamar.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Maca buku Feni ing perpustakaan.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 08 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen teks ing ngisor iki kanggo mangsuli pitakon</p><p>Raden Ajeng Kartini Djojo Adhiningrat utawa kang misuwur minangka Raden Ajeng Kartini miyos ing Jepara, tanggal 21 April 1879. Panjenengane kalebu pahlawan nasional sing merjuangake emansipasi wanita. Jaman semono, wanita Jawa ora oleh sekolah dhuwur utawa makarya ing jaba, nanging Kartini wani nentang tradhisi kasebut. Dheweke sinau dhewe lan seneng nulis surat kanggo kanca-kancane ing Walanda.</p><p>Paragraf ing dhuwur nyritakake ngenani latar belakang lan sapa ta R.A Kartini iku. Teks kasebut kalebu perangan struktur apa ing teks profil tokoh?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pambuka (Orientasi)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Prastawa (Kedadeyan)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Panutup (Reorientasi)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Resolusi</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 09 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen teks ing ngisor iki kanggo mangsuli pitakon</p><p>Raden Ajeng Kartini Djojo Adhiningrat utawa kang misuwur minangka Raden Ajeng Kartini miyos ing Jepara, tanggal 21 April 1879. Panjenengane kalebu pahlawan nasional sing merjuangake emansipasi wanita. Jaman semono, wanita Jawa ora oleh sekolah dhuwur utawa makarya ing jaba, nanging Kartini wani nentang tradhisi kasebut. Dheweke sinau dhewe lan seneng nulis surat kanggo kanca-kancane ing Walanda.</p><p>Manut wacan kasebut, apa sing ditindakake R.A Kartini kanggo nentang tradhisi jaman semono?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pindhah menyang negara Walanda.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Nulis surat kanggo kanca-kancane ing Walanda.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dadi guru ing sekolah Walanda.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ora gelem sekolah utawa makarya ing jaba.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 10 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&quot;Buku sejarah diwaca dening Ella.&quot;<br/>Yen ukara tanggap (pasif) iku diowahi dadi ukara tanduk (aktif) sing bener yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Buku sejarah maca Ella.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ella macakake buku sejarah.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ella diwaca buku sejarah.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ella maca buku sejarah.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 11 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Titikane (ciri-ciri) ukara tanggap yaiku wasesane nggunakake ater-ater (awalan) tripurusa. Sing kalebu ater-ater tripurusa yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dak-, ko-, di-</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>m-, n-, ng-, ny-</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>sa-, pa-, pi-</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>-in, -um, -an</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 12 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen pacelathon iki kanggo mangsuli pitakon</p><p>Agus	: &quot;Bapak arep tindak menyang ngendi?&quot;<br/>Bapak	: &quot;Bapak arep menyang kelurahan, Le. Kowe mengko mangkat sekolah jam pira?&quot;<br/>Agus	: &quot;Kula mangkat jam setengah pitu, Pak.&quot;</p><p>Basa sing digunakake dening Agus nalika takon marang bapake (&quot;Bapak arep tindak menyang ngendi?&quot;) yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ngoko Lugu</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ngoko Alus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Krama Lugu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Krama Inggil</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 13 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen pacelathon iki kanggo mangsuli pitakon</p><p>Agus	: &quot;Bapak arep tindak menyang ngendi?&quot;<br/>Bapak	: &quot;Bapak arep menyang kelurahan, Le. Kowe mengko mangkat sekolah jam pira?&quot;<br/>Agus	: &quot;Kula mangkat jam setengah pitu, Pak.&quot;</p><p>Yen kowe dadi Agus lan pengin matur yen “kowe wis mangan” marang bapakmu kanthi nggunakake unggah-ungguh Ngoko Alus sing bener, ukarane yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kula wis dhahar, Pak.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Aku wis nedha, Pak.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Aku wis dhahar, Pak.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Aku wis mangan, Pak.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 14 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen teks wayang ing ngisor iki kanggo mangsuli pitakon</p><p>Bima utawa Werkudara iku satriya ing Jodhipati, putra nomer loro saka Pandhawa. Awake gedhe dhuwur tur gagah prakosa, duwe kuku Pancanaka kang dadi gegamaning pamungkas. Sanajan rupane medeni, Bima iku wateke jujur, ora seneng goroh, lan setya marang janjine. Dheweke uga ora tau basa krama marang sapa wae, kajaba mung marang guru sejatine, yaiku Dewa Ruci.</p><p>Adhedasar teks ing dhuwur, kepriye wateke Bima utawa Werkudara kasebut?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Seneng goroh lan pinter apus-apus.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wedi marang mungsuh nanging jujur.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Jujur, ora seneng goroh, lan setya ing janji.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Seneng pamer kekuwatan lan sombong.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 15 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen teks wayang ing ngisor iki kanggo mangsuli pitakon</p><p>Bima utawa Werkudara iku satriya ing Jodhipati, putra nomer loro saka Pandhawa. Awake gedhe dhuwur tur gagah prakosa, duwe kuku Pancanaka kang dadi gegamaning pamungkas. Sanajan rupane medeni, Bima iku wateke jujur, ora seneng goroh, lan setya marang janjine. Dheweke uga ora tau basa krama marang sapa wae, kajaba mung marang guru sejatine, yaiku Dewa Ruci.</p><p>Paragraf wayang ing dhuwur isine ngenalake sapa iku Bima, kepriye fisike, lan wateke. Ing struktur teks crita wayang, bagean iki diarani...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Panutup</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pambuka</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pangudhare Prekara</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pasulayan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 16 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&quot;Bocah kuwi dadi kembang lambe ing desane amarga seneng tetulung marang liyan.&quot;<br/>Tembung entar &quot;kembang lambe&quot; nduweni teges...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Omongan sing ala</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Dadi bahan omongan (tansah diomongake)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wong sing seneng pamer</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lambe sing abang kaya kembang</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 17 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gatekna pasangan tembung iki!</p><p>(1) Dadi + a = dadya</p><p>(2) Lumebu + ing = lumebeng</p><p>(3) Sira + iku = sireku</p><p>(4) Sugih + banda = suganda</p><p>Pasangan tembung garba sing bener dituduhake nomer...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>(2), (3), lan (4)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>(1), (3), lan (4)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>(1), (2), lan (4)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>(1), (2), lan (3)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 18 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>&quot;Ana awan, ana pangan.&quot;<br/>Unen-unen kasebut kalebu purwakanthi...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Purwakanthi Guru Swara</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Purwakanthi Guru Sastra</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Purwakanthi Guru Basa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Purwakanthi Lumaksita</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 19 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sing mbedakake tembang kreasi karo tembang macapat yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ora kaiket dening guru gatra, guru wilangan, lan guru lagu.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wujude tansah nggunakake gamelan laras slendro.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mung bisa ditembangake dening wong tuwa.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Basa sing digunakake mesthi basa Krama Inggil.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 20 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Andre dikenal minangka bocah sing seneng gawe masalah ing sekolah. Dheweke kerep ora ngrungokake pitutur saka guru lan wong tuwane. Yen diweling, Raka mung ngguyu lan ora gelem ngowahi tumindake. Sawijining dina, Raka gawe masalah maneh ing sekolah nganti wong tuwane kudu teka nemoni guru. Wong tuwane rumangsa isin lan kudu tanggung jawab marang tumindake Raka, sanajan dudu wong tuwane sing nindakake perkara kasebut.</p><p>Adhedhasar wacana kasebut, cocog karo paribasan “Anak polah, bapa kepradhah” kang nduweni teges yaiku</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tumindake anak bisa nyebabake wong tuwane kudu melu nanggung akibat utawa tanggung jawab.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wong tuwa kudu tansah nuruti kabeh kekarepane anak supaya ora gawe masalah.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anak kudu tansah nindakake apa wae sing dikarepake wong tuwane.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wong tuwa ora kena melu campur yen anak duwe masalah ing sekolah.</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_7/Pilihan Ganda Kompleks</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 21 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen pratelan ngenani omah adat Jawa ing ngisor iki!</p><p>(1) Omah Joglo iku omah adat tradisional saka Jawa.</p><p>(2) Payone wangun tajug lan duwe soko guru.</p><p>(3) Omah Joglo padatan mung digawe saka wesi lan beton.</p><p>(4) Perangan mburi dhewe arane pendhapa kanggo nampa tamu.</p><p>Pranyatan sing bener ngenani teks deskriptif omah Joglo katujokake ing nomer...</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(1)</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(2)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(3)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(4)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 22 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gatekna struktur teks ing crita wayang iki!</p><p>(1) Pambuka iku isine ngenalake para tokoh, watak, lan latar crita.</p><p>(2) Pasulayan iku bagean pungkasan sing isine piwulang utawa amanat crita.</p><p>(3) Pangudhare Prekara iku nuduhake muncule prekara utawa konflik antarane tokoh.</p><p>(4) Panutup iku isine pesen moral utawa piwulang luhur sing bisa dituladha.</p><p>Pratelan ing dhuwur sing bener ngenani struktur teks crita wayang dituduhake ing nomer...</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(1)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(2)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(3)</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(4)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 23 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gatekna ukara-ukara ing ngisor iki!</p><p>(1) Bu Gita wis kondur.</p><p>(2) Simbah nembe turu ing kamar.</p><p>(3) Bapak lagi maos koran ing teras.</p><p>(4) Aku wis dhahar sega goreng esuk mau.</p><p>Saka ukara kasebut, ngendi sing nggunakake unggah-ungguh Ngoko Alus kanthi trep lan bener?</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(1)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(2)</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(3)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(4)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 24 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gatekna tembung-tembung sing kasadya ing pilihan. Sing kalebu jinise Tembung Saroja dituduhake dening nomer...</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Gemah ripah</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Dawa tangane</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Edi peni</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Lunyu ilate</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW7 - No 25 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen teks profil tokoh ing ngisor iki!</p><p>Cak Durasim utawa Gondo Durasim miyos ing Jombang, 11 Januari 1888, seniman ludruk lan pahlawan saka Jawa Timur. Panjenengane nggunakake kesenian lan sastra lisan awujud parikan minangka sarana nglawan penjajah Jepang. Salah siji parikane sing misuwur lan kasil ngobong semangate arek-arek Surabaya yaiku &quot;Pagupon omahe dara, urip melu Nippon tambah sengsara&quot;. Amarga wani ngritik penjajah lumantar seni panggunge, Cak Durasim pungkasan ditangkep lan disiksa dening tentara Jepang nganti gugur.</p><p>Dudutan sing jumbuh (sesuai) karo teks ing dhuwur ing antarane:</p><p>(1) Cak Durasim iku seniman ludruk saka Jawa Timur sing wani nglawan penjajah Jepang.</p><p>(2) Parikan sing digawe Cak Durasim tujuane kanggo ndhukung pamarentah Nippon.</p><p>(3) Kesenian lan karya sastra parikan bisa digunakake minangka sarana perjuangan.</p><p>(4) Cak Durasim diwenehi kalungguhan dhuwur dening penjajah amarga pinter main ludruk.</p><p>Miturut panemumu, pilihan dudutan (kesimpulan) sing paling trep adhedhasar wacan ana ing nomer…</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(1)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(2)</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>(3)</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>(4)</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_7/Benar Salah</text></category>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW7 - No 26 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen teks ing ngisor iki kanthi setiti kanggo mangsuli pitakon</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW7 - No 27 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tedhak Siten</p><p>Tedhak Siten yaiku upacara adat Jawa kanggo bocah cilik (bayi) sing umure pitung lapan utawa 245 dina (watara 8 wulan), nalika bocah kasebut sepisanan ajar mlaku utawa ngidak lemah. Tembung &quot;tedhak&quot; tegese medhun utawa ngidak, dene &quot;siten&quot; asal saka tembung siti kang tegese lemah/bumi. Upacara iki nduweni t lan pangarep-arep supaya bocah kuwi mbesuke dadi wong sing mandhiri, kuwat, lan migunani tumrap kulawarga lan masyarakat. Ing upacara iki, ana saweneh ubarampe (perlengkapan) kang kudu disiapake, ing antarane jadah pitung werna, andha tebu wulung, kurungan pitik sing dihias, lan kembang setaman. Saben ubarampe kasebut nduweni pralambang lan donga sing becik kanggo jabang bayi.</p><p>Upacara adat Tedhak Siten dianakake nalika umur bayi ngancik pitung lapan utawa 245 dina. (BENER /SALAH)</p><p>Wacanen teks ing ngisor iki kanthi setiti kanggo mangsuli pitakon</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW7 - No 28 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tedhak Siten</p><p>Tedhak Siten yaiku upacara adat Jawa kanggo bocah cilik (bayi) sing umure pitung lapan utawa 245 dina (watara 8 wulan), nalika bocah kasebut sepisanan ajar mlaku utawa ngidak lemah. Tembung &quot;tedhak&quot; tegese medhun utawa ngidak, dene &quot;siten&quot; asal saka tembung siti kang tegese lemah/bumi. Upacara iki nduweni t lan pangarep-arep supaya bocah kuwi mbesuke dadi wong sing mandhiri, kuwat, lan migunani tumrap kulawarga lan masyarakat. Ing upacara iki, ana saweneh ubarampe (perlengkapan) kang kudu disiapake, ing antarane jadah pitung werna, andha tebu wulung, kurungan pitik sing dihias, lan kembang setaman. Saben ubarampe kasebut nduweni pralambang lan donga sing becik kanggo jabang bayi.</p><p>Tembung &quot;siti&quot; ing upacara tedhak siten nduweni teges udan utawa banyu. (BENER /SALAH)</p><p>Wacanen teks ing ngisor iki kanthi setiti kanggo mangsuli pitakon</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW7 - No 29 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tedhak Siten</p><p>Tedhak Siten yaiku upacara adat Jawa kanggo bocah cilik (bayi) sing umure pitung lapan utawa 245 dina (watara 8 wulan), nalika bocah kasebut sepisanan ajar mlaku utawa ngidak lemah. Tembung &quot;tedhak&quot; tegese medhun utawa ngidak, dene &quot;siten&quot; asal saka tembung siti kang tegese lemah/bumi. Upacara iki nduweni t lan pangarep-arep supaya bocah kuwi mbesuke dadi wong sing mandhiri, kuwat, lan migunani tumrap kulawarga lan masyarakat. Ing upacara iki, ana saweneh ubarampe (perlengkapan) kang kudu disiapake, ing antarane jadah pitung werna, andha tebu wulung, kurungan pitik sing dihias, lan kembang setaman. Saben ubarampe kasebut nduweni pralambang lan donga sing becik kanggo jabang bayi.</p><p>Tujuan utama dianakake upacara tedhak siten yaiku mung supaya bocah cepet bisa ngomong lanyah. (BENER /SALAH)</p><p>Wacanen teks ing ngisor iki kanthi setiti kanggo mangsuli pitakon</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW7 - No 30 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tedhak Siten</p><p>Tedhak Siten yaiku upacara adat Jawa kanggo bocah cilik (bayi) sing umure pitung lapan utawa 245 dina (watara 8 wulan), nalika bocah kasebut sepisanan ajar mlaku utawa ngidak lemah. Tembung &quot;tedhak&quot; tegese medhun utawa ngidak, dene &quot;siten&quot; asal saka tembung siti kang tegese lemah/bumi. Upacara iki nduweni t lan pangarep-arep supaya bocah kuwi mbesuke dadi wong sing mandhiri, kuwat, lan migunani tumrap kulawarga lan masyarakat. Ing upacara iki, ana saweneh ubarampe (perlengkapan) kang kudu disiapake, ing antarane jadah pitung werna, andha tebu wulung, kurungan pitik sing dihias, lan kembang setaman. Saben ubarampe kasebut nduweni pralambang lan donga sing becik kanggo jabang bayi.</p><p>Andha tebu wulung lan kurungan pitik kalebu saweneh ubarampe kang digunakake ing upacara tedhak siten.  (BENER /SALAH)</p><p>Wacanen teks ing ngisor iki kanthi setiti kanggo mangsuli pitakon</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+</quiz>
