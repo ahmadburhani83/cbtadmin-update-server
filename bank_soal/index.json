@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T11:38:31.648Z",
-  "total_items": 69,
+  "updated_at": "2026-12-06T11:38:38.480Z",
+  "total_items": 70,
   "shards": [
     {
       "jenjang": "SMP",
@@ -184,7 +184,7 @@
       "kelas": "9",
       "mapel_slug": "barab",
       "mapel": "Bahasa Arab",
-      "count": 1,
+      "count": 2,
       "path": "bank_soal/smp_kelas9/barab/catalog.json"
     },
     {
