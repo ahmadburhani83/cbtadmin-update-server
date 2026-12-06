@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_9/Uraian Essay</text></category>
+  </question>
+  <question type="essay">
+    <name><text>ARB9 - No 26 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">عَلَّمَ الله الإنْسَان مالم يَعْلَم</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Allah mengajarkan manusia tentang apa yang tidak diketahui</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB9 - No 27 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">لم يَنْزَل القرآن دَفْعَة وَاحِدَة وَلَكِنَّه يَنْزِل مُنَجَّمًا</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Al-Qur’an tidak diturunkan sekaligus, tetapi diturunkan secara berangsur-angsur</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB9 - No 28 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">لا تَرْجِعِي مِنَ المدرسة الآن, نَرْجِعُ مَعًا بَعْدَ صَلاةِ العَصْرِ</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Jangan pulang sekolah sekarang, pulanglah bersama ibumu setelah ashar nanti</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB9 - No 29 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">لم يَصِل المسلمون اليَوم إلى التَّقَدُّم لأَنَّهُم لا يعملون بِتَعالِيْم دِيْنِهِم</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Umat Islam ini belum mencapai kemajuan karena mereka bertindak sesuai dengan ajaran agama mereka</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB9 - No 30 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">كَنَا محمد صلى الله عليه وسلم حِيْنَئِذ أُمِّيَّا, لم يَعْرِفُ القِرَاءة و الكِتَابَة</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Dengan demikian semoga Allah memberi Muhammad berkah dan keselamatan, karena Muhammad adalah seseorang yang buta huruf tidak bisa membaca dan menulis</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>
