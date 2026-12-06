@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_7/Uraian Essay</text></category>
+  </question>
+  <question type="essay">
+    <name><text>ARB7 - No 26 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">المِصْبَاحٌ فَوْقَ الْكَرْسِيُّ</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Lampu di atas kursi</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB7 - No 27 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">المِسْطَرَة تَحْتَ المِرْسَمٌ</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Penggaris di bawah penghapus</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB7 - No 28 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">المُصَلَّ أمَامَ المَلعَب</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Musholla di depan lapangan</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB7 - No 29 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">الْمَسْجِد وَرَاء الفَصْلُ</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Masjid di belakang kelas</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>ARB7 - No 30 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><p><em>Terjemahkan ke dalam Bahasa Indonesia:</em></p><p dir="rtl" style="font-size:1.15em;">السَّبُرَةُ عَلَى الجِدَار</p></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Papan tulis di atas dinding</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>
