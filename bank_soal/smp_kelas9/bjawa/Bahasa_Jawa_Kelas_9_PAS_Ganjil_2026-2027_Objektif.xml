@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_9/Pilihan Ganda</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 01 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Nuwun, Bapak Kepala Sekolah ingkang satuhu kula bakteni, Bapak Ibu Guru ingkang linuhung, saha kanca-kanca siswa kelas 9 ingkang kula tresnani. Langkung rumiyin sumangga kula panjenengan sedaya ngaturaken puji syukur wonten ing ngarsa dalem Allah SWT, amargi ing kalodhangan punika kita saged kempal ing acara Pengetan Dinten Kartini kanthi kawontenan sehat wal afiat.&quot;</p><p>Petikan sesorah ing ndhuwur kalebu ing perangan struktur...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Surasa basa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wasana basa</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Purwaka basa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Salam panutup</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 02 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Nuwun, Bapak Kepala Sekolah ingkang satuhu kula bakteni, Bapak Ibu Guru ingkang linuhung, saha kanca-kanca siswa kelas 9 ingkang kula tresnani. Langkung rumiyin sumangga kula panjenengan sedaya ngaturaken puji syukur wonten ing ngarsa dalem Allah SWT, amargi ing kalodhangan punika kita saged kempal ing acara Pengetan Dinten Kartini kanthi kawontenan sehat wal afiat.&quot;</p><p>Sinten pamedhar sabda ingkang dados sasaran sapaan pakurmatan utami?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Adik-adik kelas 7 lan 8</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Bapak Kepala Sekolah lan Bapak Ibu Guru</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pengurus Komite Sekolah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wali murid kelas 9</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 03 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Nuwun, Bapak Kepala Sekolah ingkang satuhu kula bakteni, Bapak Ibu Guru ingkang linuhung, saha kanca-kanca siswa kelas 9 ingkang kula tresnani. Langkung rumiyin sumangga kula panjenengan sedaya ngaturaken puji syukur wonten ing ngarsa dalem Allah SWT, amargi ing kalodhangan punika kita saged kempal ing acara Pengetan Dinten Kartini kanthi kawontenan sehat wal afiat.&quot;</p><p>Ukara &quot;Langkung rumiyin sumangga kula panjenengan sedaya ngaturaken puji syukur...&quot; nduweni ancas (tujuan) kanggo...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nyuwun pangapura yen ana kalepatan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ngajak para tamu muji syukur marang Gusti Kang Maha Kuasa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Macakake susunan adicara</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mungkasi sesorah kanthi donga</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 04 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Nuwun, Bapak Kepala Sekolah ingkang satuhu kula bakteni, Bapak Ibu Guru ingkang linuhung, saha kanca-kanca siswa kelas 9 ingkang kula tresnani. Langkung rumiyin sumangga kula panjenengan sedaya ngaturaken puji syukur wonten ing ngarsa dalem Allah SWT, amargi ing kalodhangan punika kita saged kempal ing acara Pengetan Dinten Kartini kanthi kawontenan sehat wal afiat.&quot;</p><p>Ragam basa Jawa ingkang dipungunakaken dening pamedhar sabda inggih punika...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ngoko Lugu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ngoko Alus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Krama Lugu</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Krama Alus</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 05 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Mekaten ingkang saged kula aturaken ngenani wigatose njaga karesikan lingkungan sekolah. Mbok bilih wonten kupat janure tuwa, sedaya kalepatan kula nyuwun pangaksama. Wasana, sugeng siang lan Wassalamu’alaikum Warahmatullahi Wabarakatuh.&quot;</p><p>Pethikan naskah kasebut kalebu ing perangan...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wasana basa</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Purwaka  basa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Surasa basa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Salam pambuka</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 06 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Mekaten ingkang saged kula aturaken ngenani wigatose njaga karesikan lingkungan sekolah. Mbok bilih wonten kupat janure tuwa, sedaya kalepatan kula nyuwun pangaksama. Wasana, sugeng siang lan Wassalamu’alaikum Warahmatullahi Wabarakatuh.&quot;</p><p>Ukara &quot;Mbok bilih wonten kupat janure tuwa, sedaya kalepatan kula nyuwun pangaksama&quot; ngandhut parikan sing tegese...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Njaluk hadiah marang tamu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nyuwun pangapura saka kabeh kalepatan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Muji kaendahan lingkungan sekolah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nglantarakna donga pungkasan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 07 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Mekaten ingkang saged kula aturaken ngenani wigatose njaga karesikan lingkungan sekolah. Mbok bilih wonten kupat janure tuwa, sedaya kalepatan kula nyuwun pangaksama. Wasana, sugeng siang lan Wassalamu’alaikum Warahmatullahi Wabarakatuh.&quot;</p><p>Topik kang kinandhut sajroning  sesorah kasebut yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pengetan dinten Pahlawan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Wigatose njaga karesikan lingkungan sekolah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pengetan ambal warsa sekolah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lomba kebersihan antar kelas</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 08 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Mekaten ingkang saged kula aturaken ngenani wigatose njaga karesikan lingkungan sekolah. Mbok bilih wonten kupat janure tuwa, sedaya kalepatan kula nyuwun pangaksama. Wasana, sugeng siang lan Wassalamu’alaikum Warahmatullahi Wabarakatuh</p><p>Ukara panutup ingkang dipunandharake dening pamedhar sabda sajrone wacan yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Sugeng siang</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sugeng enjing</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sugeng dalu</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sugeng rawuh</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 09 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Sugeng enjing para tamu ingkang kinurmatan. Kula minangka pambyawara wonten adicara punika badhe maosaken reroncening adicara Pengetan Ambal Warsa SMP Rahayu. Adicara ingkang kapisan inggih punika Pambuka, adicara kaping kalih yaiku nembangaken Lagu Indonesia Raya, adicara kaping tiga atur pambagyaharja saking Ketua Panitia, adicara kaping sekawan pentas seni, lan adicara pungkasan inggih punika pamaosan donga lan panutup.&quot;</p><p>Pethikan teks kasebut kalebu jinis teks...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sesorah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Cerkak</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Drama Modern</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pewara</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 10 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Sugeng enjing para tamu ingkang kinurmatan. Kula minangka pambyawara wonten adicara punika badhe maosaken reroncening adicara Pengetan Ambal Warsa SMP Rahayu. Adicara ingkang kapisan inggih punika Pambuka, adicara kaping kalih yaiku nembangaken Lagu Indonesia Raya, adicara kaping tiga atur pambagyaharja saking Ketua Panitia, adicara kaping sekawan pentas seni, lan adicara pungkasan inggih punika pamaosan donga lan panutup.&quot;</p><p>Jejibahane pewara adhedhasar wacan ing ndhuwur yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nyusul para tamu ing omah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nulis laporan keuangan panitia</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Maosake lan nata reroncen adicara</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dadi seksi konsumsi lan perlengkapan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 11 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Sugeng enjing para tamu ingkang kinurmatan. Kula minangka pambyawara wonten adicara punika badhe maosaken reroncening adicara Pengetan Ambal Warsa SMP Rahayu. Adicara ingkang kapisan inggih punika Pambuka, adicara kaping kalih yaiku nembangaken Lagu Indonesia Raya, adicara kaping tiga atur pambagyaharja saking Ketua Panitia, adicara kaping sekawan pentas seni, lan adicara pungkasan inggih punika pamaosan donga lan panutup.&quot;</p><p>Adicara kaping tiga adhedhasar wacan kasebut yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menyanyikan Lagu Indonesia Raya</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pentas seni</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Atur pambagya harja saking Ketua Panitia</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Donga lan Panutup</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 12 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Sugeng enjing para tamu ingkang kinurmatan. Kula minangka pambyawara wonten adicara punika badhe maosaken reroncening adicara Pengetan Ambal Warsa SMP Rahayu. Adicara ingkang kapisan inggih punika Pambuka, adicara kaping kalih yaiku nembangaken Lagu Indonesia Raya, adicara kaping tiga atur pambagyaharja saking Ketua Panitia, adicara kaping sekawan pentas seni, lan adicara pungkasan inggih punika pamaosan donga lan panutup.&quot;</p><p>Adicara ingkang kagelar sadurunge adicara ingkang pungkasan yaiku.......</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pentas seni</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pambuka</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menyanyikan lagu Indonesia Raya</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pambagyaharja</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 13 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Nalika ngayahi jejibahan minangka pewara, pawongan kudu ngetrapake Saptama Pribadi, kayata wicara, wirama, wirasa, lan wiraga. Ukara &#x27;Dhumateng Bapak Kepala Sekolah, papan lan wektu kula sumanggakaken&#x27; luwih trep katimbang &#x27;Wektu lan papan kula aturaken&#x27;, amarga papan lan wektu ora bisa diwenehake minangka barang.&quot;</p><p>Apa kang njalari ukara &quot;Wektu lan papan kula aturaken&quot; dianggep salah kaprah yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tembung &#x27;aturaken&#x27; mung kanggo basa ngoko</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Wektu lan papan iku barang mati sing ora bisa diwenehake</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kepala sekolah ora mbutuhake papan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tembung &#x27;wektu&#x27; kudu diganti tembung &#x27;dinten&#x27;</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 14 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor</p><p>&quot;Nalika ngayahi jejibahan minangka pewara, pawongan kudu ngetrapake Saptama Pribadi, kayata wicara, wirama, wirasa, lan wiraga. Ukara &#x27;Dhumateng Bapak Kepala Sekolah, papan lan wektu kula sumanggakaken&#x27; luwih trep katimbang &#x27;Wektu lan papan kula aturaken&#x27;, amarga papan lan wektu ora bisa diwenehake minangka barang.&quot;</p><p>Gegayutan karo pitakonan sadurunge, ukara sesulih kang paling trep digunakake dening pewara yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&quot;Wektu lan papan kula wenehake marang Bapak.&quot;</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>&quot;Dhumateng Bapak Kepala Sekolah kula sumanggakaken.&quot;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&quot;Bapak Kepala Sekolah, dipunaturi maju saiki.&quot;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>&quot;Monggo bapak kepala sekolah maju teng panggung.&quot;</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 15 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Nalika ngayahi jejibahan minangka pewara, pawongan kudu ngetrapake Saptama Pribadi, kayata wicara, wirama, wirasa, lan wiraga. Ukara &#x27;Dhumateng Bapak Kepala Sekolah, papan lan wektu kula sumanggakaken&#x27; luwih trep katimbang &#x27;Wektu lan papan kula aturaken&#x27;, amarga papan lan wektu ora bisa diwenehake minangka barang.&quot;</p><p>Kaprigelan bab olah swara, nada, lan tempo nalika dadi pewara diarani...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wiraga</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wicara</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wirasa</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Wirama</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 16 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>&quot;Nalika ngayahi jejibahan minangka pewara, pawongan kudu ngetrapake Saptama Pribadi, kayata wicara, wirama, wirasa, lan wiraga. Ukara &#x27;Dhumateng Bapak Kepala Sekolah, papan lan wektu kula sumanggakaken&#x27; luwih trep katimbang &#x27;Wektu lan papan kula aturaken&#x27;, amarga papan lan wektu ora bisa diwenehake minangka barang.&quot;</p><p>Kang diarani Wiraga sajroning pewara yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Artikulasi swara sing cetha</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Obahing awak, sikap, lan trapsila sing adeg jejeg lan manteb</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pemahaman emosi lan hiasan basa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pamilihing tembung krama alus</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 17 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>Aksara Murda ing tata tulis Aksara Jawa nduweni fungsi kang meh padha karo huruf kapital ing ejaan Latin. Aksara iki digunakake khusus kanggo nulis jeneng uwong, gelar, jabatan, sarta papan panggonan. Senajan ngono, ana sawetara aturan (paugeran) baku sing kudu digatekake yaiku:</p><p>Aksara Murda ora nduweni wujud jangkepe 20 aksara (carakan). Cacahe mung ana 8, yaiku: Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba. Ing saben siji tembung (kata), Aksara Murda cukup ditulis siji wae, yaiku ing aksara paling ngarep sing nduweni wujud murda. Yen aksara paling ngarep ora ana murdane, diijoli aksara kapindho utawa sateruse. Aksara Murda nduweni wujud pasangan lan bisa diwenehi sandhangan.</p><p>Adhedhasar pranyatan ing ndhuwur, Rina badhe nulis jeneng kancane yaiku &quot;Siti&quot; lan &quot;Candra&quot; migunakake Aksara Jawa. Yen dideleng saka aturan Aksara Murda, kepriye panggunaane Aksara Murda sing paling tepat kanggo rong jeneng kasebut?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Rong jeneng kasebut kudu ditulis nggunakake Aksara Murda ing aksara kapisan.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mung jeneng &quot;Siti&quot; sing nggunakake Aksara Murda, dene &quot;Candra&quot; ora nggunakake amarga aksara Ca ora nduweni wujud Murda.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mung jeneng &quot;Candra&quot; sing nggunakake Aksara Murda, amarga aksara Ca kalebu aksara khusus.</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Jeneng &quot;Candra&quot; tetep nggunakake Murda ing aksara kapindho yaiku Na, dene &quot;Siti&quot; ora nggunakake Murda.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 18 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>Aksara Murda ing tata tulis Aksara Jawa nduweni fungsi kang meh padha karo huruf kapital ing ejaan Latin. Aksara iki digunakake khusus kanggo nulis jeneng uwong, gelar, jabatan, sarta papan panggonan. Senajan ngono, ana sawetara aturan (paugeran) baku sing kudu digatekake yaiku:</p><p>Aksara Murda ora nduweni wujud jangkepe 20 aksara (carakan). Cacahe mung ana 8, yaiku: Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba. Ing saben siji tembung (kata), Aksara Murda cukup ditulis siji wae, yaiku ing aksara paling ngarep sing nduweni wujud murda. Yen aksara paling ngarep ora ana murdane, diijoli aksara kapindho utawa sateruse. Aksara Murda nduweni wujud pasangan lan bisa diwenehi sandhangan.</p><p>Panulisan Aksara Murda ing saben tembung cukup katulis cacahe...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Siji wae ing aksara paling ngarep kang ngandhut Aksara Murda</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kabeh ditulis mawa aksara murda</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Loro ing awal lan akhir tembung</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mung ing pungkasan tembung</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 19 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>Aksara Murda ing tata tulis Aksara Jawa nduweni fungsi kang meh padha karo huruf kapital ing ejaan Latin. Aksara iki digunakake khusus kanggo nulis jeneng uwong, gelar, jabatan, sarta papan panggonan. Senajan ngono, ana sawetara aturan (paugeran) baku sing kudu digatekake yaiku:</p><p>Aksara Murda ora nduweni wujud jangkepe 20 aksara (carakan). Cacahe mung ana 8, yaiku: Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba. Ing saben siji tembung (kata), Aksara Murda cukup ditulis siji wae, yaiku ing aksara paling ngarep sing nduweni wujud murda. Yen aksara paling ngarep ora ana murdane, diijoli aksara kapindho utawa sateruse. Aksara Murda nduweni wujud pasangan lan bisa diwenehi sandhangan.</p><p>Sesanti &quot;Sura Dira Jayaningrat Lebur Dening Pangastuti&quot; nduweni teges yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Wong sing sugih bakal mesthi menang</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Kabeh angkara murka lan kekuwatan ala bakal lebur dening tumindak becik/sabar</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ngangsu kawruh nganti tekan negara liya</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sapa sing ngandalake kasekten bakal nemu cilaka</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 20 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor iki</p><p>Aksara Murda ing tata tulis Aksara Jawa nduweni fungsi kang meh padha karo huruf kapital ing ejaan Latin. Aksara iki digunakake khusus kanggo nulis jeneng uwong, gelar, jabatan, sarta papan panggonan. Senajan ngono, ana sawetara aturan (paugeran) baku sing kudu digatekake yaiku:</p><p>Aksara Murda ora nduweni wujud jangkepe 20 aksara (carakan). Cacahe mung ana 8, yaiku: Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba. Ing saben siji tembung (kata), Aksara Murda cukup ditulis siji wae, yaiku ing aksara paling ngarep sing nduweni wujud murda. Yen aksara paling ngarep ora ana murdane, diijoli aksara kapindho utawa sateruse. Aksara Murda nduweni wujud pasangan lan bisa diwenehi sandhangan.</p><p>Sawijining siswa kepengin nglompokake aksara-aksara ing ngisor iki adhedhasar ana lan orane wujud Aksara Murda. Kelompok aksara ing ngisor iki kang kabeh anggotane ora nduweni wujud Aksara Murda yaiku...</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Na, Ka, Ta, Sa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pa, Nya, Ga, Ba</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ca, Da, Ya, Wa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Na, Pa, Ga, Ca</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_9/Pilihan Ganda Kompleks</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 21 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pratelan ing ngisor iki sing kalebu unsur-unsur utama perangan Purwaka basa sajroning Sesorah!</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Salam Pambuka</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Atur Puji Syukur marang Gusti</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Dudutan (kesimpulan) materi</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Salam Panutup lan panyuwunan pangapura</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 22 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pratelan bab Basa Krama lan sikap sing bener katindakake dening Pewara!</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Nggunakake Basa Krama Alus nalika ing acara resmi</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Solah bawa adeg jejeg, manteb, lan ngetrapake trapsila</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Nyela-nyela utawa medhot omongane pamedhar sabda</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Nganggo basa ngoko lugu marang para tamu undangan sing sepuh</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 23 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor ini kanggo mangsuli pitakonan nomer 23-25</p><p>Sesanti utawa slogan lan semboyan ing kasusastran Jawa yaiku ukara utawa unen-unen mawa basa rinengga sing ngandhut piwulang luhur, filosofi urip, lan semangat juwang. Ing jaman modern iki, Sesanti Jawa ora mung dadi paitan naskah kuno, nanging asring digunakake minangka semboyan lembaga pendhidhikan, instansi pemerintah, lan lambang daerah ing Indonesia.</p><p>Sawetara tuladha Sesanti Jawa sing kawentar ing antarane:</p><p>Tut Wuri Handayani: Semboyan pendhidhikan nasional anggitane Ki Hajar Dewantara</p><p>Jer Basuki Mawa Beya: Semboyan Provinsi Jawa Timur sing ngandhut filosofi pambudidaya lan usaha.</p><p>Sura Dira Jayaningrat Lebur Dening Pangastuti: Falsafah ngenani kaunggulan kabecikan lan kasabaran.</p><p>Semaken filosofi Sesanti &quot;Jer Basuki Mawa Beya&quot;. Sikap ing ngisor iki sing trep karo makna lan nilai sajroning Sesanti kasebut!</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Budi sregep lan tlaten sinau saben wengi supaya bisa lulus ujian kanthi nilai kang maremake.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Sinta kepengin dadi juara kelas nanging ora gelem ngurangi wektu kanggo dolanan game online.</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Pak Doni gelem kerja keras lan nyisihake rejekine kanggo biaya sekolah anak-anake nganti tingkat perguruan tinggi.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Para siswa mung ngandelake kabegjan tanpa gelem mawa usaha lan tirakat.</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 24 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor ini kanggo mangsuli pitakonan nomer 23-25</p><p>Sesanti utawa slogan lan semboyan ing kasusastran Jawa yaiku ukara utawa unen-unen mawa basa rinengga sing ngandhut piwulang luhur, filosofi urip, lan semangat juwang. Ing jaman modern iki, Sesanti Jawa ora mung dadi paitan naskah kuno, nanging asring digunakake minangka semboyan lembaga pendhidhikan, instansi pemerintah, lan lambang daerah ing Indonesia.</p><p>Sawetara tuladha Sesanti Jawa sing kawentar ing antarane:</p><p>Tut Wuri Handayani: Semboyan pendhidhikan nasional anggitane Ki Hajar Dewantara</p><p>Jer Basuki Mawa Beya: Semboyan Provinsi Jawa Timur sing ngandhut filosofi pambudidaya lan usaha.</p><p>Sura Dira Jayaningrat Lebur Dening Pangastuti: Falsafah ngenani kaunggulan kabecikan lan kasabaran.</p><p>Ngendi wae  unen-unen kang  kalebu Sesanti Jawa amarga ngandhut semboyan lan falsafah urip, dudu mung sekedar paribasan utawa parikan!</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Adigang, Adigung, Adiguna</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Rawe-Rawe Rantas, Malamg-Malang Putung</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Witing Trisna Jalaran Soko Kulina</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>BJW9 - No 25 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacan ing ngisor ini kanggo mangsuli pitakonan nomer 23-25</p><p>Sesanti utawa slogan lan semboyan ing kasusastran Jawa yaiku ukara utawa unen-unen mawa basa rinengga sing ngandhut piwulang luhur, filosofi urip, lan semangat juwang. Ing jaman modern iki, Sesanti Jawa ora mung dadi paitan naskah kuno, nanging asring digunakake minangka semboyan lembaga pendhidhikan, instansi pemerintah, lan lambang daerah ing Indonesia.</p><p>Sawetara tuladha Sesanti Jawa sing kawentar ing antarane:</p><p>Tut Wuri Handayani: Semboyan pendhidhikan nasional anggitane Ki Hajar Dewantara</p><p>Jer Basuki Mawa Beya: Semboyan Provinsi Jawa Timur sing ngandhut filosofi pambudidaya lan usaha.</p><p>Sura Dira Jayaningrat Lebur Dening Pangastuti: Falsafah ngenani kaunggulan kabecikan lan kasabaran.</p><p>Nalika para siswa nulis Sesanti Jawa nganggo Aksara Jawa, ana paugeran bab Aksara Murda sing kudu ditrapake. Pilih rong (2) pratelan sing bener adhedhasar gayutane Sesanti lan Aksara Murda!</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Aksara Murda digunakake ing Sesanti minangka wujud pakurmatan marang piwulang luhur sing terkandhung.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Yen nulis Sesanti nganggo Aksara Jawa, kabeh aksara sing ana ing ukara kasebut kudu diganti dadi Aksara Murda.</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Aksara Murda ing panggunaan Sesanti cukup katulis siji wae ing saben tembung ing aksara ngarep sing nduweni wujud murda.</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Sesanti Jawa ora kena ditulis ing Aksara Jawa yen ngandhut Aksara Murda amarga bisa ngowahi tegese.</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_9/Benar Salah</text></category>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW9 - No 26 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Nalika Rina dadi wakil siswa ing acara perpisahan, dheweke ngandharake ukara: &quot;Mugi-mugi adik-adik kelas 7 lan 8 saged nglajengaken prestasi lan njaga nama sae sekolah kita.&quot;<br/>Ukara kasebut kalebu ing perangan Wasana Basa amarga isine ngandhut pangarep-arep (harapan) lan pesen panutup sadurunge pungkasaning sesorah.<br/>Pranyatan kasebut Bener apa Salah?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW9 - No 27 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Nalika ngaturi Ketua Panitia kanggo paring pambagya (sambutan), Pewara ngucapake ukara: &quot;Dhumateng Ketua Panitia, papan lan wektu kula pasrahaken saenipun.<br/>Panganggone tembung &quot;kula pasrahaken&quot; sajroning ukara kasebut wis trep kalawan kaidah Basa Krama Alus kanggo ngurmati Ketua Panitia.<br/>Pranyatan kasebut Bener apa Salah?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW9 - No 28 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>[Pernyataan No. 28 kosong pada dokumen sumber DOCX]</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="0" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="100" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW9 - No 29 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ki Hajar Dewantara ngetrapake Sesanti &quot;Tut Wuri Handayani&quot; ing donya pendhidhikan. Ing kelas, Pak Guru ora mung ndikte murid-muride, nanging menehi kalodhangan marang para siswa supaya bisa mandiri lan berkreasi, sinambi tetep nuntun lan nyengkuyung (mendorong) saka mburi.<br/>Sikap Pak Guru kasebut wis selaras karo makna filosofis ing sajroning Sesanti &quot;Tut Wuri Handayani&quot;.<br/>Pranyatan kasebut Bener apa Salah?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+  <question type="truefalse">
+    <name><text>BJW9 - No 30 (B/S)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Nalika nulis ukara &quot;Mampir Pak Budi&quot;, aksara Ka ing tembung &quot;Pak&quot; kalebu aksara sigeg (mati). Mula, aksara Ba ing tembung &quot;Budi&quot; ditulis nggunakake Pasangan Aksara Murda Ba ing ngisore aksara Ka sigeg.<br/>Pranyatan kasebut Bener apa Salah?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <answer fraction="100" format="moodle_auto_format"><text>true</text></answer>
+    <answer fraction="0" format="moodle_auto_format"><text>false</text></answer>
+  </question>
+</quiz>
