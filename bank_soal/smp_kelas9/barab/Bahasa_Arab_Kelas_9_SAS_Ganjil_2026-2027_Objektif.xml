@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_9/Pilihan Ganda</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 01 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Apa nama kalender dalam islam ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Masehi</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Hijriyah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mesir kuno</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Jawa</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 02 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>siapa yang menetapkan kalender islam ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Abu Bakar</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ibnu Abbas</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Umar Bin Khattab</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Abu Thalib</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 03 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Nabi dan para sahabatnya hijrah dari Mekkah ke ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mesir</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Thaif</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Palestina</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Madinah</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 04 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Apa bahasa arabnya kalender ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>سِتَّة</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>إهِجْرِيَة</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>التَّقْوِيْم</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>جَدِيْدَة</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 05 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Siapa yang menemani nabi hijrah ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Abu bakar</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Umar bin khattab</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Usman bin Affan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ali bin abi Thalib</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 06 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>أَرَاد الكُفَّارُ أَنْ ... النَّبِيَّ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>يَنْصُرُاوْ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>تَرَاكُو</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>يَقْتُلُوْا</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>يَحْفِظُوا</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 07 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Nama bulan pertama dari kalender islam adalah ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sagitarius</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Januar</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Muharram</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Safar</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 08 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Nama bulan setelah bulan rajab adalah ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Sya&#x27;ban</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Jumadil Akhir</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ramadhan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Rabiul awwal</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 09 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Bulan ramadhan terletak setelah bulan ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Syawal</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Sya&#x27;ban</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dzulhijah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Safar</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 10 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Apa arti dari lafadz تَرَكَ ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Hijrah&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mencegah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menyelamatkan</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Meninggalkan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 11 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Apa arti dari lafadz هَاجَرَ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Hijrah&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mencegah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menyelamatkan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Meninggalkan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 12 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>apa arti dari lafadz تَحْتَ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Hijrah&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mencegah</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Menyelamatkan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Meninggalkan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 13 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>apa arti dari lafadz مَنَعَ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Hijrah&#x27;</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mencegah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Menyelamatkan</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Meninggalkan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 14 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>siapa yang menghalangi nabi dan para sahabatnya untuk hijrah ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>orang islam</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>orang jawa</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>orang arab</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>orang kafir</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 15 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>apa yang di tinggalkan para sahabat di mekkah hijrah ke madinah ?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tanah air</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Rumah</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Harta</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Semua benar</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_9/Pilihan Ganda Kompleks</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 16 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>بِطَاقَة و المَدْعوّات</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>kartu</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>para undangan</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>kartu undangan</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>berjalan</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 17 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>بَعِيْدة و قَرِيْبَة</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>ceramah</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>mengatur</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>menghiasi</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>rajin</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 18 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>نَسْتَقْبِل و سِيْرَة</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>kami menyambut</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>meninggal</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>sejarah</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>mengatur</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 19 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>أَلْقَ و تَحْمِلُ</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>dagang</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>menyampaikan</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>membagi</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>membawa</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB9 - No 20 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>الْمَطَرُ و مثنَجَّمًا</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>hujan</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>berangsur angsur</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>sekaligus</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>turun</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_9/Menjodohkan</text></category>
+  </question>
+  <question type="matching">
+    <name><text>ARB9 - Menjodohkan (5 Pasangan)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Pasangkan kosakata Bahasa Arab berikut dengan artinya dalam Bahasa Indonesia yang tepat!</p>]]></text></questiontext>
+    <defaultgrade>5.0000000</defaultgrade>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">حَادِسَةٌ</p>]]></text>
+      <answer><text>peristiwa</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">حَارًّ</p>]]></text>
+      <answer><text>hangat</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">تَرَاكَ</p>]]></text>
+      <answer><text>meninggalkan</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">قَتَل</p>]]></text>
+      <answer><text>membunuh</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">سَكَنَ</p>]]></text>
+      <answer><text>tinggal</text></answer>
+    </subquestion>
+  </question>
+</quiz>
