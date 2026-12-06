@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_8/Uraian Essay</text></category>
+  </question>
+  <question type="essay">
+    <name><text>BJW8 - No 31 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Adhedhasar cerkak “Payung Ireng”, sebutna loro nilai becik sing bisa ditrapake ing urip saben dina lan terangna kanthi cekak!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Tulung-tinulung, amarga Raka gelem nulungi Dini. Welas asih, amarga Raka ora tega ninggalake Dini. Rela berkorban, amarga Raka gelem rada teles supaya Dini bisa tekan sekolah.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW8 - No 32 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gawea siji ukara basa rinengga sing cocok digunakake kanggo menehi motivasi marang kanca supaya sregep sinau. Terangna uga tegese ukara kasebut!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>“Guru iku pepadhang ing pepeteng.” Tegese guru menehi tuntunan lan kawruh marang siswa supaya bisa nggayuh cita-cita.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW8 - No 33 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Adhedhasar cerkak “Payung Ireng”, coba analisis unsur-unsur crita kasebut kanthi njlentrehake: paraga utama, watak tokoh utama, konflik, latar, lan amanat. Wangsulana kanthi ukara sing runtut lan adhedhasar bukti saka teks!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Tokoh utama yaiku Raka. Watake welas asih, peduli lan gelem nulungi wong liya. Konflik dumadi nalika Raka kudu milih antarane njaga supaya awake ora teles utawa nulungi Dini sing ora nggawa payung. Latar kedadeyan yaiku esuk nalika udan deres, ing dalan cedhak gapura sekolah. Amanate yaiku kita kudu gelem nulungi wong liya lan ora mung mikirake kepentingan pribadi.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW8 - No 34 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Klompokmu arep nindakake wawancara karo ketua OSIS kanthi topik “Kegiatan Positif Siswa ing Sekolah”.Gawea 3 pitakon wawancara sing trep banjur tulisen tuladha kesimpulan sing bisa digawe saka jawaban narasumber.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Dhaptar Pitakonan: Apa wae kegiatan positif sing ditindakake OSIS ing sekolah? Apa manfaat kegiatan kasebut kanggo siswa? Apa kendala sing ditemoni nalika nglakokake kegiatan kasebut? Kesimpulan: OSIS nganakake maneka warna kegiatan positif kanggo ngembangake bakat, kepemimpinan, lan kerja sama siswa. Kegiatan kasebut nduweni manfaat tumrap siswa, sanajan isih ana sawetara kendala nalika pelaksanaane.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW8 - No 35 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sekolahmu arep nganakake program “Jumat Resik”. Kabeh siswa diwajibake melu njaga karesikan lingkungan sekolah. Gawea teks iklan cekak kanggo promosi program kasebut. Iklan kudu ngemot: judhul/slogan, informasi program, ukara ajakan, lan nggunakake basa sing ringkes, menarik, lan persuasif.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>JUMAT RESIK, SEKOLAH APIK! Saben dina Jumat, ayo padha ngresiki kelas lan lingkungan sekolah. Ayo njaga sekolah supaya tetep resik, sehat, lan nyaman kanggo sinau. Aja mung ngomong resik! Ayo tumindak saiki! Jumat Resik, tanggung jawab kita kabeh!</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>
