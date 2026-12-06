@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_7/Pilihan Ganda</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 01 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>عمر : مِن أَينَ أَنت يَا عَلِي
+عَلِيٌ : أنَا.....</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>تِلْمِيْذٌ جَدِيْدٌ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>بِخَيْرٍ وَالْحَمْدُ لِلَّهِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>اَلثَّانِي عَشَرَ مِنْ رَبشيْع الأوَّل</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>اَلْعَاشِرِ مِنْ ذِي الْحِجَّةِ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 02 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>اِسمِي ....أَنَا طَالبةٌ جَدِيدَةٌ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هِشَام</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>عُثْمَانُ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>إِبْرَاهِيْمُ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>لَيْلَى</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 03 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>مَا هَذَ ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>هَذَا كِتَابٌ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذَا مُحَمَّدٌ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذَا عَلِيٌّ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذَا حَمِيْدٌ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 04 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>عمر : ....
+عَلِي : عَفْوًا</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>أَهْلًا</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>إِلَى اللِّقَاءِ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>شُكْرًا</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>كَيْفَ حَالُكَ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 05 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>مَا هَذَا ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>هَذَا كِتَابٌ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذَا مُحَمَّدٌ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذَا عَلِيٌّ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذَا حَمِيْدٌ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 06 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>أَيْنَ يَجْلِسُ المُدَرِّسُ عِنْدَ الرَّاحَةِ ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي الْبُسْتَانِ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>فِيْ غُرْفَةِ الْمُدَرِّسِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي الْمَيْدَانِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي الْمَعْمَلِ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 07 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>بِالعَرَبِيَّةِ ؟ ”sekolah swasta” مَذَا تقُوْل</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>المَدْرَسَةُ الْحُكُوْمِيَّةُ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>ف المَدْرَسَةُ الْأَهْلِيَّةُ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>المَدْرَسَةُ المُتَوَسِّطَةُ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>المَدْرَسَةُ الثَّانَوِيَّةُ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 08 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>هَذِهِ أَدَوَاتُ الْجَرَّ إلَّا ....</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِيْ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>إِلَى</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>ذَلِكَ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>مِنْ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 09 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>مَا هُوَ ضِدُّ كَلِمَةِ &quot;كَبِيْرٌ&quot; ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>كَثِيْرٌ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>جَدِيْدٌ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>بَعِيْدٌ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>صَغِيْرٌ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 10 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>اِخْتَر الْجُمْلَةَ الصَّحِيْحَةَ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذَا قِرْطَاسٌ زَرْقَاءُ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>تِلْكَ سَاعَةٌ أَحْمَرُ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>ذَلِكَ مَسْجِدٌ أَزْرَقُ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذِهِ خَرِيْطَةٌ أَصْفَرُ</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_7/Pilihan Ganda Kompleks</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 11 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>كَبِيْرَة و صَغِيْرٌ</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>besar</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>kecil</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>tinggi</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>pandai</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 12 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>بَعِيْدة و قَرِيْبَة</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>jauh</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>dekat</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>luas</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>rajin</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 13 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>طَوِيْلَة و قَصِيْرَة</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>panjang</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>pendek</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>rajin</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>indah</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 14 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>نَظِيْفَة و مُتَّسِخَة</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>bersih</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>kotor</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>kecil</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>malas</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB7 - No 15 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>كَثِيْرَة و قَلِيلَة</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>banyak</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Sedikit</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>jelek</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>malas</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_7/Menjodohkan</text></category>
+  </question>
+  <question type="matching">
+    <name><text>ARB7 - Menjodohkan (5 Pasangan)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Pasangkan kosakata Bahasa Arab berikut dengan artinya dalam Bahasa Indonesia yang tepat!</p>]]></text></questiontext>
+    <defaultgrade>5.0000000</defaultgrade>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">الشَّمَالِيَّة</p>]]></text>
+      <answer><text>Utara</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">الشَّرقِيَة</p>]]></text>
+      <answer><text>Timur</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">الجَنُبِيَة</p>]]></text>
+      <answer><text>Selatan</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">الغَرْبِيَة</p>]]></text>
+      <answer><text>Barat</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">الوُسْطَى</p>]]></text>
+      <answer><text>Tengah</text></answer>
+    </subquestion>
+  </question>
+</quiz>
