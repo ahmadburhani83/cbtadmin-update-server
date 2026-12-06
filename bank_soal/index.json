@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T11:38:14.185Z",
-  "total_items": 66,
+  "updated_at": "2026-12-06T11:38:19.798Z",
+  "total_items": 67,
   "shards": [
     {
       "jenjang": "SMP",
@@ -90,6 +90,14 @@
       "mapel": "Seni Budaya (SBK)",
       "count": 2,
       "path": "bank_soal/smp_kelas7/sbk/catalog.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kelas": "8",
+      "mapel_slug": "barab",
+      "mapel": "Bahasa Arab",
+      "count": 1,
+      "path": "bank_soal/smp_kelas8/barab/catalog.json"
     },
     {
       "jenjang": "SMP",
