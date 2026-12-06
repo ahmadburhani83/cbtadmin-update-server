@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_8/Pilihan Ganda</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 01 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>السَاعة ؟ السَاعة عَلَى الحَائطِ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي اَيِّ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>كَمْ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>أَيْنَ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>مَنْ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 02 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>+: كمْ دَقِيْقَةٌ تَسْتَغْرِقْ الِاسْتِرَاحَةُ ؟
+-: تَسْتَغْرِيْفُ الاِسْتِرَاحَةُ ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>وَخَمْسَ دَقَائقْ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>إلاَّ خَمْسَ دَقَئق</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>خَمْسَ دقَائق</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>السَعَة الخَمِسَةُ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 03 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>+: فِي أَيِ سَاعَةِ تَعْمَل الوَاجِبَ المَنْزِلِي ؟
+-: فِي ... ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>أَرْبَعِ سَعَاتِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هالسَّاعةِ الرَّابِعَةِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هالسَّاعَةِ الأَرْبَعَةِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>و أربعةَ دقَائق</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 04 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>+: كَمْ سَاعَةً تَدْرُسُ فِي الْيَوْمِ ؟
+-: .... ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>تِسْعَ سَاعَات</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي تِسْعِ سَعَت</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي التّاسِعَة السَّابِعَةِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>السَّاعَةُ التَّاسعَة</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 05 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>... سَاعَةِ تَكْتُبُ الدرَسُ ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي اَيِّ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>كَمْ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>اَينَ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>و</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 06 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>... يَسْتَغْرِقُ  الرَّجُوْعُ بِالسَّيَّارَةِ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>كَمْ سَاعَةً</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>كَمِ السَّاعَةُ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي اَيِّ سَعَةٍ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>اَيْنَ السَّاعَةً</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 07 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>... السَّاعَةُ, يَاأَخْتِي الثَّانِيَةَ عَشْرَةْ ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>فِي اَيِّ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>كَمْ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>اَيْنَ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>و</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 08 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>+: ... السَّاعَة يَا أخِي ؟
+-: السَّاعَةٌ عَلَى الحَئطِ</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>كَمْ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>مَا</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>أَيْنَ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>الاَّ</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 09 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>مَدَا يَعْمَلُ أَحْمَدُ فِي السَّعَة الرَّابِعَة ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>صَلاَةُ الْعِشَاء</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>صَلاَةُ الظُّهْرِ</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>صَلاَةُ الصُّبْحِ</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>صَلاَةُ المَغْرِب</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 10 (PG)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>فَاطِمَة تَذْهَبُ إِلَى المَكْتَبَةِ وَتَسْتَعِيْرُ ؟</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>هَذِهِ القِصَّة</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>بَعْضَ الْكُتُب</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>أَ أُخْرَى</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>التَّارِيْخُ</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_8/Pilihan Ganda Kompleks</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 11 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>كَمِ السَّاعَةُ و في اَيِّ سَاعَةٍ</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Jam berapa</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Pada jam berapa</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Berapa jam</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Berapa menit</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 12 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>سَاعَة الحَئِطِ و سَاعَة المَكْتَبِ</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Jarum jam</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Jam dinding</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Jam meja</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Jam saku</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 13 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>الزُّجَاجِ و عَقْرَبُ</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Detik</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Menit</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Kaca</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Jarum</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 14 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>العُلُوْمَ الطَّبِيْعِيَّةَ و  العُلُوْمَ الْإجءتِمَاعِيَّة</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Ipa</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Kegiatanmu</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Kerajinan tangan</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Ips</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>ARB8 - No 15 (PGK)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>الرِّيَاضَةُ و التَّرْبِيَةُ الْكَشْفِيَّةُ</p>]]></text>
+    </questiontext>
+    <defaultgrade>2.0000000</defaultgrade>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Olahraga</p>]]></text>
+    </answer>
+    <answer fraction="50.00000" format="html">
+      <text><![CDATA[<p>Pendidikan pramuka</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Keterampilan menjahit</p>]]></text>
+    </answer>
+    <answer fraction="-50.00000" format="html">
+      <text><![CDATA[<p>Ips</p>]]></text>
+    </answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Bahasa_Arab/Kelas_8/Menjodohkan</text></category>
+  </question>
+  <question type="matching">
+    <name><text>ARB8 - Menjodohkan (5 Pasangan)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Pasangkan kosakata Bahasa Arab berikut dengan artinya dalam Bahasa Indonesia yang tepat!</p>]]></text></questiontext>
+    <defaultgrade>5.0000000</defaultgrade>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">دِرَاسَة</p>]]></text>
+      <answer><text>Belajar</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">نِصْفُ سَاعة</p>]]></text>
+      <answer><text>Setengah jam</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">ثُلُثُ سَاعَة</p>]]></text>
+      <answer><text>Sepertiga jam</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">الذَّهَابُ</p>]]></text>
+      <answer><text>Pergi</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p dir="rtl" style="font-size:1.15em;">مَتَى</p>]]></text>
+      <answer><text>Kapan</text></answer>
+    </subquestion>
+  </question>
+</quiz>
