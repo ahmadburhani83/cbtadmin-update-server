@@ -1,0 +1,21 @@
+[
+  {
+    "id": "SMP8-BAHASA_JAWA_KELAS_8_ASAS_GANJIL_2026-2027_ESSAY-XML",
+    "judul": "Kelas 8 - Bahasa Jawa ASAS Ganjil 2027 Essay - Ganjil - Objektif",
+    "deskripsi": "Bank Soal Moodle XML terverifikasi kurikulum merdeka.",
+    "jenjang": "SMP",
+    "kelas": "8",
+    "mapel": "Bahasa Jawa ASAS Ganjil 2027 Essay",
+    "mapel_slug": "bjawa",
+    "format": "xml",
+    "sekolah": "ALL",
+    "jumlah_soal": 5,
+    "waktu_menit": 90,
+    "tipe": "Objektif",
+    "file_path": "bank_soal/smp_kelas8/bjawa/Bahasa_Jawa_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "file_url": "https://raw.githubusercontent.com/ahmadburhani83/cbtadmin-update-server/main/bank_soal/smp_kelas8/bjawa/Bahasa_Jawa_Kelas_8_ASAS_Ganjil_2026-2027_Essay.xml",
+    "ukuran_mb": 0.05,
+    "tanggal_rilis": "2026-12-06",
+    "author": "Tim Asesmen Nusantara"
+  }
+]
