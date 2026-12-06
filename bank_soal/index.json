@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T11:40:41.557Z",
-  "total_items": 71,
+  "updated_at": "2026-12-06T11:40:47.503Z",
+  "total_items": 72,
   "shards": [
     {
       "jenjang": "SMP",
@@ -32,7 +32,7 @@
       "kelas": "7",
       "mapel_slug": "bjawa",
       "mapel": "Bahasa Jawa",
-      "count": 1,
+      "count": 2,
       "path": "bank_soal/smp_kelas7/bjawa/catalog.json"
     },
     {
