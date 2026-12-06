@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Bahasa_Jawa/Kelas_7/Uraian Essay</text></category>
+  </question>
+  <question type="essay">
+    <name><text>BJW7 - No 31 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ukara ing ngisor iki mujudake ukara tanggap (pasif). Owahana dadi ukara tanduk (aktif) sing bener!</p><p>Ukara: &quot;Latare disapu dening Wira nganti resik.&quot;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Wira nyapu latare nganti resik.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW7 - No 32 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Coba udhalen ukara ing ngisor iki adhedhasar pola fungsine, yaiku endi sing dadi Jejer (J), Wasesa (W), Lesan (L), lan Katerangan (K)!</p><p>Ukara: &quot;Ibu mundhut sayur lan daging ing pasar.&quot;</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Jejer (J) = Ibu; Wasesa (W) = mundhut; Lesan (L) = sayur lan daging; Katerangan (K) = ing pasar.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW7 - No 33 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gawea siji ukara mawa basa Ngoko Alus kanggo ngandhakake marang kancamu yen bapakmu saiki lagi maca koran ing teras!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Tuladha: Bapak saiki lagi maos koran ing teras.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW7 - No 34 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Wacanen teks ing ngisor iki kanthi setiti kanggo mangsuli pitakon!</p><p>Bima utawa Werkudara iku satriya ing Jodhipati, putra nomer loro saka Pandhawa. Ing sawijining wektu, Bima diutus dening gurune, Resi Durna, supaya nggoleki banyu suci Tirta Perwitasari ing telenging samudra. Para sedulure ngelingake yen prentah iku mung jiret utawa akal-akalane Kurawa supaya Bima nemahi cilaka. Nanging Bima nampik pamrayogane sedulure lan tetep mantep budhal. Dheweke duwe prinsip, yen wis kadhung ngucapake kesanggupan marang gurune, kudu dilakoni tekan tutug sanajan ta nyawa dadi taruhane. Ing pasrawungan saben dinane, Bima uga ora tau nggunakake basa krama marang sapa wae, sing nuduhake yen atine resik, ora seneng nutupi kahanan, lan tansah matur apa anane (blaka suta).</p><p>Ing crita wayang kasebut, patuladhan (pesen moral) apa wae sing bisa ditrapake ing urip padinan? Sebutna piwulang (pesan moral) 2 (loro) wae sing bisa dituladha ing urip bebrayan saben dinane!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>(1) Tansah jujur, blaka suta, lan ora seneng goroh nalika srawung. (2) Nuhoni janji lan tanggung jawab marang tugas sing wis disanggupi.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+  <question type="essay">
+    <name><text>BJW7 - No 35 (Essay)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tembung entar yaiku tembung silihan sing tegese ora salugune (kiasan). Gawea siji wae ukara sing nggunakake tembung entar &quot;dawa tangane&quot;!</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Kunci / Rubrik:</strong></p><p>Bocah kuwi ora disenengi kancane amarga dawa tangane.</p>]]></text></generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+  </question>
+</quiz>
